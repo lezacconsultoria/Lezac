@@ -1,782 +1,3176 @@
 <!DOCTYPE html>
-<html lang="es-AR" style="scroll-behavior: smooth; scroll-padding-top: var(--header-h);">
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clientes que Dejaron de Comprar: Detectalos a Tiempo | Lezac</title>
-    <meta name="description" content="Cómo saber qué clientes dejaron de comprarte usando tu propia facturación, antes de que se conviertan en inactivos. Consultoría de ventas para pymes y fábricas.">
-    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <link rel="canonical" href="https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar">
-    
-    <!-- Open Graph -->
-    <meta property="og:locale" content="es_AR">
-    <meta property="article:published_time" content="2026-11-11T08:00:00-03:00">
-    <meta name="author" content="Leandro Zacaria">
-    <meta property="og:type" content="article">
-    <meta property="og:title" content="Clientes que Dejaron de Comprar: Detectalos a Tiempo | Lezac">
-    <meta property="og:description" content="Cómo saber qué clientes dejaron de comprarte usando tu propia facturación, antes de que se conviertan en inactivos. Consultoría de ventas para pymes y fábricas.">
-    <meta property="og:url" content="https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar">
-    <meta property="og:image" content="https://lezacconsultoria.com/opengrap.jpeg">
-    <meta property="og:site_name" content="Lezac Consultoría">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Clientes que Dejaron de Comprar: Detectalos a Tiempo | Lezac">
-    <meta name="twitter:description" content="Cómo saber qué clientes dejaron de comprarte usando tu propia facturación, antes de que se conviertan en inactivos. Consultoría de ventas para pymes y fábricas.">
-    <meta name="twitter:image" content="https://lezacconsultoria.com/opengrap.jpeg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clientes que dejaron de comprar: cómo detectarlos | Lezac</title>
+  <meta name="description" content="Cómo detectar a tiempo clientes que dejaron de comprar: señales de alerta, rutina mensual de revisión y el rol de la consultoría de inteligencia comercial.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-08T10:30:00-03:00">
+  <meta property="og:title" content="Clientes Que Dejaron de Comprar: Cómo Detectarlos a Tiempo">
+  <meta property="og:description" content="Cómo detectar la fuga silenciosa de clientes mayoristas usando su propio ciclo de compra, recuperarlos sin regalar margen y evitar que se repita mes a mes.">
+  <meta property="og:url" content="https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar">
+  <meta property="og:site_name" content="Lezac Consultoría">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:image" content="https://lezacconsultoria.com/opengrap.jpeg">
 
-    <!-- JSON-LD -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://lezacconsultoria.com/#organization",
-          "name": "Lezac Consultoría",
-          "url": "https://lezacconsultoria.com",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Clientes Que Dejaron de Comprar: Cómo Detectarlos a Tiempo">
+  <meta name="twitter:description" content="Hoja de ruta en 5 estaciones para detectar clientes inactivos en distribuidoras y fábricas sin instalar un CRM nuevo.">
+  <meta name="twitter:image" content="https://lezacconsultoria.com/opengrap.jpeg">
+
+  <!-- Tipografía Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD @graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://lezacconsultoria.com/#organization",
+        "name": "Lezac Consultoría",
+        "url": "https://lezacconsultoria.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+        },
+        "areaServed": ["AR", "PY", "BO", "UY"],
+        "sameAs": [
+          "https://www.linkedin.com/company/lezac-consultoria",
+          "https://www.instagram.com/lezacconsultoria.com"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lezacconsultoria.com/#leandro-zacaria",
+        "name": "Lic. Leandro Zacaria",
+        "jobTitle": "Consultor Senior en Inteligencia Comercial B2B",
+        "image": "https://lezacconsultoria.com/perfil-leandro.jpg",
+        "worksFor": {
+          "@id": "https://lezacconsultoria.com/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/leandro-zacaria"
+        ]
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#article",
+        "headline": "Clientes Que Dejaron de Comprar: Cómo Detectarlos a Tiempo",
+        "description": "Guía práctica para distribuidoras, mayoristas y fábricas: cómo detectar clientes que dejaron de comprar según su ciclo propio de reposición, recuperarlos sin bajar el precio y armar una rutina mensual.",
+        "image": "https://lezacconsultoria.com/opengrap.jpeg",
+        "datePublished": "2026-12-08T10:30:00-03:00",
+        "dateModified": "2026-12-08T10:30:00-03:00",
+        "author": {
+          "@id": "https://lezacconsultoria.com/#leandro-zacaria"
+        },
+        "publisher": {
+          "@id": "https://lezacconsultoria.com/#organization"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar"
+        },
+        "keywords": [
+          "clientes que dejaron de comprar",
+          "clientes inactivos mayoristas",
+          "fuga silenciosa de clientes",
+          "ciclo de reposición",
+          "inteligencia comercial B2B",
+          "recuperación de clientes distribuidora"
+        ],
+        "timeRequired": "PT9M",
+        "citation": [
+          {
+            "@type": "CreativeWork",
+            "name": "Unir - La retención de clientes: una estrategia más económica y efectiva",
+            "url": "https://www.unir.net/marketing-comunicacion/revista/retencion-clientes"
           }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://lezacconsultoria.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://lezacconsultoria.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Clientes que dejaron de comprar"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#rutina-mensual",
+        "name": "Rutina mensual para evitar la fuga silenciosa de clientes",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 4,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Día 1 — Actualizar el listado de ciclos y últimas compras."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Día 2 — Clasificar en verde/amarillo/rojo y asignar responsable por cuenta roja."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Semana 2 — Primer contacto a todas las cuentas rojas."
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Fin de mes — Medir cuántas cuentas rojas volvieron a comprar."
+          }
+        ]
+      },
+      {
+        "@type": "DefinedTermSet",
+        "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#glosario",
+        "name": "Glosario de seguimiento y recuperación de base de clientes B2B",
+        "hasDefinedTerm": [
+          {
+            "@type": "DefinedTerm",
+            "name": "Ciclo de reposición",
+            "description": "Cada cuánto compra un cliente en condiciones normales."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Cliente inactivo / fuga silenciosa",
+            "description": "Cuenta que superó el doble de su ciclo propio sin comprar."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Padrón",
+            "description": "El listado completo de clientes de la empresa, compren o no este mes."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Zona roja",
+            "description": "Clasificación de riesgo alto según la regla de la Estación 1."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Recuperación con contrapartida",
+            "description": "Reactivar un cliente ofreciendo una condición a cambio de algo (volumen, plazo), nunca un descuento sin pedir nada."
+          },
+          {
+            "@type": "DefinedTerm",
+            "name": "Rutina mensual de seguimiento",
+            "description": "Revisión fija, con responsable y medición, no una revisión puntual."
+          }
+        ]
+      },
+      {
+        "@type": "Service",
+        "@id": "https://lezacconsultoria.com/#consultoria-inteligencia-comercial",
+        "name": "Consultoría de Inteligencia Comercial B2B",
+        "provider": {
+          "@id": "https://lezacconsultoria.com/#organization"
         },
-        {
-          "@type": "Person",
-          "@id": "https://lezacconsultoria.com/#leandro",
-          "name": "Leandro Zacaria",
-          "jobTitle": "Consultor de inteligencia comercial",
-          "worksFor": {"@id": "https://lezacconsultoria.com/#organization"},
-          "image": "https://lezacconsultoria.com/perfil-leandro.jpg",
-          "sameAs": ["https://www.linkedin.com/in/leandro-zacaria"]
-        },
-        {
-          "@type": "BlogPosting",
-          "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#article",
-          "headline": "Clientes que dejaron de comprar: cómo detectarlos a tiempo con tus propios datos, sin esperar a que sea tarde",
-          "author": {"@id": "https://lezacconsultoria.com/#leandro"},
-          "publisher": {"@id": "https://lezacconsultoria.com/#organization"},
-          "image": "https://lezacconsultoria.com/opengrap.jpeg",
-          "datePublished": "2026-11-11T08:00:00-03:00",
-          "dateModified": "2026-11-11T08:00:00-03:00",
-          "mainEntityOfPage": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar",
-          "keywords": ["clientes que dejaron de comprar", "cómo saber qué clientes dejaron de comprar"],
-          "timeRequired": "PT6M",
-          "mentions": [
-            {
-              "@type": "Service",
-              "@id": "https://lezacconsultoria.com/consultoria-inteligencia-comercial#service"
-            }
-          ]
-        },
-        {
-          "@type": "BreadcrumbList",
-          "@id": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar#breadcrumb",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Inicio",
-              "item": "https://lezacconsultoria.com"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Blog",
-              "item": "https://lezacconsultoria.com/blog"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Clientes que dejaron de comprar",
-              "item": "https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar"
-            }
-          ]
-        },
-        {
-          "@type": "ItemList",
-          "name": "Umbrales de alerta temprana",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "15 días sin comprar: Observar, alerta temprana"},
-            {"@type": "ListItem", "position": 2, "name": "30 días sin comprar: Revisar motivo probable, ajustar oferta"},
-            {"@type": "ListItem", "position": 3, "name": "50 días sin comprar: Acción directa, llamada puntual"}
-          ]
-        },
-        {
-          "@type": "DefinedTermSet",
-          "name": "Glosario Comercial",
-          "hasDefinedTerm": [
-            {"@type": "DefinedTerm", "name": "seguimiento posventa"},
-            {"@type": "DefinedTerm", "name": "frecuencia de compra"},
-            {"@type": "DefinedTerm", "name": "cliente en fuga temprana"}
-          ]
-        },
-        {
-          "@type": "Service",
-          "@id": "https://lezacconsultoria.com/consultoria-inteligencia-comercial#service",
-          "name": "Consultoría de Inteligencia Comercial",
-          "description": "Un consultor trabaja uno a uno sobre tus propios datos de venta, con una plataforma propia y acompañamiento mes a mes, sin permanencia obligatoria.",
-          "provider": {"@id": "https://lezacconsultoria.com/#organization"}
-        },
-        {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "¿Cómo sé si un cliente dejó de comprarme sin esperar a que pase mucho tiempo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Se detecta midiendo la frecuencia de compra histórica de cada cliente y estableciendo umbrales de alerta (por ejemplo, 15 o 30 días sin pedido) sobre la facturación, para intervenir antes de que el vínculo se enfríe y pase a ser inactivo."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Qué diferencia hay entre un cliente inactivo y un cliente que recién empezó a dejar de comprar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Un cliente en fuga temprana solo espació su pedido y aún tiene a tu empresa en su radar, requiriendo acciones sutiles; un cliente inactivo ya rompió el hábito de compra, suele requerir un esfuerzo comercial y de descuentos mucho mayor para ser recuperado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Necesito un CRM o un software nuevo para hacer este seguimiento?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No obligatoriamente. Con tus propios datos de facturación actuales y un análisis ordenado de la frecuencia, podés armar estos umbrales. El problema rara vez es la falta de software, sino la falta de un método que lea los datos que ya tenés."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Esto sirve para cualquier rubro o solo para consumo masivo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sirve para cualquier pyme o fábrica con venta recurrente. La única diferencia es que en consumo masivo los umbrales son de semanas (15, 30 días), mientras que en rubros de maquinaria o insumos pesados los umbrales se ajustan al ciclo natural de reposición."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Por qué conviene recuperar un cliente antes que buscar uno nuevo, sobre todo ahora?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Porque el costo de adquisición de un cliente nuevo siempre es más alto que retener a uno que ya superó la barrera de confianza. En un mercado retraído, reactivar clientes que empiezan a espaciar compras sostiene el volumen de forma más rápida y segura."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "¿Cada cuánto hay que revisar esto — a diario, semanal, mensual?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Depende del rubro, pero en empresas con alta frecuencia de pedido la revisión de alertas tempranas suele ser semanal. Así, el equipo de ventas sabe exactamente sobre qué clientes poner foco en los próximos días sin saturar al resto de la cartera."
-              }
-            }
-          ]
-        }
-      ]
+        "areaServed": ["AR", "PY", "BO", "UY"]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       TOKENS DE DISEÑO Y BASE GLOBAL
+       ========================================================================== */
+    :root {
+      --violet: #8C52FF;
+      --violet-dark: #7B2FBE;
+      --green: #25F5A4;
+      --red: #EC0543;
+      --amber: #FFC233;
+      --black-950: #0A0A0B;
+      --black-900: #111114;
+      --black-850: #18181C;
+      --white: #FFFFFF;
+      --bg-light: #F9FAFB;
+      --bg-tint: #F6F3FF;
+      --text-main: #374151;
+      --text-heading: #111114;
+      --text-muted: #4B5563;
+      --border-light: #E5E7EB;
+      --border-dark: rgba(255, 255, 255, 0.14);
+      --header-h: 56px;
+      --route-h: 52px;
+      --radius-btn: 8px;
+      --radius-box: 12px;
+      --radius-card: 16px;
+      --container-max: 1240px;
     }
-    </script>
 
-    <style>
-        :root {
-            --c-brand: #8C52FF;
-            --c-brand-dark: #7B2FBE;
-            --c-success: #25F5A4;
-            --c-danger: #EC0543;
-            --c-warning: #FFC233;
-            --c-dark-1: #0A0A0B;
-            --c-dark-2: #111114;
-            --c-dark-3: #18181C;
-            --c-light-bg: #F9FAFB;
-            --c-light-alt: #F6F3FF;
-            --c-text: #374151;
-            --c-white: #FFFFFF;
-            --header-h: 60px;
-        }
+    @media (min-width: 600px) {
+      :root {
+        --header-h: 60px;
+      }
+    }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
+    @media (min-width: 900px) {
+      :root {
+        --header-h: 64px;
+      }
+    }
 
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--c-white);
-            color: var(--c-dark-2);
-            overflow-x: clip;
-            -webkit-font-smoothing: antialiased;
-        }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 
-        h1, h2, h3, h4 { color: var(--c-dark-2); font-weight: 700; line-height: 1.2; }
-        
-        /* HEADER STICKY */
-        .header {
-            position: sticky;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: var(--header-h);
-            background: linear-gradient(160deg, rgba(10,10,11,0.95), rgba(24,24,28,0.95));
-            backdrop-filter: blur(8px);
-            z-index: 1000;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 20px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-        }
-        
-        .header-logo img { height: 32px; width: auto; display: block; }
-        .header-actions { display: flex; gap: 12px; align-items: center; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + var(--route-h) + 20px);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
 
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 44px;
-            padding: 0 20px;
-            border-radius: 8px;
-            font-size: 15px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            cursor: pointer;
-            border: none;
-        }
-        .header .btn { min-height: 40px; font-size: 14px; }
-        
-        .btn-green { background: var(--c-success); color: var(--c-dark-1); }
-        .btn-green:hover { background: #1ed18c; }
-        .btn-outline { border: 1px solid rgba(255,255,255,0.2); color: var(--c-white); background: transparent; }
-        .btn-outline:hover { background: rgba(255,255,255,0.05); }
-        .btn-purple { background: var(--c-brand); color: var(--c-white); }
-        .btn-purple:hover { background: var(--c-brand-dark); }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--white);
+      color: var(--text-main);
+      overflow-x: clip;
+      font-size: 17px;
+      line-height: 1.7;
+    }
 
-        /* PORTADA / HERO */
-        .hero {
-            padding: 60px 20px 40px;
-            max-width: 860px;
-            margin: 0 auto;
-        }
-        
-        .breadcrumb {
-            display: flex;
-            gap: 8px;
-            font-size: 14px;
-            color: #6B7280;
-            margin-bottom: 24px;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .breadcrumb a { color: var(--c-brand-dark); text-decoration: none; font-weight: 500; }
-        .breadcrumb a:hover { text-decoration: underline; }
-        
-        .tag {
-            display: inline-block;
-            background: var(--c-light-alt);
-            color: var(--c-brand-dark);
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 13px;
-            font-weight: 700;
-            margin-bottom: 24px;
-        }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
 
-        h1 {
-            font-size: clamp(1.75rem, 4vw, 2.6rem);
-            margin-bottom: 24px;
-            letter-spacing: -0.02em;
-        }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
 
-        .author-meta {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 40px;
-            padding-bottom: 24px;
-            border-bottom: 1px solid #E5E7EB;
-        }
-        .author-meta img {
-            width: 48px;
-            height: 48px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-        .author-meta-text strong { display: block; font-size: 15px; color: var(--c-dark-2); }
-        .author-meta-text span { font-size: 14px; color: #6B7280; }
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
 
-        /* GRID PRINCIPAL Y BASE DE TEXTO (Especificidad Cero) */
-        .container { max-width: 1240px; margin: 0 auto; padding: 0 20px 80px; }
-        .article { width: 100%; }
+    @media (min-width: 900px) {
+      .container {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+    }
 
-        :where(.article) :where(p){font-size:17px;line-height:1.7;margin:0 0 1.15rem;color:#374151;max-width:820px}
-        :where(.article) :where(ul,ol){margin:0 0 1.15rem;padding-left:1.4rem}
-        :where(.article) :where(li){margin-bottom:0.5rem}
-        :where(.article) :where(a){color:#7B2FBE;text-decoration:underline}
-        
-        /* RESTITUCIÓN DE LISTAS */
-        :where(ol){list-style:decimal}
-        :where(ul){list-style:disc}
-        :where(li)::marker{color:#7B2FBE}
+    :focus-visible {
+      outline: 2px solid var(--violet);
+      outline-offset: 2px;
+    }
 
-        .article h2 { font-size: 1.5rem; margin: 2.5rem 0 1.25rem; scroll-margin-top: calc(var(--header-h) + 64px); }
-        .article h3 { font-size: 1.25rem; margin: 2rem 0 1rem; }
-        
-        .highlight-box {
-            background: var(--c-light-alt);
-            border-left: 4px solid var(--c-brand);
-            padding: 20px;
-            border-radius: 0 8px 8px 0;
-            margin-bottom: 24px;
-            max-width: 820px;
-        }
+    /* ==========================================================================
+       CSS DE REFERENCIA (COMPONENTES FRÁGILES — LITERAL)
+       ========================================================================== */
 
-        /* BARRA DE RUTA STICKY */
-        .route-bar{position:sticky;top:var(--header-h);z-index:5;background:#0A0A0B;height:44px;display:flex;align-items:center;gap:24px;padding:0 16px;overflow-x:auto;margin:40px 0;}
-        .route-bar a{color:rgba(255,255,255,.55);font-size:13px;text-decoration:none;white-space:nowrap;transition:color 0.2s;}
-        .route-bar a.active{color:#25F5A4;font-weight:600}
-        .route-bar a.done{color:#8C52FF}
-        .route-progress{position:absolute;bottom:0;left:0;height:3px;background:#25F5A4;width:0%}
+    /* 1. Base del texto — especificidad cero */
+    .article :where(p){margin:0 0 1.15rem;font-size:17px;line-height:1.7;color:#374151;max-width:820px}
+    .article :where(ul,ol){margin:0 0 1.15rem;padding-left:1.4rem;max-width:820px}
+    .article :where(li){margin-bottom:0.5rem;line-height:1.7}
+    .article :where(a){color:#7B2FBE;text-decoration:underline}
+    .article :where(ol){list-style:decimal}
+    .article :where(ul){list-style:disc}
+    .article :where(ul) ::marker{color:#7B2FBE}
 
-        /* ESTACIONES (ZIG-ZAG) */
-        .station{display:grid;gap:16px;margin-bottom:48px}
-        .station > *{min-width:0}
-        .station .st-card{background:#111114;border-radius:16px;padding:24px;color:#fff;box-shadow:0 8px 30px rgba(0,0,0,0.1);}
-        .station .st-card h4 { color: var(--c-white); margin-bottom: 16px; font-size: 18px; }
-        .station .st-card p{color:rgba(255,255,255,.85);font-size:15px;line-height:1.6;margin:0 0 12px}
-        
-        @media(min-width:1100px){
-          .station{grid-template-columns:1fr 440px;align-items:start}
-          .station.right .st-intro{grid-column:1}.station.right .st-card{grid-column:2}
-          .station.left .st-card{grid-column:1}.station.left .st-intro{grid-column:2}
-        }
-        @media(max-width:1099px) {
-            .station .st-intro { order: 1; }
-            .station .st-card { order: 2; margin-top: 16px; }
-        }
+    /* 2. Carrusel de marcas — evita superposición */
+    .marquee{overflow:hidden;background:#0A0A0B;border-radius:16px;padding:32px 0}
+    .marquee-inner{display:flex;width:max-content;animation:scroll 85s linear infinite}
+    .marquee-inner:hover{animation-play-state:paused}
+    .marquee-inner ul{display:flex;flex:none;max-width:none;list-style:none;margin:0;padding:0;gap:32px}
+    .marquee-inner ul li{color:rgba(255,255,255,0.6);font-size:15px;white-space:nowrap}
+    .marquee-inner ul li::after{content:"•";color:#8C52FF;margin-left:32px}
+    @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media(prefers-reduced-motion:reduce){.marquee-inner{animation:none}}
 
-        /* CHIPS DE UMBRAL */
-        .chip-verde{color:#25F5A4;background:rgba(37,245,164,.12);border:1px solid rgba(37,245,164,.3);border-radius:8px;padding:4px 10px;font-size:13px;display:inline-block;font-weight:600;}
-        .chip-ambar{color:#FFC233;background:rgba(255,194,51,.12);border:1px solid rgba(255,194,51,.3);border-radius:8px;padding:4px 10px;font-size:13px;display:inline-block;font-weight:600;}
-        .chip-rojo{color:#EC0543;background:rgba(236,5,67,.1);border:1px solid rgba(236,5,67,.3);border-radius:8px;padding:4px 10px;font-size:13px;display:inline-block;font-weight:600;}
+    /* 3. Estaciones (hoja de ruta) */
+    .estacion{display:grid;gap:24px;padding:48px 0}
+    .estacion .st-intro{grid-column:1}
+    .estacion .st-card{grid-column:1}
+    .estacion .st-detail{grid-column:1}
+    @media(min-width:1100px){
+      .estacion{grid-template-columns:440px minmax(0,1fr);gap:56px}
+      .estacion.zig-a{grid-template-areas:"card intro" "card detail"}
+      .estacion.zig-b{grid-template-areas:"intro card" "detail card"}
+      .estacion.zig-a .st-card{grid-area:card}
+      .estacion.zig-a .st-intro{grid-area:intro}
+      .estacion.zig-a .st-detail{grid-area:detail}
+      .estacion.zig-b .st-card{grid-area:card}
+      .estacion.zig-b .st-intro{grid-area:intro}
+      .estacion.zig-b .st-detail{grid-area:detail}
+    }
 
-        /* CARRUSEL DE MARCAS */
-        .marquee{overflow:hidden;background:#0A0A0B;border-radius:16px;padding:24px 0;margin:60px 0;}
-        .marquee-inner{display:flex;width:max-content;animation:scroll 85s linear infinite}
-        .marquee-inner:hover{animation-play-state:paused}
-        .marquee-inner ul{display:flex;flex:none;max-width:none;list-style:none;margin:0;padding:0;gap:32px}
-        .marquee-inner ul li{color:rgba(255,255,255,.6);font-size:15px;white-space:nowrap}
-        .marquee-title{color:#fff;font-size:18px;text-align:center;margin-bottom:16px}
-        @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-        @media(prefers-reduced-motion:reduce){.marquee-inner{animation:none}}
+    /* 4. Tarjeta oscura (panel de escenario) */
+    .st-card{background:linear-gradient(160deg,#0A0A0B,#18181C);border-radius:16px;padding:16px;
+      color:#F9FAFB;max-width:560px;margin:0 auto}
+    @media(min-width:900px){.st-card{padding:20px}}
+    @media(min-width:1100px){.st-card{max-width:440px;margin:0}}
+    .st-card :where(p){color:#F9FAFB;max-width:none}
+    .st-card :where(h3){font-size:14px;color:rgba(255,255,255,0.6);margin:0 0 8px}
 
-        /* TABLA SENCILLA */
-        .table-wrapper { width: 100%; overflow-x: auto; margin-bottom: 2rem; border-radius: 8px; border: 1px solid #E5E7EB; }
-        table { width: 100%; min-width: 600px; border-collapse: collapse; text-align: left; }
-        th, td { padding: 16px; border-bottom: 1px solid #E5E7EB; font-size: 15px; color: var(--c-text); }
-        th { background: var(--c-light-bg); font-weight: 600; color: var(--c-dark-2); }
+    /* 5. Subrayado de una palabra del H1 */
+    .h1-underline{background-image:linear-gradient(#25F5A4,#25F5A4);background-repeat:no-repeat;
+      background-size:0% 8px;background-position:0 90%;transition:background-size 0.6s ease;
+      display:inline}
+    .loaded .h1-underline{background-size:100% 8px}
 
-        /* CAJA DE AUTOR Y SERVICIO */
-        .author-box{background:#F6F3FF;border-radius:16px;padding:24px;display:flex;gap:16px;align-items:center;margin:40px 0;max-width:820px;}
-        .author-box p{color:#374151;font-size:15px;margin:0}
-        .author-box img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex-shrink:0;}
+    /* 6. Restitución de listas en componentes con clase propia (checklist, agenda) */
+    .checklist{list-style:none;padding:0;margin:0}
+    .checklist li{padding:8px 0;display:flex;gap:8px;align-items:center}
 
-        .service-card {
-            background: var(--c-light-alt);
-            border: 1px solid #D8B4FE;
-            border-radius: 12px;
-            padding: 32px;
-            display: flex;
-            flex-direction: column;
-            gap: 24px;
-            margin: 40px 0;
-            max-width: 820px;
-        }
-        @media(min-width: 760px) {
-            .service-card { flex-direction: row; align-items: center; justify-content: space-between; }
-        }
-        .service-card h4 { font-size: 20px; margin-bottom: 12px; }
-        .service-card p { font-size: 15px; color: var(--c-text); margin: 0; line-height: 1.6; }
+    /* ==========================================================================
+       HEADER STICKY (CORRECCIÓN 1 APLICADA)
+       ========================================================================== */
+    .site-header{
+      position:sticky;top:0;z-index:100;height:var(--header-h);
+      background-color:var(--black-950);border-bottom:1px solid rgba(255,255,255,0.1);
+      display:flex;align-items:center;overflow:hidden;
+    }
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-width:0}
+    .brand-link{
+      display:inline-flex;align-items:center;gap:8px;text-decoration:none;
+      min-height:44px;max-height:100%;flex-shrink:1;min-width:0;overflow:hidden;
+    }
+    .brand-logo{
+      height:32px;width:auto;max-width:130px;object-fit:contain;display:block;flex-shrink:0;
+      font-size:0;line-height:0;color:transparent;
+    }
+    @media (min-width:600px){ .brand-logo{ height:38px; max-width:160px; } }
 
-        /* FAQ */
-        .faq-container { margin: 40px 0; max-width: 820px; }
-        .faq-item { border-bottom: 1px solid #E5E7EB; padding: 20px 0; }
-        .faq-q { font-weight: 700; font-size: 17px; color: var(--c-dark-2); margin-bottom: 8px; }
-        .faq-a { font-size: 16px; color: var(--c-text); line-height: 1.6; margin: 0; }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
 
-        /* CIERRE Y FOOTER */
-        .bottom-cta {
-            background: linear-gradient(160deg, var(--c-dark-1), var(--c-dark-3));
-            color: var(--c-white);
-            text-align: center;
-            padding: 80px 20px;
-        }
-        .bottom-cta h2 { color: var(--c-white); font-size: 2rem; margin-bottom: 16px; }
-        .bottom-cta p { color: rgba(255,255,255,0.8); font-size: 17px; max-width: 600px; margin: 0 auto 32px; line-height: 1.6; }
-        .cta-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px; }
-        .cta-stats { font-size: 13px; color: rgba(255,255,255,0.5); }
-        
-        .footer {
-            background: var(--c-dark-1);
-            color: rgba(255,255,255,0.7);
-            padding: 60px 20px 24px;
-            font-size: 14px;
-        }
-        .footer-grid {
-            max-width: 1240px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 40px;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            padding-bottom: 40px;
-            margin-bottom: 24px;
-        }
-        @media(min-width: 900px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; } }
-        .footer-logo { height: 40px; margin-bottom: 16px; }
-        .footer-col h5 { color: var(--c-white); font-size: 15px; margin-bottom: 16px; font-weight: 600; }
-        .footer-col ul { list-style: none; padding: 0; margin: 0; }
-        .footer-col ul li { margin-bottom: 12px; }
-        .footer-col a { color: rgba(255,255,255,0.7); text-decoration: none; transition: color 0.2s; }
-        .footer-col a:hover { color: var(--c-white); }
-        .footer-bottom {
-            max-width: 1240px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .social-links { display: flex; gap: 16px; }
-        .social-links a { color: rgba(255,255,255,0.7); text-decoration: none; }
-        .social-links a:hover { color: var(--c-white); }
-        
-        @media(max-width: 600px) {
-            .header-actions .btn-outline { display: none; }
-            .cta-actions { flex-direction: column; width: 100%; max-width: 320px; margin: 0 auto 24px; }
-            .cta-actions .btn { width: 100%; }
-        }
-    </style>
+    .btn-header-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 12px;
+      border-radius: var(--radius-btn);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background-color: transparent;
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-header-wa:hover {
+      border-color: var(--green);
+      background-color: rgba(37, 245, 164, 0.08);
+    }
+
+    .wa-label {
+      display: none;
+    }
+
+    @media (min-width: 600px) {
+      .wa-label {
+        display: inline;
+      }
+    }
+
+    .btn-header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: var(--radius-btn);
+      background-color: var(--green);
+      color: var(--black-950);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-header-cta:hover {
+      background-color: #1CE093;
+    }
+
+    /* Patrón exacto de etiquetas responsivas del botón del header */
+    .t-xs { display: inline; }
+    .t-sm, .t-md { display: none; }
+    @media (min-width: 600px) {
+      .t-xs { display: none; }
+      .t-sm { display: inline; }
+    }
+    @media (min-width: 900px) {
+      .t-sm { display: none; }
+      .t-md { display: inline; }
+    }
+
+    /* ==========================================================================
+       PORTADA (HERO)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background:
+        radial-gradient(ellipse 75% 65% at 85% 20%, rgba(140, 82, 255, 0.28), rgba(140, 82, 255, 0) 70%),
+        linear-gradient(160deg, #0A0A0B, #18181C);
+      color: var(--white);
+      padding: 36px 0 44px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding: 56px 0 64px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 1100px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr) 360px;
+        gap: 48px;
+      }
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      margin: 0 0 16px;
+    }
+
+    .breadcrumb-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .breadcrumb-list a {
+      color: rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+      padding-bottom: 1px;
+    }
+
+    .breadcrumb-list a:hover {
+      color: var(--green);
+      border-bottom-color: var(--green);
+    }
+
+    .breadcrumb-sep {
+      color: rgba(255, 255, 255, 0.4);
+      user-select: none;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+      background-color: rgba(37, 245, 164, 0.12);
+      border: 1px solid rgba(37, 245, 164, 0.32);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin: 0 0 16px;
+    }
+
+    .hero-title {
+      margin: 0 0 20px;
+      font-size: 1.75rem;
+      line-height: 1.2;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -0.02em;
+      max-width: 820px;
+    }
+
+    @media (min-width: 600px) {
+      .hero-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .hero-title {
+        font-size: 2.6rem;
+      }
+    }
+
+    /* Firma del autor en portada */
+    .hero-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0;
+    }
+
+    .hero-author-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--violet);
+      flex-shrink: 0;
+    }
+
+    .hero-author-meta {
+      font-size: 14px;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-author-link {
+      color: var(--white);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--violet);
+    }
+
+    .hero-author-link:hover {
+      color: var(--green);
+      text-decoration-color: var(--green);
+    }
+
+    /* Ilustración de ruta en portada (CSS puro, fill-mode: both) */
+    .hero-roadmap {
+      background-color: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-card);
+      padding: 20px;
+    }
+
+    .hero-roadmap-title {
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .hero-roadmap-svg {
+      width: 100%;
+      max-width: 320px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .roadmap-path-line {
+      stroke-dasharray: 360;
+      stroke-dashoffset: 360;
+      animation: drawRoadmap 0.6s ease 0.1s both;
+    }
+
+    .roadmap-dot {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: popStop 0.35s ease both;
+    }
+
+    .roadmap-dot-1 { animation-delay: 0.15s; }
+    .roadmap-dot-2 { animation-delay: 0.25s; }
+    .roadmap-dot-3 { animation-delay: 0.35s; }
+    .roadmap-dot-4 { animation-delay: 0.45s; }
+    .roadmap-dot-5 { animation-delay: 0.55s; }
+
+    @keyframes drawRoadmap {
+      from { stroke-dashoffset: 360; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes popStop {
+      from { transform: scale(0.75); }
+      to { transform: scale(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .roadmap-path-line {
+        animation: none;
+        stroke-dashoffset: 0;
+      }
+      .roadmap-dot {
+        animation: none;
+        transform: none;
+      }
+      .h1-underline {
+        transition: none;
+        background-size: 100% 8px;
+      }
+    }
+
+    /* ==========================================================================
+       BLOQUE DE EXTRACCIÓN E INTRODUCCIÓN
+       ========================================================================== */
+    .section-pad {
+      padding: 40px 0;
+    }
+
+    @media (min-width: 900px) {
+      .section-pad {
+        padding: 64px 0;
+      }
+    }
+
+    .intro-section {
+      padding: 36px 0 28px;
+    }
+
+    @media (min-width: 900px) {
+      .intro-section {
+        padding: 48px 0 36px;
+      }
+    }
+
+    .extraction-box {
+      background-color: var(--bg-tint);
+      border-left: 4px solid var(--violet-dark);
+      border-radius: 0 var(--radius-box) var(--radius-box) 0;
+      padding: 20px;
+      margin: 0 0 24px;
+      max-width: 820px;
+    }
+
+    @media (min-width: 900px) {
+      .extraction-box {
+        padding: 24px 28px;
+      }
+    }
+
+    .extraction-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--violet-dark);
+      margin-bottom: 8px;
+    }
+
+    .extraction-text {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.7;
+      font-weight: 500;
+      color: var(--text-heading);
+    }
+
+    /* ==========================================================================
+       CHIPS DE ESTADO (FONDO CLARO Y FONDO OSCURO)
+       ========================================================================== */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Variante sobre fondo CLARO */
+    .chip-light-verde {
+      color: #065F46;
+      border: 1px solid #059669;
+      background-color: rgba(37, 245, 164, 0.18);
+    }
+
+    .chip-light-amarillo {
+      color: #92400E;
+      border: 1px solid #D97706;
+      background-color: rgba(255, 194, 51, 0.25);
+    }
+
+    .chip-light-rojo {
+      color: #9F1239;
+      border: 1px solid #EC0543;
+      background-color: rgba(236, 5, 67, 0.10);
+    }
+
+    /* Variante sobre fondo OSCURO */
+    .chip-dark-verde {
+      color: #25F5A4;
+      border: 1px solid rgba(37, 245, 164, 0.45);
+      background-color: rgba(37, 245, 164, 0.12);
+    }
+
+    .chip-dark-amarillo {
+      color: #FFC233;
+      border: 1px solid rgba(255, 194, 51, 0.45);
+      background-color: rgba(255, 194, 51, 0.12);
+    }
+
+    .chip-dark-rojo {
+      color: #EC0543;
+      border: 1px solid rgba(236, 5, 67, 0.45);
+      background-color: rgba(236, 5, 67, 0.12);
+    }
+
+    /* ==========================================================================
+       TABLA RESUMEN
+       ========================================================================== */
+    .summary-table-wrap {
+      margin: 28px 0 8px;
+      max-width: 820px;
+      overflow-x: auto;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-box);
+      background-color: var(--white);
+    }
+
+    .summary-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 15px;
+      min-width: 520px;
+    }
+
+    .summary-table thead th {
+      background-color: var(--bg-light);
+      color: var(--text-heading);
+      font-weight: 700;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .summary-table tbody td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border-light);
+      color: var(--text-main);
+      vertical-align: middle;
+    }
+
+    .summary-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* ==========================================================================
+       BARRA DE RUTA STICKY (5 PARADAS)
+       ========================================================================== */
+    .route-bar {
+      position: sticky;
+      top: var(--header-h);
+      z-index: 90;
+      background-color: var(--white);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 2px 8px rgba(10, 10, 11, 0.08);
+    }
+
+    .route-progress-track {
+      width: 100%;
+      height: 3px;
+      background-color: var(--border-light);
+      position: relative;
+    }
+
+    .route-progress-fill {
+      height: 3px;
+      width: 0%;
+      background-color: var(--violet-dark);
+      transition: width 0.2s ease;
+    }
+
+    .route-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 48px;
+      padding: 6px 0;
+    }
+
+    .route-stops {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+
+    .route-stop-item {
+      display: none;
+      flex: 1 1 auto;
+    }
+
+    .route-stop-item.is-active {
+      display: flex;
+    }
+
+    @media (min-width: 900px) {
+      .route-stop-item {
+        display: flex;
+        flex: 1 1 0;
+      }
+    }
+
+    .route-stop-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 4px 10px;
+      border-radius: var(--radius-btn);
+      border: 1px solid var(--border-light);
+      background-color: var(--bg-light);
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      width: 100%;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .route-stop-link:hover {
+      border-color: var(--violet-dark);
+      color: var(--text-heading);
+    }
+
+    .route-stop-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: var(--border-light);
+      color: var(--text-heading);
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .route-stop-item.is-visited .route-stop-link {
+      border-color: var(--violet-dark);
+      background-color: var(--bg-tint);
+      color: var(--violet-dark);
+    }
+
+    .route-stop-item.is-visited .route-stop-num {
+      background-color: var(--violet-dark);
+      color: var(--white);
+    }
+
+    .route-stop-item.is-active .route-stop-link {
+      border-color: #059669;
+      background-color: rgba(37, 245, 164, 0.18);
+      color: #065F46;
+    }
+
+    .route-stop-item.is-active .route-stop-num {
+      background-color: #059669;
+      color: var(--white);
+    }
+
+    .route-mobile-counter {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      flex-shrink: 0;
+      padding-left: 8px;
+    }
+
+    @media (min-width: 900px) {
+      .route-mobile-counter {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       ESTACIONES (CONTENIDO EDITORIAL Y COMPONENTES INTERNOS)
+       ========================================================================== */
+    .station-wrapper {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .station-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--violet-dark);
+      margin: 0 0 8px;
+    }
+
+    .station-title {
+      margin: 0 0 16px;
+      font-size: 1.4rem;
+      line-height: 1.28;
+      font-weight: 900;
+      color: var(--text-heading);
+      letter-spacing: -0.015em;
+    }
+
+    @media (min-width: 600px) {
+      .station-title {
+        font-size: 1.6rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .station-title {
+        font-size: 1.8rem;
+      }
+    }
+
+    .formula-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--violet-dark);
+      border-radius: var(--radius-box);
+      padding: 16px 20px;
+      margin: 16px 0 0;
+      max-width: 820px;
+    }
+
+    .formula-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--violet-dark);
+      margin-bottom: 4px;
+    }
+
+    .formula-text {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-heading);
+      line-height: 1.5;
+    }
+
+    /* Regla de error común */
+    .error-aside {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-box);
+      padding: 20px;
+      margin: 0 0 20px;
+      max-width: 820px;
+    }
+
+    .error-aside-title {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #9F1239;
+      background-color: rgba(236, 5, 67, 0.10);
+      border: 1px solid rgba(236, 5, 67, 0.3);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 12px;
+    }
+
+    .error-aside p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Pregunta para la reunión */
+    .meeting-quote {
+      margin: 0;
+      padding: 16px 20px;
+      border-left: 3px solid var(--violet-dark);
+      background-color: var(--bg-tint);
+      border-radius: 0 var(--radius-box) var(--radius-box) 0;
+      max-width: 820px;
+    }
+
+    .meeting-quote-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--violet-dark);
+      margin-bottom: 4px;
+    }
+
+    .meeting-quote-text {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-heading);
+      line-height: 1.55;
+    }
+
+    /* Agenda en grilla de dos columnas (Estación 5) */
+    .agenda-list {
+      list-style: none;
+      margin: 16px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .agenda-item {
+      display: grid;
+      grid-template-columns: 84px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+      padding: 12px 16px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-box);
+      margin: 0;
+    }
+
+    .agenda-day {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      background-color: var(--bg-tint);
+      border: 1px solid rgba(123, 47, 190, 0.25);
+      border-radius: 6px;
+      padding: 4px 8px;
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    .agenda-desc {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--text-heading);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       TARJETA OSCURA INTERACTIVA (PANEL DE ESCENARIO + CORRECCIÓN 2)
+       ========================================================================== */
+    .st-card {
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      align-self: start;
+      width: 100%;
+    }
+
+    @media (min-width:1100px){
+      .st-card{
+        position:sticky;
+        top:calc(var(--header-h) + var(--route-h) + 24px);
+        max-height:calc(100vh - var(--header-h) - var(--route-h) - 48px);
+        overflow-y:auto;
+        scrollbar-width:thin;
+      }
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .card-kicker {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .card-example-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.8);
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .card-title {
+      margin: 0 0 14px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--white);
+    }
+
+    /* Selector de escenario con radios nativos */
+    .scenario-fieldset {
+      border: 0;
+      margin: 0 0 16px;
+      padding: 0;
+    }
+
+    .scenario-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .scenario-options--stack {
+      flex-direction: column;
+    }
+
+    .scenario-option {
+      position: relative;
+      flex: 1 1 0;
+      min-width: 84px;
+    }
+
+    .scenario-options--stack .scenario-option {
+      flex: none;
+      width: 100%;
+    }
+
+    .scenario-input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
+    .scenario-label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--radius-btn);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background-color: rgba(255, 255, 255, 0.04);
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.3;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .scenario-options--stack .scenario-label {
+      justify-content: flex-start;
+      text-align: left;
+    }
+
+    .scenario-label:hover {
+      border-color: var(--violet);
+      background-color: rgba(140, 82, 255, 0.14);
+    }
+
+    .scenario-input:focus-visible + .scenario-label {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
+
+    .scenario-input:checked + .scenario-label {
+      border-color: var(--violet);
+      background-color: rgba(140, 82, 255, 0.24);
+      color: var(--white);
+    }
+
+    /* Caja visual del gráfico dentro de la tarjeta oscura */
+    .card-visual {
+      background-color: #0A0A0B;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-box);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .card-status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .card-metric-readout {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .svg-bar-chart {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      display: block;
+    }
+
+    .donut-layout {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .svg-donut-chart {
+      width: 100%;
+      max-width: 150px;
+      height: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .donut-stats {
+      flex: 1 1 140px;
+    }
+
+    .donut-stat-main {
+      margin: 0 0 4px;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .donut-stat-sub {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.45;
+    }
+
+    .card-explanation {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    /* Reglas resaltables en Estación 1 */
+    .rule-highlights {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+    }
+
+    .rule-highlight-item {
+      font-size: 13px;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.65);
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .rule-highlight-item.is-selected {
+      color: var(--white);
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: var(--violet);
+    }
+
+    /* Checklist en Estación 5 */
+    .checklist-status {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    .checklist-status.is-ok {
+      background-color: rgba(37, 245, 164, 0.16);
+      color: var(--green);
+      border: 1px solid rgba(37, 245, 164, 0.45);
+    }
+
+    .checklist-status.is-fail {
+      background-color: rgba(236, 5, 67, 0.16);
+      color: var(--red);
+      border: 1px solid rgba(236, 5, 67, 0.45);
+    }
+
+    .checklist-text {
+      font-size: 14px;
+      color: var(--white);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       FRANJA DE MARCAS
+       ========================================================================== */
+    .brands-section {
+      padding: 40px 0;
+    }
+
+    @media (min-width: 900px) {
+      .brands-section {
+        padding: 56px 0;
+      }
+    }
+
+    .brands-box {
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      border-radius: var(--radius-card);
+      padding: 28px 0 8px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .brands-title {
+      margin: 0 0 8px;
+      padding: 0 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .brands-box .marquee {
+      background: transparent;
+      border-radius: 0;
+      padding: 20px 0 24px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .brands-box .marquee-inner {
+        width: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 0 20px;
+      }
+      .brands-box .marquee-inner ul[aria-hidden="true"] {
+        display: none;
+      }
+      .brands-box .marquee-inner ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px 24px;
+      }
+      .brands-box .marquee-inner ul li::after {
+        margin-left: 24px;
+      }
+    }
+
+    /* ==========================================================================
+       GLOSARIO
+       ========================================================================== */
+    .glossary-section {
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 900px) {
+      .glossary-section {
+        padding: 64px 0;
+      }
+    }
+
+    .section-h2 {
+      margin: 0 0 24px;
+      font-size: 1.4rem;
+      line-height: 1.28;
+      font-weight: 900;
+      color: var(--text-heading);
+      letter-spacing: -0.015em;
+    }
+
+    @media (min-width: 600px) {
+      .section-h2 {
+        font-size: 1.6rem;
+      }
+    }
+
+    @media (min-width: 900px) {
+      .section-h2 {
+        font-size: 1.8rem;
+      }
+    }
+
+    .glossary-grid {
+      display: grid;
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+    }
+
+    @media (min-width: 600px) {
+      .glossary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 900px) {
+      .glossary-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .glossary-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-box);
+      padding: 20px;
+    }
+
+    .glossary-term {
+      margin: 0 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--violet-dark);
+    }
+
+    .glossary-def {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    /* ==========================================================================
+       FAQ (7 PREGUNTAS, H3 SIN NUMERAR)
+       ========================================================================== */
+    .faq-section {
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 900px) {
+      .faq-section {
+        padding: 64px 0;
+      }
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 20px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      padding: 20px;
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-box);
+    }
+
+    .faq-q {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--text-heading);
+    }
+
+    .faq-item p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       CAJA DEL AUTOR
+       ========================================================================== */
+    .author-section {
+      padding: 40px 0;
+    }
+
+    @media (min-width: 900px) {
+      .author-section {
+        padding: 56px 0;
+      }
+    }
+
+    .author-box {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 820px;
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 24px;
+    }
+
+    @media (min-width: 600px) {
+      .author-box {
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+      }
+    }
+
+    .author-box-img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--violet-dark);
+      flex-shrink: 0;
+    }
+
+    .author-box-kicker {
+      margin: 0 0 4px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--violet-dark);
+    }
+
+    .author-box-name {
+      margin: 0 0 4px;
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--text-heading);
+    }
+
+    .author-box-role {
+      margin: 0 0 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .author-box-bio {
+      margin: 0 0 12px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .author-box-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      text-decoration: underline;
+      min-height: 44px;
+    }
+
+    /* ==========================================================================
+       GRILLA DE SERVICIOS
+       ========================================================================== */
+    .services-section {
+      background-color: var(--bg-tint);
+      padding: 40px 0;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    @media (min-width: 900px) {
+      .services-section {
+        padding: 64px 0;
+      }
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .service-card--featured {
+      border: 2px solid var(--violet-dark);
+      box-shadow: 0 4px 8px rgba(123, 47, 190, 0.12);
+    }
+
+    .service-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      background-color: var(--bg-tint);
+      border: 1px solid rgba(123, 47, 190, 0.3);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+
+    .service-name {
+      margin: 0 0 10px;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--text-heading);
+      line-height: 1.25;
+    }
+
+    .service-desc {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .btn-service-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: var(--radius-btn);
+      background-color: var(--green);
+      color: var(--black-950);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-service-primary:hover {
+      background-color: #1CE093;
+    }
+
+    .service-text-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .service-text-link:hover {
+      color: var(--text-heading);
+    }
+
+    /* ==========================================================================
+       CIERRE (CTA FINAL)
+       ========================================================================== */
+    .closing-section {
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      color: var(--white);
+      padding: 48px 0;
+    }
+
+    @media (min-width: 900px) {
+      .closing-section {
+        padding: 72px 0;
+      }
+    }
+
+    .closing-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .closing-title {
+      margin: 0 0 16px;
+      font-size: 1.6rem;
+      line-height: 1.22;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    @media (min-width: 900px) {
+      .closing-title {
+        font-size: 2.1rem;
+      }
+    }
+
+    .closing-text {
+      margin: 0 auto 28px;
+      font-size: 17px;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 620px;
+    }
+
+    .closing-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 700px) {
+      .closing-actions {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .btn-closing-wa,
+    .btn-closing-cal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: var(--radius-btn);
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    @media (min-width: 400px) {
+      .btn-closing-wa,
+      .btn-closing-cal {
+        white-space: nowrap;
+      }
+    }
+
+    .btn-closing-wa {
+      background-color: var(--green);
+      color: var(--black-950);
+    }
+
+    .btn-closing-wa:hover {
+      background-color: #1CE093;
+    }
+
+    .btn-closing-cal {
+      background-color: transparent;
+      border: 2px solid var(--violet);
+      color: var(--white);
+    }
+
+    .btn-closing-cal:hover {
+      background-color: rgba(140, 82, 255, 0.18);
+    }
+
+    .closing-proof {
+      margin: 0;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--black-950);
+      color: rgba(255, 255, 255, 0.78);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 48px 0 28px;
+      font-size: 14px;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 32px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+
+    .footer-logo {
+      height: 40px;
+      width: auto;
+      margin-bottom: 12px;
+    }
+
+    .footer-desc {
+      margin: 0;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.72);
+      max-width: 340px;
+    }
+
+    .footer-heading {
+      margin: 0 0 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--white);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+      display: inline-block;
+      padding: 4px 0;
+    }
+
+    .footer-links a:hover {
+      color: var(--green);
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-top: 20px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    @media (min-width: 600px) {
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-social a {
+      color: rgba(255, 255, 255, 0.68);
+      text-decoration: none;
+      padding: 4px 0;
+    }
+
+    .footer-social a:hover {
+      color: var(--white);
+      text-decoration: underline;
+    }
+  </style>
     <link rel="icon" type="image/png" href="/logo-lezac-mini.png">
     <script src="/analytics.js"></script>
 </head>
 <body>
 
-    <!-- HEADER FIJO -->
-    <header class="header">
-        <a href="https://lezacconsultoria.com" class="header-logo" aria-label="Inicio Lezac Consultoría">
-            <img src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png" alt="Lezac Consultoría">
+  <!-- ========================================================================
+       HEADER FIJO
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="https://lezacconsultoria.com/" aria-label="Lezac Consultoría - Inicio">
+        <img
+          class="brand-logo"
+          src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+          alt="Lezac Consultoría"
+          width="120"
+          height="38">
+      </a>
+      <div class="header-actions">
+        <a
+          class="btn-header-wa"
+          href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita."
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Escribir por WhatsApp a Lezac Consultoría">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.87 11.87 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.32h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.85 9.85 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.44 9.88-9.89 9.88Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z" fill="#25F5A4"/>
+          </svg>
+          <span class="wa-label">Escribinos</span>
         </a>
-        <div class="header-actions">
-            <a href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita" class="btn btn-outline" target="_blank" rel="noopener">WhatsApp</a>
-            <a href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=clientes-que-dejaron-de-comprar" class="btn btn-green" target="_blank" rel="noopener">Agendar asesoría gratuita</a>
+        <a
+          class="btn-header-cta"
+          href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&amp;utm_medium=articulo&amp;utm_campaign=clientes-que-dejaron-de-comprar"
+          target="_blank"
+          rel="noopener noreferrer">
+          <span class="t-xs">Agendar</span>
+          <span class="t-sm">Agendar asesoría</span>
+          <span class="t-md">Agendar asesoría gratuita</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       PORTADA
+       ======================================================================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol class="breadcrumb-list">
+            <li><a href="https://lezacconsultoria.com/">Inicio</a></li>
+            <li class="breadcrumb-sep" aria-hidden="true">/</li>
+            <li><a href="https://lezacconsultoria.com/blog">Blog</a></li>
+            <li class="breadcrumb-sep" aria-hidden="true">/</li>
+            <li aria-current="page">Clientes que dejaron de comprar</li>
+          </ol>
+        </nav>
+
+        <p class="hero-eyebrow">Inteligencia comercial B2B</p>
+
+        <h1 class="hero-title">Clientes Que <span class="h1-underline">Dejaron</span> de Comprar: Cómo Detectarlos a Tiempo</h1>
+
+        <div class="hero-author">
+          <img
+            class="hero-author-img"
+            src="https://lezacconsultoria.com/perfil-leandro.jpg"
+            alt="Lic. Leandro Zacaria"
+            width="40"
+            height="40">
+          <p class="hero-author-meta">
+            Por <a class="hero-author-link" href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener noreferrer">Lic. Leandro Zacaria</a> · Fundador y consultor principal de Lezac Consultoría
+          </p>
         </div>
-    </header>
+      </div>
 
-    <main>
-        <!-- PORTADA -->
-        <section class="hero">
-            <div class="breadcrumb">
-                <a href="https://lezacconsultoria.com">Inicio</a> &rsaquo; 
-                <a href="https://lezacconsultoria.com/blog">Blog</a> &rsaquo; 
-                <span>Clientes que dejaron de comprar</span>
-            </div>
-            
-            <span class="tag">Consultoría de inteligencia comercial</span>
-            
-            <h1>Clientes que dejaron de comprar: cómo detectarlos a tiempo con tus propios datos, sin esperar a que sea tarde</h1>
-            
-            <div class="author-meta">
-                <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Leandro Zacaria">
-                <div class="author-meta-text">
-                    <strong>Leandro Zacaria</strong>
-                    <span>Consultor de inteligencia comercial, Lezac Consultoría</span>
-                </div>
-            </div>
-        </section>
+      <!-- Camino de 5 paradas dibujado en CSS puro -->
+      <div class="hero-roadmap" aria-hidden="true">
+        <p class="hero-roadmap-title">Hoja de ruta · 5 estaciones</p>
+        <svg class="hero-roadmap-svg" viewBox="0 0 320 120" fill="none">
+          <path
+            class="roadmap-path-line"
+            d="M24 88 C70 88, 70 36, 112 36 C154 36, 154 88, 196 88 C238 88, 238 36, 296 36"
+            stroke="#8C52FF"
+            stroke-width="3"
+            stroke-linecap="round" />
+          <g class="roadmap-dot roadmap-dot-1">
+            <circle cx="24" cy="88" r="10" fill="#0A0A0B" stroke="#25F5A4" stroke-width="2.5" />
+            <text x="24" y="92" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">1</text>
+          </g>
+          <g class="roadmap-dot roadmap-dot-2">
+            <circle cx="112" cy="36" r="10" fill="#0A0A0B" stroke="#8C52FF" stroke-width="2.5" />
+            <text x="112" y="40" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">2</text>
+          </g>
+          <g class="roadmap-dot roadmap-dot-3">
+            <circle cx="196" cy="88" r="10" fill="#0A0A0B" stroke="#8C52FF" stroke-width="2.5" />
+            <text x="196" y="92" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">3</text>
+          </g>
+          <g class="roadmap-dot roadmap-dot-4">
+            <circle cx="246" cy="58" r="10" fill="#0A0A0B" stroke="#8C52FF" stroke-width="2.5" />
+            <text x="246" y="62" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">4</text>
+          </g>
+          <g class="roadmap-dot roadmap-dot-5">
+            <circle cx="296" cy="36" r="10" fill="#25F5A4" stroke="#25F5A4" stroke-width="2.5" />
+            <text x="296" y="40" text-anchor="middle" fill="#0A0A0B" font-size="10" font-weight="900">5</text>
+          </g>
+          <text x="24" y="112" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="10">Ciclo</text>
+          <text x="112" y="18" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="10">Fuga</text>
+          <text x="196" y="112" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="10">Listado</text>
+          <text x="296" y="18" text-anchor="middle" fill="rgba(255,255,255,0.65)" font-size="10">Rutina</text>
+        </svg>
+      </div>
+    </div>
+  </section>
 
-        <!-- CONTENIDO PRINCIPAL -->
-        <div class="container layout">
-            <article class="article">
-                
-                <div class="highlight-box">
-                    <p style="margin:0;font-size:18px;font-weight:500;color:var(--c-dark-2);">Un cliente casi nunca avisa que te va a dejar de comprar — primero espacía los pedidos, después achica el ticket, y cuando dejó de comprar del todo ya pasó a ser un cliente inactivo, mucho más caro de recuperar.</p>
-                </div>
+  <!-- ========================================================================
+       CONTENIDO PRINCIPAL DEL ARTÍCULO
+       ======================================================================== -->
+  <main class="article">
 
-                <p>Detectarlo a tiempo con tu propia facturación, sin esperar ese último paso, es lo que marca la diferencia. La clave está en establecer una hoja de ruta con umbrales de alerta temprana y políticas de acción concretas para cada fase. Este enfoque metódico es la base de nuestra <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">consultoría de inteligencia comercial</a>, orientada a proteger tu volumen de ventas activas.</p>
-
-                <!-- BARRA DE RUTA STICKY -->
-                <nav class="route-bar" aria-label="Progreso de lectura">
-                    <div class="route-progress"></div>
-                    <a href="#estacion-15" class="active">15 días</a>
-                    <a href="#estacion-30">30 días</a>
-                    <a href="#estacion-50">50 días</a>
-                </nav>
-
-                <!-- ESTACIÓN 1 -->
-                <section id="estacion-15" class="station right">
-                    <div class="st-intro">
-                        <span style="display:inline-block; font-size:13px; font-weight:700; color:#6B7280; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:8px;">Alerta temprana</span>
-                        <h2>¿Qué hacer cuando un cliente de compra semanal no te compró en 15 días?</h2>
-                        <p>Si un cliente que históricamente compraba una vez por semana (por ejemplo, en el rubro de consumo masivo) lleva 15 días sin pedido, <strong>todavía no hay que presionar</strong>. Por lo general, hay vendedores que insisten de más en esta etapa temprana y el cliente lo toma como desconfianza o presión innecesaria.</p>
-                        <p>La acción correcta en este umbral es solo quedar registrado en el sistema como una señal a seguir, sin que haya una intervención directa del vendedor todavía. Tratar los 15 días como si ya fuera una alarma grave es un error común que genera desgaste, y el cliente lo nota rápidamente.</p>
-                    </div>
-                    <div class="st-card">
-                        <h4>Regla de decisión a los 15 días</h4>
-                        <p><span class="chip-verde">Verde</span> <strong>Sigue su ritmo normal:</strong> Puede que solo tenga sobrestock de la semana anterior. Solo observar.</p>
-                        <p><span class="chip-ambar">Ámbar</span> <strong>Próximo al segundo umbral:</strong> Se registra la pausa internamente para que el supervisor esté al tanto de la tendencia.</p>
-                        <p><span class="chip-rojo" style="text-decoration: line-through; opacity: 0.5;">Rojo</span> (No aplica en esta estación temprana).</p>
-                    </div>
-                </section>
-
-                <!-- ESTACIÓN 2 -->
-                <section id="estacion-30" class="station left">
-                    <div class="st-intro">
-                        <h2>¿Qué cambia a los 30 días sin que un cliente de compra frecuente te vuelva a pedir?</h2>
-                        <p>A los 30 días, la pausa ya no es casualidad. Sin embargo, según la política que se defina por industria, en muchos casos todavía conviene que el vendedor no insista directamente con una actitud de cierre agresivo.</p>
-                        <p>A veces la intervención correcta en esta etapa de fuga temprana es ajustar sutilmente la oferta o afinar el seguimiento, no la presión comercial bruta. Esta política se adapta a cada empresa según su rubro y la dinámica habitual de sus compradores.</p>
-                        
-                        <div class="table-wrapper" style="margin-top: 24px;">
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>Umbral de pausa</th>
-                                        <th>Acción sugerida</th>
-                                        <th>Quién interviene</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td><strong>15 días</strong></td>
-                                        <td>Observar, registrar señal.</td>
-                                        <td>Nadie interviene aún.</td>
-                                    </tr>
-                                    <tr>
-                                        <td><strong>30 días</strong></td>
-                                        <td>Revisar motivo probable sin presionar.</td>
-                                        <td>Vendedor registra pero no insiste agresivamente.</td>
-                                    </tr>
-                                    <tr>
-                                        <td><strong>50 días</strong></td>
-                                        <td>Acción directa de recuperación.</td>
-                                        <td>Equipo de atención telefónica o supervisor.</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                    <div class="st-card">
-                        <h4>El riesgo de los 30 días</h4>
-                        <p>En este punto el cliente todavía está activo en su mente respecto a tu marca, pero ya le dio entrada a la competencia o redujo su propio volumen de ventas. Actuar con inteligencia implica analizar el mix de productos que dejó de llevar antes de llamarlo.</p>
-                    </div>
-                </section>
-
-                <!-- CARRUSEL DE MARCAS -->
-                <div class="marquee" aria-hidden="true">
-                    <div class="marquee-title">Empresas que optimizan su seguimiento comercial</div>
-                    <div class="marquee-inner">
-                        <ul>
-                            <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
-                        </ul>
-                        <ul>
-                            <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
-                        </ul>
-                        <ul>
-                            <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
-                        </ul>
-                        <ul>
-                            <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- ESTACIÓN 3 -->
-                <section id="estacion-50" class="station right">
-                    <div class="st-intro">
-                        <h2>¿Por qué a los 50 días conviene una llamada puntual y no esperar más?</h2>
-                        <p>A los 50 días sin pedido, en rubros de consumo masivo o reposición frecuente, ya hablamos de un cliente en riesgo real de pasar a inactivo. Acá sí conviene una acción directa y puntual — por ejemplo, una llamada de un equipo de atención al cliente (no necesariamente el vendedor de la zona) para entender el motivo concreto: problema de precio, de stock, de atención, o simplemente que empezó a comprarle a otro proveedor.</p>
-                        
-                        <div style="background-color: var(--c-light-bg); padding: 24px; border-radius: 12px; margin-top: 24px; border-left: 4px solid var(--c-danger);">
-                            <span style="display:inline-block; font-size:12px; font-weight:700; color:var(--c-danger); text-transform:uppercase; margin-bottom:8px;">Caso Real</span>
-                            <p style="font-size: 15px; margin-bottom: 0;">En una empresa de consumo masivo se definieron tres umbrales de seguimiento sobre la frecuencia de compra habitual (semanal): a los 15 días sin pedido, el vendedor no insistía; a los 30 días, tampoco se presionaba directamente; recién a los 50 días se activaba una llamada puntual de atención al cliente para entender el motivo de la pausa y, en base a eso, definir la acción de recuperación. La política se ajusta según el rubro y la impronta de cada empresa — no es un esquema rígido, sino un criterio que se calibra con los datos propios.</p>
-                        </div>
-                    </div>
-                    <div class="st-card" style="border-top: 4px solid var(--c-danger);">
-                        <h4>El límite de los 50 días</h4>
-                        <p>Dejar pasar este umbral convierte la "alerta temprana" en una pérdida consolidada. Si el cliente supera los 60 a 90 días, ya requiere estrategias mucho más agresivas y entra en el territorio donde es necesario utilizar herramientas como una <a href="https://lezacconsultoria.com/blog/calculadora-clientes-inactivos" style="color:#D8B4FE;">calculadora de clientes inactivos</a> para medir el daño y la viabilidad de rescate.</p>
-                    </div>
-                </section>
-
-                <!-- SECCIONES FINALES DE CONTEXTO -->
-                <h2>Por qué conviene actuar ahora</h2>
-                <p>Recuperar a un cliente que ya te compró antes es más simple que conseguir uno nuevo desde cero. En un contexto de retracción del consumo, activar a tiempo a los clientes que empiezan a espaciar sus compras es una de las formas más rápidas de sostener la venta sin salir a buscar mercado nuevo.</p>
-
-                <h3>Para quién no es esta metodología</h3>
-                <p>Este sistema no aplica igual para empresas con compra muy esporádica o estacional, donde 15, 30 o 50 días no son umbrales representativos. En esos casos —venta de maquinaria pesada, licitaciones anuales— los umbrales se redefinen y se extienden según el ciclo real de compra del rubro.</p>
-
-                <h3>Qué pasa en la asesoría con nosotros</h3>
-                <p>Durante la charla gratuita, revisamos la frecuencia real de compra de tu base de clientes y definimos los umbrales y las políticas de acción específicas para tu rubro. Es el primer paso para aplicar un <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">seguimiento mes a mes de tus propios datos de venta</a>, completamente sin comprometerte a nada.</p>
-
-                <!-- TARJETA DE SERVICIO ÚNICA -->
-                <div class="service-card">
-                    <div style="flex: 1;">
-                        <h4>Consultoría de inteligencia comercial</h4>
-                        <p>Un consultor trabaja uno a uno sobre tus propios datos de venta, con una plataforma propia y acompañamiento mes a mes, sin permanencia obligatoria.</p>
-                    </div>
-                    <div>
-                        <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial" class="btn btn-purple" style="white-space: nowrap;">Conocer cómo trabajamos</a>
-                    </div>
-                </div>
-
-                <!-- FAQ -->
-                <div class="faq-container">
-                    <h3>Preguntas Frecuentes</h3>
-                    
-                    <div class="faq-item">
-                        <div class="faq-q">¿Cómo sé si un cliente dejó de comprarme sin esperar a que pase mucho tiempo?</div>
-                        <div class="faq-a">Se detecta midiendo la frecuencia de compra histórica de cada cliente y estableciendo umbrales de alerta (por ejemplo, 15 o 30 días sin pedido) sobre la facturación, para intervenir antes de que el vínculo se enfríe y pase a ser inactivo.</div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-q">¿Qué diferencia hay entre un cliente inactivo y un cliente que recién empezó a dejar de comprar?</div>
-                        <div class="faq-a">Un cliente en fuga temprana solo espació su pedido y aún tiene a tu empresa en su radar, requiriendo acciones sutiles; un cliente inactivo ya rompió el hábito de compra, suele requerir un esfuerzo comercial y de descuentos mucho mayor para ser recuperado.</div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-q">¿Necesito un CRM o un software nuevo para hacer este seguimiento?</div>
-                        <div class="faq-a">No obligatoriamente. Con tus propios datos de facturación actuales y un análisis ordenado de la frecuencia, podés armar estos umbrales. El problema rara vez es la falta de software, sino la falta de un método que lea los datos que ya tenés.</div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-q">¿Esto sirve para cualquier rubro o solo para consumo masivo?</div>
-                        <div class="faq-a">Sirve para cualquier pyme o fábrica con venta recurrente. La única diferencia es que en consumo masivo los umbrales son de semanas (15, 30 días), mientras que en rubros de maquinaria o insumos pesados los umbrales se ajustan al ciclo natural de reposición.</div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-q">¿Por qué conviene recuperar un cliente antes que buscar uno nuevo, sobre todo ahora?</div>
-                        <div class="faq-a">Porque el costo de adquisición de un cliente nuevo siempre es más alto que retener a uno que ya superó la barrera de confianza. En un mercado retraído, reactivar clientes que empiezan a espaciar compras sostiene el volumen de forma más rápida y segura.</div>
-                    </div>
-
-                    <div class="faq-item">
-                        <div class="faq-q">¿Cada cuánto hay que revisar esto — a diario, semanal, mensual?</div>
-                        <div class="faq-a">Depende del rubro, pero en empresas con alta frecuencia de pedido la revisión de alertas tempranas suele ser semanal. Así, el equipo de ventas sabe exactamente sobre qué clientes poner foco en los próximos días sin saturar al resto de la cartera.</div>
-                    </div>
-                </div>
-
-                <!-- CAJA DE AUTOR -->
-                <div class="author-box">
-                    <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Leandro Zacaria">
-                    <div>
-                        <p style="font-weight: 700; margin-bottom: 4px; font-size: 16px;">Leandro Zacaria</p>
-                        <p style="font-size: 14px; margin-bottom: 8px;">Consultor de inteligencia comercial, Lezac Consultoría</p>
-                        <p style="font-size: 13px; color: #6B7280; margin-bottom: 8px;">10+ años asesorando distribuidoras, mayoristas y fábricas pyme en Argentina, Paraguay, Bolivia y Uruguay.</p>
-                        <a href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener" style="font-size: 13px; font-weight: 600; color: #7B2FBE;">Ver perfil en LinkedIn &rarr;</a>
-                    </div>
-                </div>
-
-            </article>
+    <!-- Bloque de extracción + primer párrafo + tabla resumen -->
+    <section class="intro-section">
+      <div class="container">
+        <div class="extraction-box">
+          <span class="extraction-label">Respuesta directa</span>
+          <p class="extraction-text">Un cliente mayorista no está inactivo recién a los 60 días sin comprar: lo está cuando supera el doble de su propio ciclo habitual de reposición. Un comercio que pedía cada 12 días y lleva 30 sin hacerlo corre más riesgo que uno que compraba cada 45 y lleva 50. El corte fijo iguala casos que no son iguales.</p>
         </div>
-    </main>
 
-    <!-- CIERRE DE EMBUDO -->
-    <section class="bottom-cta">
-        <h2>Agendá tu asesoría comercial gratuita de 45 minutos</h2>
-        <p>En una charla online revisamos la frecuencia de compra real de tu base de clientes y dónde conviene poner tus umbrales de alerta. Sin contrato inicial.</p>
-        <div class="cta-actions">
-            <a href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita" class="btn btn-outline" target="_blank" rel="noopener">Escribir por WhatsApp</a>
-            <a href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=clientes-que-dejaron-de-comprar" class="btn btn-green" target="_blank" rel="noopener">Agendar asesoría gratuita · 45 min</a>
+        <p>En distribuidoras, mayoristas y fábricas que manejan equipos de entre tres y seis vendedores, es habitual que la facturación mensual tape lo que pasa cuenta por cuenta. En nuestro trabajo de <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">consultoría de inteligencia comercial</a> vemos seguido el mismo patrón en empresas parecidas: cuando alguien nota que un cliente habitual dejó de pedir, hace meses que ya está comprándole a otro proveedor. Esta hoja de ruta en cinco estaciones te muestra el criterio exacto para detectarlo antes de que sea tarde, recuperarlo sin regalar margen y dejar instalada una rutina simple.</p>
+
+        <!-- Tabla resumen candidata a fragmento destacado -->
+        <div class="summary-table-wrap">
+          <table class="summary-table">
+            <caption class="sr-only">Semáforo de estado de clientes según su ciclo propio de compra</caption>
+            <thead>
+              <tr>
+                <th scope="col">Zona</th>
+                <th scope="col">Qué significa</th>
+                <th scope="col">Qué hacer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="chip chip-light-verde">Verde</span></td>
+                <td>Compra dentro de su ciclo normal</td>
+                <td>Sin acción, seguir monitoreando</td>
+              </tr>
+              <tr>
+                <td><span class="chip chip-light-amarillo">Amarillo</span></td>
+                <td>Superó su ciclo, todavía no el doble</td>
+                <td>Llamar para confirmar, no es urgente</td>
+              </tr>
+              <tr>
+                <td><span class="chip chip-light-rojo">Rojo</span></td>
+                <td>Superó el doble de su ciclo propio</td>
+                <td>Acción inmediata, riesgo real de fuga</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <div class="cta-stats">
-            10+ años de experiencia | 100+ empresas asesoradas | Argentina · Paraguay · Bolivia · Uruguay
-        </div>
+      </div>
     </section>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-grid">
-            <div class="footer-col">
-                <img src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png" alt="Lezac Consultoría" class="footer-logo">
-                <p style="max-width: 320px; line-height: 1.6; margin-bottom: 0;">Consultora de inteligencia comercial para PyMEs. Transformamos datos dispersos en decisiones rentables para la calle.</p>
+    <!-- ======================================================================
+         BARRA DE RUTA STICKY (5 PARADAS)
+         ====================================================================== -->
+    <nav class="route-bar" aria-label="Estaciones de la hoja de ruta">
+      <div class="route-progress-track" aria-hidden="true">
+        <div class="route-progress-fill" id="routeProgressFill"></div>
+      </div>
+      <div class="container route-nav">
+        <ol class="route-stops" id="routeStops">
+          <li class="route-stop-item is-active" data-target="estacion-1">
+            <a class="route-stop-link" href="#estacion-1">
+              <span class="route-stop-num">1</span>
+              <span>Cuándo está inactivo</span>
+            </a>
+          </li>
+          <li class="route-stop-item" data-target="estacion-2">
+            <a class="route-stop-link" href="#estacion-2">
+              <span class="route-stop-num">2</span>
+              <span>Por qué no se ve</span>
+            </a>
+          </li>
+          <li class="route-stop-item" data-target="estacion-3">
+            <a class="route-stop-link" href="#estacion-3">
+              <span class="route-stop-num">3</span>
+              <span>Cómo detectarlo</span>
+            </a>
+          </li>
+          <li class="route-stop-item" data-target="estacion-4">
+            <a class="route-stop-link" href="#estacion-4">
+              <span class="route-stop-num">4</span>
+              <span>Cómo recuperarlo</span>
+            </a>
+          </li>
+          <li class="route-stop-item" data-target="estacion-5">
+            <a class="route-stop-link" href="#estacion-5">
+              <span class="route-stop-num">5</span>
+              <span>Cómo evitar que vuelva a pasar</span>
+            </a>
+          </li>
+        </ol>
+        <span class="route-mobile-counter" id="routeMobileCounter" aria-live="polite">1 / 5</span>
+      </div>
+    </nav>
+
+    <!-- ======================================================================
+         ESTACIÓN 1
+         ====================================================================== -->
+    <section class="station-wrapper" id="estacion-1" aria-labelledby="h2-estacion-1">
+      <div class="container">
+        <div class="estacion zig-a">
+          <div class="st-intro">
+            <p class="station-eyebrow">Estación 1 de 5</p>
+            <h2 class="station-title" id="h2-estacion-1">¿Cuándo un cliente mayorista realmente dejó de comprarte?</h2>
+            <p>No es una fecha fija: es relativa al cliente. Si pedía cada 12 días y lleva 30 sin hacerlo, está en zona de riesgo aunque "solo" hayan pasado 30 días. El umbral de alerta es el doble de su ciclo propio de compra, calculado sobre los últimos 12 meses.</p>
+            <div class="formula-box">
+              <span class="formula-label">Cómo se calcula</span>
+              <p class="formula-text">Ciclo propio del cliente (promedio de días entre pedidos en 12 meses) × 2 = umbral de alerta.</p>
             </div>
-            <div class="footer-col">
-                <h5>Servicios</h5>
-                <ul>
-                    <li><a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">Consultoría de inteligencia comercial</a></li>
-                </ul>
+          </div>
+
+          <div class="st-card" data-station="1">
+            <div class="card-header">
+              <p class="card-kicker">Simulador de criterio</p>
+              <span class="card-example-tag">Ejemplo</span>
             </div>
-            <div class="footer-col">
-                <h5>Contacto Directo</h5>
-                <ul>
-                    <li><a href="https://wa.me/5491154107921?text=Hola%2C%20vengo%20del%20blog%20de%20Lezac" target="_blank" rel="noopener">WhatsApp: +54 9 11 5410-7921</a></li>
-                </ul>
+            <p class="card-title">Días sin comprar frente al umbral de alerta</p>
+
+            <fieldset class="scenario-fieldset">
+              <legend class="sr-only">Elegí un escenario de zona de compra</legend>
+              <div class="scenario-options">
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st1-escenario" id="st1-verde" value="verde" checked>
+                  <label class="scenario-label" for="st1-verde">Verde</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st1-escenario" id="st1-amarillo" value="amarillo">
+                  <label class="scenario-label" for="st1-amarillo">Amarillo</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st1-escenario" id="st1-rojo" value="rojo">
+                  <label class="scenario-label" for="st1-rojo">Rojo</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="card-visual">
+              <div class="card-status-row">
+                <span class="chip chip-dark-verde" id="st1-chip">Zona Verde</span>
+                <p class="card-metric-readout" id="st1-readout">Valor ilustrativo: 40 sobre umbral 100</p>
+              </div>
+              <svg class="svg-bar-chart" viewBox="0 0 240 68" aria-hidden="true">
+                <!-- Escala 0 a 200 -> x de 0 a 200 (ancho 200px) -->
+                <text x="0" y="12" fill="rgba(255,255,255,0.75)" font-size="12">Umbral de alerta (100)</text>
+                <rect x="0" y="18" width="200" height="10" rx="5" fill="rgba(255,255,255,0.12)" />
+                <rect x="0" y="18" width="100" height="10" rx="5" fill="#7B2FBE" />
+                <line x1="100" y1="15" x2="100" y2="66" stroke="#7B2FBE" stroke-width="2" stroke-dasharray="3 3" />
+
+                <text x="0" y="46" fill="#FFFFFF" font-size="12" id="st1-bar-label">Días sin comprar (40)</text>
+                <rect x="0" y="52" width="200" height="10" rx="5" fill="rgba(255,255,255,0.12)" />
+                <rect x="0" y="52" width="40" height="10" rx="5" fill="#25F5A4" id="st1-bar-fill" />
+              </svg>
             </div>
+
+            <ul class="rule-highlights" id="st1-rules">
+              <li class="rule-highlight-item is-selected" data-rule="verde"><strong>Verde:</strong> compra dentro de su ciclo normal. Sin acción, seguir monitoreando.</li>
+              <li class="rule-highlight-item" data-rule="amarillo"><strong>Amarillo:</strong> superó su ciclo habitual, pero todavía no llegó al doble. Llamar para confirmar.</li>
+              <li class="rule-highlight-item" data-rule="rojo"><strong>Rojo:</strong> superó el doble de su ciclo propio. Riesgo real de fuga, acción inmediata.</li>
+            </ul>
+          </div>
+
+          <div class="st-detail">
+            <aside class="error-aside">
+              <span class="error-aside-title">Error común</span>
+              <p>Usar el mismo corte de "30 o 60 días sin comprar" para toda la base de clientes, sin diferenciar la frecuencia de compra real de cada uno. Un cliente que compra una vez por trimestre no está inactivo a los 45 días; uno que compraba cada semana, sí.</p>
+              <p>En empresas parecidas suele pasar que el reporte mensual arroja cientos de cuentas "inactivas" mezcladas: comercios que simplemente todavía no tenían que reponer junto a clientes clave que ya cambiaron de distribuidor. Cuando el listado mezcla ruido con urgencia real, el equipo comercial deja de mirarlo y la regla pierde utilidad desde la primera semana.</p>
+            </aside>
+
+            <blockquote class="meeting-quote">
+              <span class="meeting-quote-label">Pregunta para la reunión</span>
+              <p class="meeting-quote-text">"¿Qué porcentaje de nuestra base está en zona roja hoy, sin que nadie lo supiera?"</p>
+            </blockquote>
+          </div>
         </div>
-        <div class="footer-bottom">
-            <div>&copy; 2026 Lezac Consultoría. Todos los derechos reservados.</div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/company/lezac-consultoria" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
-                <a href="https://www.instagram.com/lezacconsultoria" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ESTACIÓN 2
+         ====================================================================== -->
+    <section class="station-wrapper" id="estacion-2" aria-labelledby="h2-estacion-2">
+      <div class="container">
+        <div class="estacion zig-b">
+          <div class="st-intro">
+            <p class="station-eyebrow">Estación 2 de 5</p>
+            <h2 class="station-title" id="h2-estacion-2">¿Por qué la fuga de clientes pasa inadvertida en una distribuidora?</h2>
+            <p>Porque la venta total del mes se sostiene con los clientes que sí compran, tapando la caída individual de los que se fueron enfriando. Ningún vendedor avisa que una cuenta se enfrió, y sin una alerta por cliente, la fuga se descubre recién cuando ya le compra a otro proveedor.</p>
+            <div class="formula-box">
+              <span class="formula-label">Cómo se calcula</span>
+              <p class="formula-text">Cantidad de clientes que compraron este mes ÷ clientes totales del padrón × 100 = % de base activa.</p>
             </div>
+          </div>
+
+          <div class="st-card" data-station="2">
+            <div class="card-header">
+              <p class="card-kicker">Salud del padrón</p>
+              <span class="card-example-tag">Ejemplo</span>
+            </div>
+            <p class="card-title">Porcentaje de base activa sobre el padrón total</p>
+
+            <fieldset class="scenario-fieldset">
+              <legend class="sr-only">Elegí un escenario de porcentaje de base activa</legend>
+              <div class="scenario-options">
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st2-escenario" id="st2-verde" value="verde" checked>
+                  <label class="scenario-label" for="st2-verde">Verde</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st2-escenario" id="st2-amarillo" value="amarillo">
+                  <label class="scenario-label" for="st2-amarillo">Amarillo</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st2-escenario" id="st2-rojo" value="rojo">
+                  <label class="scenario-label" for="st2-rojo">Rojo</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="card-visual">
+              <div class="card-status-row">
+                <span class="chip chip-dark-verde" id="st2-chip">Base saludable</span>
+              </div>
+              <div class="donut-layout">
+                <svg class="svg-donut-chart" viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="14" />
+                  <circle
+                    id="st2-donut-arc"
+                    cx="60"
+                    cy="60"
+                    r="46"
+                    fill="none"
+                    stroke="#25F5A4"
+                    stroke-width="14"
+                    pathLength="100"
+                    stroke-dasharray="75 100"
+                    stroke-linecap="butt"
+                    transform="rotate(-90 60 60)" />
+                </svg>
+                <div class="donut-stats">
+                  <p class="donut-stat-main" id="st2-stat-main">75% activos</p>
+                  <p class="donut-stat-sub" id="st2-stat-sub">25% dormidos en el padrón</p>
+                </div>
+              </div>
+            </div>
+
+            <p class="card-explanation" id="st2-explanation">Ejemplo ilustrativo: tres de cada cuatro cuentas del padrón compran en el período. El foco está en evitar que el 25% restante se enfríe definitivamente.</p>
+          </div>
+
+          <div class="st-detail">
+            <aside class="error-aside">
+              <span class="error-aside-title">Error común</span>
+              <p>Mirar solo "cuánto facturamos este mes" y no "cuántas cuentas distintas compraron". El primer número puede sostenerse mientras el segundo cae.</p>
+              <p>Un aumento de precios o un pedido grande de dos clientes habituales alcanzan para que el cierre mensual parezca estable. Mientras tanto, por lo general hay vendedores que priorizan a quienes ya les atienden el teléfono y postergan a los comercios que dejaron de responder. Sin medir la cantidad de compradores activos mes a mes, la empresa se vuelve cada vez más dependiente de menos cuentas sin notarlo a tiempo.</p>
+            </aside>
+
+            <blockquote class="meeting-quote">
+              <span class="meeting-quote-label">Pregunta para la reunión</span>
+              <p class="meeting-quote-text">"¿Sabemos hoy cuántas cuentas de nuestro padrón compraron este mes, sin contar cuánto?"</p>
+            </blockquote>
+          </div>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <!-- SCRIPT BARRA DE PROGRESO -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const routeBar = document.querySelector('.route-bar');
-            const progressBar = document.querySelector('.route-progress');
-            const stations = document.querySelectorAll('.station');
-            const links = document.querySelectorAll('.route-bar a');
+    <!-- ======================================================================
+         FRANJA DE MARCAS
+         ====================================================================== -->
+    <section class="brands-section" aria-label="Empresas que confían en Lezac Consultoría">
+      <div class="container">
+        <div class="brands-box">
+          <p class="brands-title">Empresas que confían en Lezac</p>
+          <div class="marquee">
+            <div class="marquee-inner">
+              <ul>
+                <li>Bacardi</li>
+                <li>Vitalcan</li>
+                <li>Weilen</li>
+                <li>Proquim</li>
+                <li>Madersa</li>
+                <li>Vaca Fría</li>
+                <li>Distribuidora Gloria</li>
+                <li>Alco</li>
+                <li>Indega</li>
+                <li>Pluscar</li>
+                <li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li>
+                <li>Vitalcan</li>
+                <li>Weilen</li>
+                <li>Proquim</li>
+                <li>Madersa</li>
+                <li>Vaca Fría</li>
+                <li>Distribuidora Gloria</li>
+                <li>Alco</li>
+                <li>Indega</li>
+                <li>Pluscar</li>
+                <li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li>
+                <li>Vitalcan</li>
+                <li>Weilen</li>
+                <li>Proquim</li>
+                <li>Madersa</li>
+                <li>Vaca Fría</li>
+                <li>Distribuidora Gloria</li>
+                <li>Alco</li>
+                <li>Indega</li>
+                <li>Pluscar</li>
+                <li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li>
+                <li>Vitalcan</li>
+                <li>Weilen</li>
+                <li>Proquim</li>
+                <li>Madersa</li>
+                <li>Vaca Fría</li>
+                <li>Distribuidora Gloria</li>
+                <li>Alco</li>
+                <li>Indega</li>
+                <li>Pluscar</li>
+                <li>McCain</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            if (!routeBar || !progressBar || stations.length === 0) return;
+    <!-- ======================================================================
+         ESTACIÓN 3
+         ====================================================================== -->
+    <section class="station-wrapper" id="estacion-3" aria-labelledby="h2-estacion-3">
+      <div class="container">
+        <div class="estacion zig-a">
+          <div class="st-intro">
+            <p class="station-eyebrow">Estación 3 de 5</p>
+            <h2 class="station-title" id="h2-estacion-3">¿Cómo detecto clientes que dejaron de comprar sin un CRM nuevo?</h2>
+            <p>Alcanza con la facturación que ya tenés: cliente, fecha del último pedido y ciclo propio de los últimos 12 meses. No hace falta ninguna herramienta nueva para esta primera foto; el error es intentar automatizarlo antes de tener claro el criterio.</p>
+            <ol>
+              <li>Exportar ventas de los últimos 12 meses por cliente.</li>
+              <li>Calcular el ciclo propio de cada uno (promedio de días entre pedidos).</li>
+              <li>Calcular días transcurridos desde el último pedido.</li>
+              <li>Clasificar en verde, amarillo o rojo según la Estación 1.</li>
+            </ol>
+            <p>Con esa misma foto inicial, en nuestro <a href="https://lezacconsultoria.com/mas-clientes-activos">servicio para recuperar clientes dormidos</a> ordenamos qué cuentas atender primero y en qué zonas conviene reforzar la cobertura comercial.</p>
+          </div>
 
-            function throttle(callee, timeout) {
-                let timer = null;
-                return function perform(...args) {
-                    if (timer) return;
-                    timer = setTimeout(() => {
-                        callee(...args);
-                        clearTimeout(timer);
-                        timer = null;
-                    }, timeout);
-                }
-            }
+          <div class="st-card" data-station="3">
+            <div class="card-header">
+              <p class="card-kicker">Frecuencia de revisión</p>
+              <span class="card-example-tag">Ejemplo</span>
+            </div>
+            <p class="card-title">Cada cuánto se revisa la lista completa (veces por año)</p>
 
-            function updateProgress() {
-                const firstStation = stations[0];
-                const lastStation = stations[stations.length - 1];
-                
-                const startY = firstStation.getBoundingClientRect().top + window.scrollY - window.innerHeight / 2;
-                const endY = lastStation.getBoundingClientRect().bottom + window.scrollY - window.innerHeight / 2;
-                const currentY = window.scrollY;
-                
-                let progress = 0;
-                if (currentY >= startY) {
-                    progress = ((currentY - startY) / (endY - startY)) * 100;
-                }
-                
-                progress = Math.max(0, Math.min(100, progress));
-                progressBar.style.width = progress + '%';
+            <fieldset class="scenario-fieldset">
+              <legend class="sr-only">Elegí cada cuánto se revisa la lista completa</legend>
+              <div class="scenario-options">
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st3-escenario" id="st3-verde" value="verde" checked>
+                  <label class="scenario-label" for="st3-verde">Verde</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st3-escenario" id="st3-amarillo" value="amarillo">
+                  <label class="scenario-label" for="st3-amarillo">Amarillo</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st3-escenario" id="st3-rojo" value="rojo">
+                  <label class="scenario-label" for="st3-rojo">Rojo</label>
+                </div>
+              </div>
+            </fieldset>
 
-                stations.forEach((station, index) => {
-                    const rect = station.getBoundingClientRect();
-                    const link = links[index];
-                    
-                    if (rect.top <= window.innerHeight / 2 && rect.bottom >= 0) {
-                        links.forEach(l => l.classList.remove('active'));
-                        link.classList.add('active');
-                    }
-                    
-                    if (rect.bottom < window.innerHeight / 2) {
-                        link.classList.add('done');
-                    } else {
-                        link.classList.remove('done');
-                    }
-                });
-            }
+            <div class="card-visual">
+              <div class="card-status-row">
+                <span class="chip chip-dark-verde" id="st3-chip">12 veces al año</span>
+                <p class="card-metric-readout" id="st3-readout">Una vez por mes</p>
+              </div>
+              <svg class="svg-bar-chart" viewBox="0 0 240 42" aria-hidden="true">
+                <text x="0" y="12" fill="#FFFFFF" font-size="12" id="st3-bar-label">Revisiones por año: 12 de 12</text>
+                <rect x="0" y="20" width="240" height="12" rx="6" fill="rgba(255,255,255,0.12)" />
+                <rect x="0" y="20" width="240" height="12" rx="6" fill="#25F5A4" id="st3-bar-fill" />
+              </svg>
+            </div>
 
-            window.addEventListener('scroll', throttle(updateProgress, 50));
-            updateProgress(); // init
+            <p class="card-explanation" id="st3-explanation">Ejemplo ilustrativo: revisar la lista una vez por mes permite detectar desvíos cuando el cliente todavía recuerda tu servicio y está abierto a conversar.</p>
+          </div>
+
+          <div class="st-detail">
+            <aside class="error-aside">
+              <span class="error-aside-title">Error común</span>
+              <p>Esperar a tener un CRM instalado para empezar a mirar esto. Mientras tanto, la fuga sigue sin que nadie la vea: el criterio va antes que la herramienta.</p>
+              <p>En empresas parecidas hemos visto proyectos frenados durante meses esperando migrar datos o capacitar al equipo en un sistema nuevo, cuando la información necesaria ya estaba en el archivo de facturación de todos los días. Si todavía no sabés qué regla vas a usar para clasificar una cuenta en rojo ni quién va a llamarla, ningún software resuelve el problema por sí solo.</p>
+            </aside>
+
+            <blockquote class="meeting-quote">
+              <span class="meeting-quote-label">Pregunta para la reunión</span>
+              <p class="meeting-quote-text">"¿Quién arma hoy esta lista en el equipo, y con qué frecuencia real?"</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ESTACIÓN 4
+         ====================================================================== -->
+    <section class="station-wrapper" id="estacion-4" aria-labelledby="h2-estacion-4">
+      <div class="container">
+        <div class="estacion zig-b">
+          <div class="st-intro">
+            <p class="station-eyebrow">Estación 4 de 5</p>
+            <h2 class="station-title" id="h2-estacion-4">¿Cómo recupero un cliente inactivo sin bajar el precio?</h2>
+            <p>El primer contacto no es una oferta, es una pregunta: qué cambió. Bajar el precio de entrada confirma que el cliente puede presionar y lo va a pedir en cada pedido futuro. Primero se entiende el motivo, después se resuelve lo operativo, y recién al final se negocia con una contrapartida real.</p>
+            <ol>
+              <li>Llamar y preguntar qué pasó (no vender).</li>
+              <li>Si el motivo es operativo (entrega, stock, atención), resolverlo.</li>
+              <li>Si el motivo es precio o competencia, ofrecer una condición con contrapartida (volumen o plazo), nunca un descuento libre.</li>
+            </ol>
+            <p>Cuando trabajamos en <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">acompañamiento comercial con datos propios</a>, registrar el motivo real de cada cuenta en rojo evita que el equipo termine discutiendo precio donde el problema era una entrega tarde o un quiebre de stock.</p>
+          </div>
+
+          <div class="st-card" data-station="4">
+            <div class="card-header">
+              <p class="card-kicker">Motivo de la fuga</p>
+              <span class="card-example-tag">Ejemplo</span>
+            </div>
+            <p class="card-title">Probabilidad ilustrativa de recuperar sin bajar precio</p>
+
+            <fieldset class="scenario-fieldset">
+              <legend class="sr-only">Elegí el motivo de la fuga del cliente</legend>
+              <div class="scenario-options scenario-options--stack">
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st4-escenario" id="st4-operativo" value="operativo" checked>
+                  <label class="scenario-label" for="st4-operativo">Problema operativo puntual</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st4-escenario" id="st4-reparte" value="reparte">
+                  <label class="scenario-label" for="st4-reparte">Reparte el pedido con otro proveedor</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st4-escenario" id="st4-precio" value="precio">
+                  <label class="scenario-label" for="st4-precio">Migró del todo por precio o crédito</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="card-visual">
+              <div class="card-status-row">
+                <span class="chip chip-dark-verde" id="st4-chip">Alta recuperación</span>
+                <p class="card-metric-readout" id="st4-readout">Ejemplo: 80 / 100</p>
+              </div>
+              <svg class="svg-bar-chart" viewBox="0 0 240 108" aria-hidden="true">
+                <!-- Operativo: 80 -->
+                <g id="st4-group-operativo" opacity="1">
+                  <text x="0" y="13" fill="#FFFFFF" font-size="12">Operativo (80)</text>
+                  <rect x="0" y="19" width="220" height="10" rx="5" fill="rgba(255,255,255,0.12)" />
+                  <rect x="0" y="19" width="176" height="10" rx="5" fill="#25F5A4" />
+                </g>
+                <!-- Reparte pedido: 50 -->
+                <g id="st4-group-reparte" opacity="0.45">
+                  <text x="0" y="51" fill="#FFFFFF" font-size="12">Reparte pedido (50)</text>
+                  <rect x="0" y="57" width="220" height="10" rx="5" fill="rgba(255,255,255,0.12)" />
+                  <rect x="0" y="57" width="110" height="10" rx="5" fill="#FFC233" />
+                </g>
+                <!-- Migró por precio: 20 -->
+                <g id="st4-group-precio" opacity="0.45">
+                  <text x="0" y="89" fill="#FFFFFF" font-size="12">Migró por precio (20)</text>
+                  <rect x="0" y="95" width="220" height="10" rx="5" fill="rgba(255,255,255,0.12)" />
+                  <rect x="0" y="95" width="44" height="10" rx="5" fill="#EC0543" />
+                </g>
+              </svg>
+            </div>
+
+            <p class="card-explanation" id="st4-explanation">Ejemplo ilustrativo: si el cliente dejó de pedir por una entrega demorada o un faltante puntual, reconocer el error y corregirlo suele bastar para que vuelva sin tocar la lista de precios.</p>
+          </div>
+
+          <div class="st-detail">
+            <aside class="error-aside">
+              <span class="error-aside-title">Error común</span>
+              <p>Ofrecer el mismo descuento a todos los que dejaron de comprar, sin distinguir el motivo real de la fuga.</p>
+              <p>Cuando se dispara una bonificación pareja por WhatsApp o en la primera llamada, pasan dos cosas negativas: por un lado, le regalás margen a clientes que solo esperaban que alguien les resolviera un reclamo administrativo o un faltante de stock; por otro, entrenás a tu base de clientes a espaciar sus pedidos para conseguir un precio especial. Negociar sin diagnóstico previo termina erosionando la rentabilidad del mes.</p>
+            </aside>
+
+            <blockquote class="meeting-quote">
+              <span class="meeting-quote-label">Pregunta para la reunión</span>
+              <p class="meeting-quote-text">"De los últimos clientes recuperados, ¿cuántos volvieron sin que les bajáramos el precio?"</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ESTACIÓN 5
+         ====================================================================== -->
+    <section class="station-wrapper" id="estacion-5" aria-labelledby="h2-estacion-5">
+      <div class="container">
+        <div class="estacion zig-a">
+          <div class="st-intro">
+            <p class="station-eyebrow">Estación 5 de 5</p>
+            <h2 class="station-title" id="h2-estacion-5">¿Cómo armo una rutina para no perder clientes sin darme cuenta?</h2>
+            <p>Con una alerta mensual fija que no dependa de la memoria de nadie: el mismo día de cada mes se actualiza la lista, se asigna un responsable por cuenta en zona roja y se mide cuántas volvieron a comprar al mes siguiente. Sin esa rutina, el trabajo de detectar la fuga se hace una vez y se abandona.</p>
+
+            <ol class="agenda-list">
+              <li class="agenda-item">
+                <span class="agenda-day">Día 1</span>
+                <span class="agenda-desc">Actualizar el listado de ciclos y últimas compras.</span>
+              </li>
+              <li class="agenda-item">
+                <span class="agenda-day">Día 2</span>
+                <span class="agenda-desc">Clasificar en verde/amarillo/rojo y asignar responsable por cuenta roja.</span>
+              </li>
+              <li class="agenda-item">
+                <span class="agenda-day">Semana 2</span>
+                <span class="agenda-desc">Primer contacto a todas las cuentas rojas.</span>
+              </li>
+              <li class="agenda-item">
+                <span class="agenda-day">Fin de mes</span>
+                <span class="agenda-desc">Medir cuántas cuentas rojas volvieron a comprar.</span>
+              </li>
+            </ol>
+
+            <p style="margin-top: 16px;">Si todavía no tenés definido cómo ordenar estos tableros ni qué indicadores mirar en la reunión mensual, un <a href="https://lezacconsultoria.com/">diagnóstico comercial inteligente inicial</a> ayuda a trazar el punto de partida con los datos que ya generás.</p>
+          </div>
+
+          <div class="st-card" data-station="5">
+            <div class="card-header">
+              <p class="card-kicker">Control de continuidad</p>
+              <span class="card-example-tag">Ejemplo</span>
+            </div>
+            <p class="card-title">Estado actual de la rutina mensual</p>
+
+            <fieldset class="scenario-fieldset">
+              <legend class="sr-only">Elegí el estado de la rutina mensual</legend>
+              <div class="scenario-options scenario-options--stack">
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st5-escenario" id="st5-existe-mide" value="existe-mide" checked>
+                  <label class="scenario-label" for="st5-existe-mide">Existe y se mide</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st5-escenario" id="st5-existe-no-mide" value="existe-no-mide">
+                  <label class="scenario-label" for="st5-existe-no-mide">Existe pero no se mide</label>
+                </div>
+                <div class="scenario-option">
+                  <input class="scenario-input" type="radio" name="st5-escenario" id="st5-no-existe" value="no-existe">
+                  <label class="scenario-label" for="st5-no-existe">No existe</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="card-visual">
+              <div class="card-status-row">
+                <span class="chip chip-dark-verde" id="st5-chip">Rutina instalada</span>
+              </div>
+              <ul class="checklist" id="st5-checklist">
+                <li>
+                  <span class="checklist-status is-ok" data-check="lista" aria-hidden="true">✓</span>
+                  <span class="checklist-text">Lista actualizada cada mes</span>
+                </li>
+                <li>
+                  <span class="checklist-status is-ok" data-check="responsable" aria-hidden="true">✓</span>
+                  <span class="checklist-text">Responsable asignado por cuenta</span>
+                </li>
+                <li>
+                  <span class="checklist-status is-ok" data-check="resultado" aria-hidden="true">✓</span>
+                  <span class="checklist-text">Resultado medido al mes siguiente</span>
+                </li>
+              </ul>
+            </div>
+
+            <p class="card-explanation" id="st5-explanation">Ejemplo ilustrativo: con los tres pasos activos, la detección deja de depender de la memoria del dueño y se convierte en un hábito comercial medible.</p>
+          </div>
+
+          <div class="st-detail">
+            <aside class="error-aside">
+              <span class="error-aside-title">Error común</span>
+              <p>Hacer este ejercicio una sola vez, como una foto puntual, y no convertirlo en rutina mensual.</p>
+              <p>Es muy frecuente que, frente a un mes flojo de ventas, el dueño arme el listado de clientes dormidos, lo reparta en una reunión y esa semana se recuperen varias cuentas. El problema aparece al mes siguiente: con la operación diaria encima, nadie vuelve a correr el listado, no se revisa qué pasó con las cuentas pendientes y en un trimestre la base de clientes vuelve exactamente al mismo punto de fuga silenciosa. Para ver el panorama completo, leé <a href="https://lezacconsultoria.com/blog/inteligencia-comercial-para-pymes">qué resuelve la inteligencia comercial para pymes</a>, o medí el costo con la <a href="https://lezacconsultoria.com/blog/calculadora-clientes-inactivos">calculadora de clientes inactivos</a>.</p>
+            </aside>
+
+            <blockquote class="meeting-quote">
+              <span class="meeting-quote-label">Pregunta para la reunión</span>
+              <p class="meeting-quote-text">"¿Quién queda a cargo de esto el mes que viene, y cómo lo vamos a medir?"</p>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         GLOSARIO (6 TÉRMINOS — DEFINEDTERMSET)
+         ====================================================================== -->
+    <section class="glossary-section" id="glosario" aria-labelledby="h2-glosario">
+      <div class="container">
+        <h2 class="section-h2" id="h2-glosario">Glosario clave para trabajar tu base de clientes</h2>
+        <dl class="glossary-grid">
+          <div class="glossary-card">
+            <dt class="glossary-term">Ciclo de reposición</dt>
+            <dd class="glossary-def">Cada cuánto compra un cliente en condiciones normales.</dd>
+          </div>
+          <div class="glossary-card">
+            <dt class="glossary-term">Cliente inactivo / fuga silenciosa</dt>
+            <dd class="glossary-def">Cuenta que superó el doble de su ciclo propio sin comprar.</dd>
+          </div>
+          <div class="glossary-card">
+            <dt class="glossary-term">Padrón</dt>
+            <dd class="glossary-def">El listado completo de clientes de la empresa, compren o no este mes.</dd>
+          </div>
+          <div class="glossary-card">
+            <dt class="glossary-term">Zona roja</dt>
+            <dd class="glossary-def">Clasificación de riesgo alto según la regla de la Estación 1.</dd>
+          </div>
+          <div class="glossary-card">
+            <dt class="glossary-term">Recuperación con contrapartida</dt>
+            <dd class="glossary-def">Reactivar un cliente ofreciendo una condición a cambio de algo (volumen, plazo), nunca un descuento sin pedir nada.</dd>
+          </div>
+          <div class="glossary-card">
+            <dt class="glossary-term">Rutina mensual de seguimiento</dt>
+            <dd class="glossary-def">Revisión fija, con responsable y medición, no una revisión puntual.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FAQ (7 PREGUNTAS, H3 SIN NUMERAR, 40-75 PALABRAS CADA UNA)
+         ====================================================================== -->
+    <section class="faq-section" id="preguntas-frecuentes" aria-labelledby="h2-faq">
+      <div class="container">
+        <h2 class="section-h2" id="h2-faq">Preguntas frecuentes</h2>
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 class="faq-q">¿Cuántos días sin comprar hacen que un cliente mayorista esté inactivo?</h3>
+            <p>No existe un número universal de días para toda la empresa. Un cliente mayorista entra en inactividad cuando supera el doble de su propio ciclo de reposición, calculado sobre sus pedidos de los últimos 12 meses. Usar un corte fijo de 30 o 60 días mezcla cuentas que compran cada semana con otras que reponen una vez por trimestre.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿Qué le digo a un cliente que dejó de comprarme sin sonar desesperado?</h3>
+            <p>El primer contacto se enfoca en escuchar, no en pasar una oferta. Alcanza con un llamado breve y directo: mencionar que notaste que hace un tiempo no hacen pedido y preguntar si hubo algún inconveniente con entregas, mercadería o atención. Esa postura profesional abre una conversación honesta y permite identificar el motivo real antes de proponer una solución.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿Tengo que bajar el precio para recuperar un cliente inactivo?</h3>
+            <p>No. Bajar el precio en el primer contacto enseña al comprador que espaciar pedidos le consigue descuentos y daña tu margen. La prioridad es detectar si hubo una falla operativa y corregirla. Si la objeción es comercial, se negocia una condición puntual con contrapartida concreta, como volumen mínimo o plazo de pago, tal como aplicamos para <a href="https://lezacconsultoria.com/mas-clientes-activos">recuperar clientes inactivos sin bajar precios</a>.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿Esto sirve si no tengo un CRM, solo facturo en un sistema básico?</h3>
+            <p>Sí, funciona perfectamente sin un CRM. Para armar el primer semáforo de clientes solo necesitás exportar de tu sistema de facturación los últimos 12 meses de ventas con nombre de cliente y fecha de cada comprobante. Con esos dos datos calculás el ciclo propio y los días desde la última compra en una planilla simple.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿Cada cuánto tengo que revisar esta lista?</h3>
+            <p>La frecuencia recomendada es una vez por mes, en una fecha fija del calendario comercial. Revisarla solo una vez al año o cada trimestre deja pasar varias semanas clave en las que el cliente consolida su vínculo con otro proveedor. Una revisión mensual permite asignar responsables rápido y medir al cierre del mes siguiente cuántas cuentas volvieron a pedir.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿En qué se diferencia esto de una campaña de fidelización?</h3>
+            <p>Una campaña de fidelización envía beneficios o mensajes generales a toda la base de clientes por igual, sin distinguir quién está comprando bien y quién se está yendo. Este método trabaja con alertas individuales basadas en el comportamiento de compra real de cada cuenta, priorizando el contacto uno a uno sobre los comercios que efectivamente entraron en riesgo de fuga.</p>
+          </article>
+
+          <article class="faq-item">
+            <h3 class="faq-q">¿Para qué tipo de empresa no sirve este método?</h3>
+            <p>Este método no aplica a negocios que recién arrancan y todavía no cuentan con al menos 12 meses de historial de ventas por cliente, ni a empresas de venta única donde el comprador no tiene reposición recurrente. Está diseñado para distribuidoras, mayoristas y fábricas B2B con recompra periódica y un padrón estable de clientes comerciales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CAJA DEL AUTOR
+         ====================================================================== -->
+    <section class="author-section" aria-label="Sobre el autor">
+      <div class="container">
+        <div class="author-box">
+          <img
+            class="author-box-img"
+            src="https://lezacconsultoria.com/perfil-leandro.jpg"
+            alt="Lic. Leandro Zacaria"
+            width="72"
+            height="72">
+          <div>
+            <p class="author-box-kicker">Escrito por</p>
+            <p class="author-box-name">Lic. Leandro Zacaria</p>
+            <p class="author-box-role">Fundador y consultor principal de Lezac Consultoría</p>
+            <p class="author-box-bio">Acompaña a dueños y gerentes comerciales de distribuidoras, mayoristas y fábricas a ordenar sus decisiones con datos reales. Lezac Consultoría cuenta con 10+ años de trayectoria y 100+ empresas asesoradas en Argentina, Paraguay, Bolivia y Uruguay.</p>
+            <a class="author-box-link" href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener noreferrer">Ver perfil en LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         GRILLA DE SERVICIOS
+         ====================================================================== -->
+    <section class="services-section" aria-labelledby="h2-servicios">
+      <div class="container">
+        <h2 class="section-h2" id="h2-servicios">Cómo podemos trabajar esto sobre tus propios datos</h2>
+        <div class="services-grid">
+          <article class="service-card service-card--featured">
+            <div>
+              <span class="service-badge">El servicio de esta guía</span>
+              <p class="service-name">+Clientes Activos</p>
+              <p class="service-desc">Recuperamos clientes dormidos y sumamos puntos de venta sin atender, con geolocalización, censo y ruteo comercial. Más clientes, más ventas.</p>
+            </div>
+            <a class="btn-service-primary" href="https://lezacconsultoria.com/mas-clientes-activos">Conocer cómo trabajamos</a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <p class="service-name">Consultoría de Inteligencia Comercial</p>
+              <p class="service-desc">Un consultor trabaja uno a uno sobre tus propios datos de venta, con una plataforma propia y acompañamiento mes a mes, sin permanencia obligatoria.</p>
+            </div>
+            <a class="service-text-link" href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">Ver consultoría de inteligencia comercial</a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <p class="service-name">Diagnóstico Comercial</p>
+              <p class="service-desc">30 minutos para ordenar tu negocio y vender mejor, el primer paso antes de cualquier proyecto.</p>
+            </div>
+            <a class="service-text-link" href="https://lezacconsultoria.com/">Conocer el diagnóstico comercial inteligente</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CIERRE (CTA ÚNICA)
+         ====================================================================== -->
+    <section class="closing-section" aria-labelledby="h2-cierre">
+      <div class="container closing-inner">
+        <h2 class="closing-title" id="h2-cierre">Agendá tu asesoría comercial gratuita de 45 minutos</h2>
+        <p class="closing-text">En una charla online vemos cómo está hoy tu base de clientes, si hay fuga silenciosa y qué alcance tendría ordenarlo. Sin contrato inicial.</p>
+        <div class="closing-actions">
+          <a
+            class="btn-closing-wa"
+            href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita."
+            target="_blank"
+            rel="noopener noreferrer">Escribir por WhatsApp</a>
+          <a
+            class="btn-closing-cal"
+            href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&amp;utm_medium=articulo&amp;utm_campaign=clientes-que-dejaron-de-comprar"
+            target="_blank"
+            rel="noopener noreferrer">Agendar asesoría gratuita · 45 min</a>
+        </div>
+        <p class="closing-proof">+10 años de experiencia · +100 empresas asesoradas en Argentina, Paraguay, Bolivia y Uruguay.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img
+            class="footer-logo"
+            src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+            alt="Lezac Consultoría"
+            width="114"
+            height="40">
+          <p class="footer-desc">Consultora de inteligencia comercial B2B para distribuidoras, mayoristas y fábricas. Método y criterio para decidir con tus propios datos de venta.</p>
+        </div>
+
+        <div>
+          <p class="footer-heading">Servicios</p>
+          <ul class="footer-links">
+            <li><a href="https://lezacconsultoria.com/mas-clientes-activos">+Clientes Activos</a></li>
+            <li><a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">Consultoría de Inteligencia Comercial</a></li>
+            <li><a href="https://lezacconsultoria.com/">Diagnóstico comercial inteligente</a></li>
+            <li><a href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita." target="_blank" rel="noopener noreferrer">WhatsApp Ventas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-heading">Contacto</p>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5491154107921?text=Hola%2C%20vi%20la%20gu%C3%ADa%20de%20clientes%20que%20dejaron%20de%20comprar%20en%20el%20blog%20de%20Lezac%20y%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita." target="_blank" rel="noopener noreferrer">WhatsApp: +54 9 11 5410-7921</a></li>
+            <li>Argentina · Paraguay · Bolivia · Uruguay</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© Lezac Consultoría. Todos los derechos reservados.</span>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/lezac-consultoria" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.instagram.com/lezacconsultoria.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       JAVASCRIPT PURO (INTERACTIVIDAD Y BARRA DE RUTA)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      try {
+        /* 1. Activar subrayado animado de la palabra "Dejaron" en el H1 */
+        window.addEventListener('DOMContentLoaded', function () {
+          document.body.classList.add('loaded');
         });
-    </script>
+
+        /* 2. Barra de ruta sticky: progreso y parada activa con throttle */
+        var progressFill = document.getElementById('routeProgressFill');
+        var stopItems = Array.prototype.slice.call(document.querySelectorAll('#routeStops .route-stop-item'));
+        var mobileCounter = document.getElementById('routeMobileCounter');
+        var stationEls = stopItems.map(function (item) {
+          return document.getElementById(item.getAttribute('data-target'));
+        }).filter(Boolean);
+
+        function getDocTop(el) {
+          return el.getBoundingClientRect().top + window.scrollY;
+        }
+
+        function updateRouteProgress() {
+          if (!stationEls.length || !progressFill) {
+            return;
+          }
+
+          var scrollY = window.scrollY;
+          var headerOffset = 140;
+          var firstTop = getDocTop(stationEls[0]);
+          var lastEl = stationEls[stationEls.length - 1];
+          var lastBottom = getDocTop(lastEl) + lastEl.offsetHeight - window.innerHeight * 0.4;
+          var totalSpan = Math.max(1, lastBottom - firstTop);
+          var rawProgress = ((scrollY + headerOffset - firstTop) / totalSpan) * 100;
+          var clampedProgress = Math.max(0, Math.min(100, rawProgress));
+          progressFill.style.width = clampedProgress.toFixed(1) + '%';
+
+          var activeIndex = 0;
+          for (var i = 0; i < stationEls.length; i++) {
+            var topPos = getDocTop(stationEls[i]) - headerOffset - 40;
+            if (scrollY >= topPos) {
+              activeIndex = i;
+            }
+          }
+
+          for (var j = 0; j < stopItems.length; j++) {
+            stopItems[j].classList.toggle('is-active', j === activeIndex);
+            stopItems[j].classList.toggle('is-visited', j < activeIndex);
+          }
+
+          if (mobileCounter) {
+            mobileCounter.textContent = (activeIndex + 1) + ' / ' + stopItems.length;
+          }
+        }
+
+        var scrollTimer = null;
+        window.addEventListener('scroll', function () {
+          if (scrollTimer !== null) {
+            return;
+          }
+          scrollTimer = window.setTimeout(function () {
+            scrollTimer = null;
+            updateRouteProgress();
+          }, 50);
+        }, { passive: true });
+
+        var mqDesktop = window.matchMedia('(min-width: 900px)');
+        if (typeof mqDesktop.addEventListener === 'function') {
+          mqDesktop.addEventListener('change', updateRouteProgress);
+        }
+        updateRouteProgress();
+
+        /* 3. Estación 1: Simulador de umbral de alerta */
+        var st1Data = {
+          verde: {
+            value: 40,
+            color: '#25F5A4',
+            chipClass: 'chip chip-dark-verde',
+            chipText: 'Zona Verde',
+            readout: 'Valor ilustrativo: 40 sobre umbral 100',
+            barLabel: 'Días sin comprar (40)'
+          },
+          amarillo: {
+            value: 90,
+            color: '#FFC233',
+            chipClass: 'chip chip-dark-amarillo',
+            chipText: 'Zona Amarilla',
+            readout: 'Valor ilustrativo: 90 sobre umbral 100',
+            barLabel: 'Días sin comprar (90)'
+          },
+          rojo: {
+            value: 160,
+            color: '#EC0543',
+            chipClass: 'chip chip-dark-rojo',
+            chipText: 'Zona Roja',
+            readout: 'Valor ilustrativo: 160 sobre umbral 100',
+            barLabel: 'Días sin comprar (160)'
+          }
+        };
+
+        var st1Radios = document.querySelectorAll('input[name="st1-escenario"]');
+        var st1Chip = document.getElementById('st1-chip');
+        var st1Readout = document.getElementById('st1-readout');
+        var st1BarLabel = document.getElementById('st1-bar-label');
+        var st1BarFill = document.getElementById('st1-bar-fill');
+        var st1Rules = document.querySelectorAll('#st1-rules .rule-highlight-item');
+
+        Array.prototype.forEach.call(st1Radios, function (radio) {
+          radio.addEventListener('change', function () {
+            var cfg = st1Data[radio.value];
+            if (!cfg) {
+              return;
+            }
+            st1Chip.className = cfg.chipClass;
+            st1Chip.textContent = cfg.chipText;
+            st1Readout.textContent = cfg.readout;
+            st1BarLabel.textContent = cfg.barLabel;
+            st1BarFill.setAttribute('width', String(cfg.value));
+            st1BarFill.setAttribute('fill', cfg.color);
+
+            Array.prototype.forEach.call(st1Rules, function (rule) {
+              rule.classList.toggle('is-selected', rule.getAttribute('data-rule') === radio.value);
+            });
+          });
+        });
+
+        /* 4. Estación 2: Dona de % de base activa */
+        var st2Data = {
+          verde: {
+            active: 75,
+            dormant: 25,
+            chipClass: 'chip chip-dark-verde',
+            chipText: 'Base saludable',
+            explanation: 'Ejemplo ilustrativo: tres de cada cuatro cuentas del padrón compran en el período. El foco está en evitar que el 25% restante se enfríe definitivamente.'
+          },
+          amarillo: {
+            active: 60,
+            dormant: 40,
+            chipClass: 'chip chip-dark-amarillo',
+            chipText: 'Señal de alerta',
+            explanation: 'Ejemplo ilustrativo: el 40% del padrón no compró en el período. La facturación total puede sostenerse, pero la base ya empieza a achicarse.'
+          },
+          rojo: {
+            active: 40,
+            dormant: 60,
+            chipClass: 'chip chip-dark-rojo',
+            chipText: 'Fuga avanzada',
+            explanation: 'Ejemplo ilustrativo: más de la mitad del padrón está dormida. La empresa depende de pocas cuentas activas y urge un plan de contacto.'
+          }
+        };
+
+        var st2Radios = document.querySelectorAll('input[name="st2-escenario"]');
+        var st2Chip = document.getElementById('st2-chip');
+        var st2Arc = document.getElementById('st2-donut-arc');
+        var st2Main = document.getElementById('st2-stat-main');
+        var st2Sub = document.getElementById('st2-stat-sub');
+        var st2Exp = document.getElementById('st2-explanation');
+
+        Array.prototype.forEach.call(st2Radios, function (radio) {
+          radio.addEventListener('change', function () {
+            var cfg = st2Data[radio.value];
+            if (!cfg) {
+              return;
+            }
+            st2Chip.className = cfg.chipClass;
+            st2Chip.textContent = cfg.chipText;
+            st2Arc.setAttribute('stroke-dasharray', cfg.active + ' 100');
+            st2Main.textContent = cfg.active + '% activos';
+            st2Sub.textContent = cfg.dormant + '% dormidos en el padrón';
+            st2Exp.textContent = cfg.explanation;
+          });
+        });
+
+        /* 5. Estación 3: Frecuencia anual de revisión */
+        var st3Data = {
+          verde: {
+            count: 12,
+            width: 240,
+            color: '#25F5A4',
+            chipClass: 'chip chip-dark-verde',
+            chipText: '12 veces al año',
+            readout: 'Una vez por mes',
+            barLabel: 'Revisiones por año: 12 de 12',
+            explanation: 'Ejemplo ilustrativo: revisar la lista una vez por mes permite detectar desvíos cuando el cliente todavía recuerda tu servicio y está abierto a conversar.'
+          },
+          amarillo: {
+            count: 4,
+            width: 80,
+            color: '#FFC233',
+            chipClass: 'chip chip-dark-amarillo',
+            chipText: '4 veces al año',
+            readout: 'Una vez por trimestre',
+            barLabel: 'Revisiones por año: 4 de 12',
+            explanation: 'Ejemplo ilustrativo: mirar la lista cada tres meses llega tarde para clientes de ciclo semanal o quincenal, que ya pueden haber cambiado de proveedor.'
+          },
+          rojo: {
+            count: 0,
+            width: 6,
+            color: '#EC0543',
+            chipClass: 'chip chip-dark-rojo',
+            chipText: '0 veces al año',
+            readout: 'Nunca se revisa',
+            barLabel: 'Revisiones por año: 0 de 12',
+            explanation: 'Ejemplo ilustrativo: sin revisión periódica, la fuga de clientes solo se percibe cuando cae fuerte la facturación o cuando un vendedor comenta la pérdida al pasar.'
+          }
+        };
+
+        var st3Radios = document.querySelectorAll('input[name="st3-escenario"]');
+        var st3Chip = document.getElementById('st3-chip');
+        var st3Readout = document.getElementById('st3-readout');
+        var st3BarLabel = document.getElementById('st3-bar-label');
+        var st3BarFill = document.getElementById('st3-bar-fill');
+        var st3Exp = document.getElementById('st3-explanation');
+
+        Array.prototype.forEach.call(st3Radios, function (radio) {
+          radio.addEventListener('change', function () {
+            var cfg = st3Data[radio.value];
+            if (!cfg) {
+              return;
+            }
+            st3Chip.className = cfg.chipClass;
+            st3Chip.textContent = cfg.chipText;
+            st3Readout.textContent = cfg.readout;
+            st3BarLabel.textContent = cfg.barLabel;
+            st3BarFill.setAttribute('width', String(cfg.width));
+            st3BarFill.setAttribute('fill', cfg.color);
+            st3Exp.textContent = cfg.explanation;
+          });
+        });
+
+        /* 6. Estación 4: Motivo de la fuga y barras comparativas */
+        var st4Data = {
+          operativo: {
+            chipClass: 'chip chip-dark-verde',
+            chipText: 'Alta recuperación',
+            readout: 'Ejemplo: 80 / 100',
+            explanation: 'Ejemplo ilustrativo: si el cliente dejó de pedir por una entrega demorada o un faltante puntual, reconocer el error y corregirlo suele bastar para que vuelva sin tocar la lista de precios.'
+          },
+          reparte: {
+            chipClass: 'chip chip-dark-amarillo',
+            chipText: 'Recuperación media',
+            readout: 'Ejemplo: 50 / 100',
+            explanation: 'Ejemplo ilustrativo: cuando el cliente reparte pedidos con otro proveedor, recuperar participación exige entender qué rubros dejó de comprarte y mejorar frecuencia o servicio.'
+          },
+          precio: {
+            chipClass: 'chip chip-dark-rojo',
+            chipText: 'Recuperación exigente',
+            readout: 'Ejemplo: 20 / 100',
+            explanation: 'Ejemplo ilustrativo: si migró del todo por precio o crédito, bajar el precio sin contrapartida no conviene; solo se evalúa una condición especial a cambio de volumen o plazo asegurado.'
+          }
+        };
+
+        var st4Radios = document.querySelectorAll('input[name="st4-escenario"]');
+        var st4Chip = document.getElementById('st4-chip');
+        var st4Readout = document.getElementById('st4-readout');
+        var st4Exp = document.getElementById('st4-explanation');
+        var st4Groups = {
+          operativo: document.getElementById('st4-group-operativo'),
+          reparte: document.getElementById('st4-group-reparte'),
+          precio: document.getElementById('st4-group-precio')
+        };
+
+        Array.prototype.forEach.call(st4Radios, function (radio) {
+          radio.addEventListener('change', function () {
+            var cfg = st4Data[radio.value];
+            if (!cfg) {
+              return;
+            }
+            st4Chip.className = cfg.chipClass;
+            st4Chip.textContent = cfg.chipText;
+            st4Readout.textContent = cfg.readout;
+            st4Exp.textContent = cfg.explanation;
+
+            Object.keys(st4Groups).forEach(function (key) {
+              if (st4Groups[key]) {
+                st4Groups[key].setAttribute('opacity', key === radio.value ? '1' : '0.4');
+              }
+            });
+          });
+        });
+
+        /* 7. Estación 5: Checklist de estado de la rutina */
+        var st5Data = {
+          'existe-mide': {
+            chipClass: 'chip chip-dark-verde',
+            chipText: 'Rutina instalada',
+            checks: { lista: true, responsable: true, resultado: true },
+            explanation: 'Ejemplo ilustrativo: con los tres pasos activos, la detección deja de depender de la memoria del dueño y se convierte en un hábito comercial medible.'
+          },
+          'existe-no-mide': {
+            chipClass: 'chip chip-dark-amarillo',
+            chipText: 'Rutina incompleta',
+            checks: { lista: true, responsable: true, resultado: false },
+            explanation: 'Ejemplo ilustrativo: se arma la lista y se reparten cuentas, pero sin medir al mes siguiente cuántas volvieron a comprar no se sabe si el seguimiento funcionó.'
+          },
+          'no-existe': {
+            chipClass: 'chip chip-dark-rojo',
+            chipText: 'Sin rutina',
+            checks: { lista: false, responsable: false, resultado: false },
+            explanation: 'Ejemplo ilustrativo: sin fecha fija ni responsable asignado, el control de fuga silenciosa queda sujeto a urgencias y se abandona al primer mes ocupado.'
+          }
+        };
+
+        var st5Radios = document.querySelectorAll('input[name="st5-escenario"]');
+        var st5Chip = document.getElementById('st5-chip');
+        var st5Exp = document.getElementById('st5-explanation');
+        var st5CheckEls = document.querySelectorAll('#st5-checklist [data-check]');
+
+        Array.prototype.forEach.call(st5Radios, function (radio) {
+          radio.addEventListener('change', function () {
+            var cfg = st5Data[radio.value];
+            if (!cfg) {
+              return;
+            }
+            st5Chip.className = cfg.chipClass;
+            st5Chip.textContent = cfg.chipText;
+            st5Exp.textContent = cfg.explanation;
+
+            Array.prototype.forEach.call(st5CheckEls, function (el) {
+              var key = el.getAttribute('data-check');
+              var ok = Boolean(cfg.checks[key]);
+              el.className = 'checklist-status ' + (ok ? 'is-ok' : 'is-fail');
+              el.textContent = ok ? '✓' : '✗';
+            });
+          });
+        });
+      } catch (err) {
+        if (window.console && typeof window.console.error === 'function') {
+          window.console.error('Error en la inicialización de la hoja de ruta:', err);
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
