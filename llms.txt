@@ -15,6 +15,9 @@
 
 ## Blog
 - [Blog de inteligencia comercial](https://lezacconsultoria.com/blog)
+- [CRM a Medida o Enlatado para Distribuidoras: Comparativa Real](https://lezacconsultoria.com/blog/crm-a-medida-o-enlatado-distribuidoras): Comparativa cara a cara entre CRM enlatado y herramienta comercial a medida para distribuidoras. Incluye selector interactivo de perfil y matriz real.
+- [Cómo armar objetivos y comisiones para vendedores en tu distribuidora](https://lezacconsultoria.com/blog/objetivos-comisiones-vendedores-distribuidora): Playbook para armar objetivos y comisiones de vendedores en tu distribuidora sin regalar margen. Incluye simulador variable y checklist operativo.
+- [Cómo Reemplazar Excel por un Sistema de Control a Medida en tu PyME](https://lezacconsultoria.com/blog/reemplazar-excel-sistema-control-pyme): Cómo reemplazar planillas de Excel críticas por un sistema de control a medida en tu pyme sin cambiar tu facturación. Incluye calculadora interactiva.
 - [Automatizar procesos administrativos con IA en una pyme: por dónde empezar](https://lezacconsultoria.com/blog/automatizar-procesos-administrativos-ia-pyme): Cómo automatizar facturas, cobranzas y pedidos con IA en una pyme: qué resolver primero, qué no automatizar y cuántas horas se van hoy a mano.
 - [Clientes Que Dejaron de Comprar: Cómo Detectarlos a Tiempo](https://lezacconsultoria.com/blog/clientes-que-dejaron-de-comprar): Cómo detectar a tiempo clientes que dejaron de comprar: señales de alerta, rutina mensual de revisión y el rol de la consultoría de inteligencia comercial.
 - [Consultoría de IA para pymes: qué automatizar primero en una distribuidora, mayorista o fábrica](https://lezacconsultoria.com/blog/consultoria-ia-pymes-que-automatizar): Cómo elegir qué automatizar primero con inteligencia artificial en una pyme: criterios y ejemplos reales para distribuidoras, mayoristas y fábricas.

@@ -50,9 +50,27 @@
   </url>
   <url>
     <loc>https://lezacconsultoria.com/blog</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://lezacconsultoria.com/blog/crm-a-medida-o-enlatado-distribuidoras</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lezacconsultoria.com/blog/objetivos-comisiones-vendedores-distribuidora</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lezacconsultoria.com/blog/reemplazar-excel-sistema-control-pyme</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://lezacconsultoria.com/blog/automatizar-procesos-administrativos-ia-pyme</loc>
