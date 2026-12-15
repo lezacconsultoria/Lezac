@@ -321,11 +321,11 @@ def index_page(arts):
               + h1('Blog de', 'inteligencia comercial', 'text-4xl md:text-5xl')
               + '<p class="text-base md:text-lg text-on-surface-variant font-light max-w-2xl mx-auto leading-relaxed">Ideas prácticas para gestionar mejor tu equipo, tus clientes y tus datos de venta.</p>'
               '</div></section>')
-    cards = f'<ul class="grid grid-cols-1 md:grid-cols-2 gap-5 {ODD}">'
+    cards = '<ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">'
     for a in arts:
-        cards += (f'<li><a href="/blog/{a["slug"]}" class="liquid-glass rounded-2xl p-7 flex flex-col gap-4 h-full transition-transform duration-300 hover:-translate-y-1" style="{GLOW}">'
+        cards += (f'<li><a href="/blog/{a["slug"]}" class="liquid-glass rounded-2xl p-6 flex flex-col gap-4 h-full transition-transform duration-300 hover:-translate-y-1" style="{GLOW}">'
                   f'<div class="flex items-center justify-between gap-3">{chip(a["category"])}<span class="text-xs text-on-surface-variant">{a["read_minutes"]} min de lectura</span></div>'
-                  f'<h2 class="text-xl md:text-2xl font-black text-white leading-snug">{E(a["h1"])}</h2>'
+                  f'<h2 class="text-lg md:text-xl font-black text-white leading-snug">{E(a["h1"])}</h2>'
                   f'<p class="text-sm text-on-surface-variant leading-relaxed">{E(a["description"])}</p>'
                   f'<div class="mt-auto flex items-center justify-between text-sm"><time datetime="{a["date"]}" class="text-on-surface-variant">{fdate(a["date"])}</time>'
                   '<span class="font-semibold accent">Leer artículo →</span></div></a></li>')
@@ -333,7 +333,7 @@ def index_page(arts):
     cta = cta_final('¿Querés aplicarlo en tu empresa?', 'Contanos cómo trabajan hoy y vemos por dónde conviene empezar.',
                     [btn('Agendar una charla', CAL, 'primary', 'calendar_today'), btn('Ver servicios', '/', 'secondary')],
                     'Sin contrato inicial. Alcance y presupuesto a tu medida.')
-    return shell('blog', title, desc, path, ld, hero_x + section(cards, reveal=False) + cta)
+    return shell('blog', title, desc, path, ld, hero_x + section(cards, width='max-w-7xl', reveal=False) + cta)
 
 
 def update_sitemap(arts):
