@@ -404,7 +404,7 @@ def index_page(arts):
             .replace('{{GRID}}', ''.join(_card(a) for a in resto)).replace('{{N}}', str(len(arts))))
     css = '\n' + (HUB / 'blog_hub.css').read_text(encoding='utf-8')
     js = '\n' + (HUB / 'blog_hub.js').read_text(encoding='utf-8')
-    out = shell('blog', title, desc, path, ld, '<div style="padding-top:65px">' + body + '</div>', extra_css=css, extra_js=js)
+    out = shell('blog', title, desc, path, ld, '<div style="padding-top:20px">' + body + '</div>', extra_css=css, extra_js=js)
     return out.replace(OG_IMAGE, SITE + '/blog/blog-index.webp')
 
 

@@ -1051,7 +1051,21 @@ font-size: 1.625rem;
 grid-template-columns: repeat(3, 1fr);
 column-gap: 24px;
 row-gap: 30px;
-}}</style>
+}}@media (min-width: 1024px){
+.blog-hero{padding-top:20px;padding-bottom:32px}
+.hero-inner{max-width:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:72px;align-items:end}
+.hero-inner>.hero-eyebrow,.hero-inner>.hero-title,.hero-inner>.hero-subtitle{grid-column:1}
+.hero-inner>.hero-subtitle{margin-bottom:0}
+.hero-inner>.search-wrapper{grid-column:2;grid-row:2;max-width:none;align-self:center}
+.hero-inner>.search-status{grid-column:2;grid-row:3;margin:14px 0 0}
+}
+.breadcrumb-bar{padding-top:6px;padding-bottom:0}
+@media (min-width: 1024px){
+.hero-inner>.search-wrapper{grid-row:3;align-self:end}
+.hero-inner>.search-status{grid-row:4;margin:12px 0 0}
+.hero-inner>.hero-eyebrow,.hero-inner>.hero-title,.hero-inner>.hero-subtitle{grid-row:auto}
+}
+</style>
 </head>
 <body class="bg-surface selection:bg-primary/30 selection:text-white">
 <!--lz:nav--><nav id="lezac-nav" class="fixed top-0 left-0 right-0 z-50 px-4 md:px-8 lg:px-12" style="background: rgba(10,10,11,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(255,255,255,0.05);">
@@ -1112,7 +1126,7 @@ row-gap: 30px;
   </div>
 </nav><!--/lz:nav-->
 <main>
-<div style="padding-top:65px"><div class="breadcrumb-bar">
+<div style="padding-top:20px"><div class="breadcrumb-bar">
     <nav class="bh-container" aria-label="Ruta de navegación">
       <ol class="breadcrumb-list">
         <li><a href="https://lezacconsultoria.com/" class="breadcrumb-link">Inicio</a></li>
@@ -1145,7 +1159,7 @@ row-gap: 30px;
             <input type="search"
                    id="blog-search"
                    class="search-input"
-                   placeholder="Buscá por tema, ej: rentabilidad, WhatsApp, vendedores..."
+                   placeholder="Buscá: rentabilidad, WhatsApp, vendedores..."
                    autocomplete="off"
                    aria-describedby="search-results-status">
             <button type="button"
