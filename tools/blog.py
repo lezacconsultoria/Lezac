@@ -301,39 +301,111 @@ def article_page(a):
     return out
 
 
+# ───────────────────────── listado /blog (buscador, filtros, destacados) ─────────────────────────
+HUB = pathlib.Path(__file__).parent
+PILL = {'Consultoría comercial': 'Consultoría Comercial', 'Dirección comercial': 'Consultoría Comercial',
+        'Indicadores de ventas': 'Consultoría Comercial', 'Gestión comercial': 'Consultoría Comercial',
+        'Herramientas': 'Consultoría Comercial', 'Inteligencia comercial': 'Consultoría Comercial',
+        'Clientes activos': '+Clientes Activos', '+Clientes Activos': '+Clientes Activos',
+        'IA a Medida': 'IA a Medida', 'WA Ventas': 'WA Ventas',
+        'Alianzas y partners': 'Crecimiento y Redes', 'LinkedIn y marca': 'Crecimiento y Redes'}
+# Herramientas interactivas (slug → tipo). Un JSON puede traer "tool_label" para sumar otra sin tocar este archivo.
+TOOLS = {'crm-a-medida-o-enlatado-distribuidoras': 'Selector', 'objetivos-comisiones-vendedores-distribuidora': 'Simulador',
+         'reemplazar-excel-sistema-control-pyme': 'Calculadora', 'calculadora-clientes-inactivos': 'Calculadora',
+         'consultoria-comercial-pymes': 'Test', 'calculadora-dso-distribuidoras': 'Calculadora'}
+PILAR = 'direccion-comercial-inteligente-2026'          # artículo destacado grande
+DESTACADAS = ['objetivos-comisiones-vendedores-distribuidora', 'reemplazar-excel-sistema-control-pyme',
+              'calculadora-dso-distribuidoras']         # las 3 herramientas de la columna derecha (rotarlas cada tanto)
+MES3 = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic']
+_ICO = {
+    'Consultoría Comercial': '<line x1="4" y1="20" x2="20" y2="20"/><rect x="5" y="12" width="3" height="8"/><rect x="10.5" y="8" width="3" height="12"/><rect x="16" y="4" width="3" height="16"/>',
+    '+Clientes Activos': '<circle cx="9" cy="8" r="4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="16" y1="11" x2="22" y2="11"/>',
+    'WA Ventas': '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H9l-5 4V5.5z"/><line x1="8" y1="8.5" x2="16" y2="8.5"/><line x1="8" y1="12" x2="13" y2="12"/>',
+    'IA a Medida': '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/><line x1="10" y1="7" x2="14" y2="7"/><line x1="7" y1="10" x2="7" y2="14"/>',
+    'Crecimiento y Redes': '<circle cx="8.5" cy="12" r="4.5"/><circle cx="15.5" cy="12" r="4.5"/>'}
+_CALC = '<rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/>'
+
+
+def hub_info(a):
+    pill = a.get('pill') or PILL.get(a['category'], 'Consultoría Comercial')
+    label = a.get('tool_label') or TOOLS.get(a['slug'])
+    return pill, label
+
+
+def _fd(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f'{d.day} {MES3[d.month - 1]} {d.year}'
+
+
+def _cat(pill):
+    return ('<span class="cat-tag"><svg class="cat-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            f'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_ICO[pill]}</svg>{E(pill)}</span>')
+
+
+def _card(a):
+    pill, label = hub_info(a)
+    badge = (f'<span class="interactive-badge"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" '
+             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_CALC}</svg>Interactivo</span>') if label else ''
+    return (f'<article class="article-card" data-categoria="{E(pill)}" data-tool="{"true" if label else "false"}">{badge}'
+            f'<div class="card-top-row">{_cat(pill)}<span class="read-time">{a["read_minutes"]} min</span></div>'
+            f'<h3 class="card-title"><a href="/blog/{a["slug"]}" class="card-link-stretch">{E(a["h1"])}</a></h3>'
+            f'<p class="card-desc">{E(a["description"])}</p>'
+            f'<div class="card-footer-row"><time class="card-date" datetime="{a["date"]}">{_fd(a["date"])}</time>'
+            '<span class="card-cta" aria-hidden="true">Leer artículo →</span></div></article>\n')
+
+
+def _pilar(a):
+    pill, label = hub_info(a)
+    viz = ('<svg width="264" height="200" viewBox="0 0 264 200" fill="none"><rect x="8" y="8" width="248" height="184" rx="8" fill="#111114" stroke="rgba(255,255,255,0.08)"/>'
+           '<line x1="28" y1="48" x2="236" y2="48" stroke="rgba(255,255,255,0.06)"/><line x1="28" y1="88" x2="236" y2="88" stroke="rgba(255,255,255,0.06)"/>'
+           '<line x1="28" y1="128" x2="236" y2="128" stroke="rgba(255,255,255,0.06)"/><line x1="28" y1="160" x2="236" y2="160" stroke="rgba(255,255,255,0.14)"/>'
+           '<rect x="28" y="24" width="68" height="6" rx="3" fill="rgba(255,255,255,0.2)"/><rect x="196" y="24" width="40" height="6" rx="3" fill="#8C52FF"/>'
+           '<rect x="38" y="114" width="26" height="46" rx="3" fill="#7B2FBE"/><rect x="78" y="84" width="26" height="76" rx="3" fill="#8C52FF"/>'
+           '<rect x="118" y="136" width="26" height="24" rx="3" fill="#EC0543"/><rect x="158" y="68" width="26" height="92" rx="3" fill="#8C52FF"/>'
+           '<rect x="198" y="44" width="26" height="116" rx="3" fill="#25F5A4"/>'
+           '<line x1="28" y1="74" x2="236" y2="74" stroke="#FFFFFF" stroke-opacity="0.35" stroke-dasharray="4 4"/></svg>')
+    return (f'<article id="pillar-article" class="pillar-card" data-categoria="{E(pill)}" data-tool="{"true" if label else "false"}">'
+            f'<div class="pillar-visual" aria-hidden="true">{viz}</div><div class="pillar-body"><div class="pillar-top-row">{_cat(pill)}'
+            f'<div class="pillar-badges"><span class="pillar-flag">Guía pilar</span><span class="read-time">{a["read_minutes"]} min de lectura</span></div></div>'
+            f'<h3 class="pillar-title"><a href="/blog/{a["slug"]}" class="card-link-stretch">{E(a["h1"])}</a></h3>'
+            f'<p class="pillar-desc">{E(a["description"])}</p>'
+            f'<div class="card-footer-row"><time class="card-date" datetime="{a["date"]}">{_fd(a["date"])}</time>'
+            '<span class="card-cta" aria-hidden="true">Leer artículo →</span></div></div></article>')
+
+
+def _tool_mini(a):
+    pill, label = hub_info(a)
+    return ('<div class="tool-mini-card"><div class="tool-mini-meta"><span class="tool-mini-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" '
+            f'stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{_CALC}</svg>{E(label or "Herramienta")}</span>'
+            f'<span>{E(pill)}</span></div><h4 class="tool-mini-title"><a href="/blog/{a["slug"]}" class="card-link-stretch">{E(a["h1"])}</a></h4>'
+            '<span class="tool-mini-cta" aria-hidden="true">Probar la herramienta →</span></div>\n')
+
+
 def index_page(arts):
     path = '/blog'
     title = 'Blog de inteligencia comercial | Lezac Consultoría'
-    desc = 'Ideas prácticas de inteligencia comercial para pymes, distribuidoras y mayoristas: gestión del equipo, clientes y datos de venta.'
+    desc = ('Ideas prácticas, guías ejecutivas y herramientas interactivas para gestionar mejor tu equipo comercial, tu base de clientes '
+            'y tus datos de venta en distribuidoras, mayoristas y pymes.')
+    por = {a['slug']: a for a in arts}
+    pilar = por.get(PILAR) or arts[0]
+    resto = [a for a in arts if a['slug'] != pilar['slug']]
+    tools = [por[s] for s in DESTACADAS if s in por]
     ld = jsonld(org_min(), website_min(),
-                {"@type": "Blog", "@id": SITE + "/blog#blog", "url": SITE + "/blog", "name": "Blog de Lezac Consultoría", "description": desc,
-                 "inLanguage": "es-AR", "publisher": {"@id": SITE + "/#organization"},
-                 "blogPost": [{"@type": "BlogPosting", "headline": a['h1'], "url": f'{SITE}/blog/{a["slug"]}', "datePublished": a['date'],
-                               "author": {"@type": "Person", "name": "Leandro Zacaria"}} for a in arts]},
+                {"@type": "CollectionPage", "@id": SITE + "/blog#collection", "url": SITE + "/blog", "name": title, "description": desc,
+                 "inLanguage": "es-AR", "isPartOf": {"@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#organization"},
+                 "mainEntity": {"@id": SITE + "/blog#lista"}},
+                {"@type": "ItemList", "@id": SITE + "/blog#lista", "numberOfItems": len(arts),
+                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/blog/{a["slug"]}', "name": a['h1']} for i, a in enumerate(arts)]},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
                     {"@type": "ListItem", "position": 2, "name": "Blog", "item": SITE + "/blog"}]})
-    hero_x = ('<section class="relative px-6 md:px-12 pt-28 md:pt-32 pb-12 overflow-hidden grid-bg">'
-              '<div class="glow-blob w-[600px] h-[600px] opacity-[0.07] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" style="background:var(--color-accent)"></div>'
-              '<div class="max-w-5xl mx-auto text-center space-y-6 relative z-10">'
-              '<div class="flex justify-center">' + crumbs([('Inicio', '/'), ('Blog', path)]) + '</div>'
-              '<span class="pill-badge"><span class="pill-dot"></span>Blog · Lezac Consultoría</span>'
-              + h1('Blog de', 'inteligencia comercial', 'text-4xl md:text-5xl')
-              + '<p class="text-base md:text-lg text-on-surface-variant font-light max-w-2xl mx-auto leading-relaxed">Ideas prácticas para gestionar mejor tu equipo, tus clientes y tus datos de venta.</p>'
-              '</div></section>')
-    cards = '<ul class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">'
-    for a in arts:
-        cards += (f'<li><a href="/blog/{a["slug"]}" class="liquid-glass rounded-2xl p-6 flex flex-col gap-4 h-full transition-transform duration-300 hover:-translate-y-1" style="{GLOW}">'
-                  f'<div class="flex items-center justify-between gap-3">{chip(a["category"])}<span class="text-xs text-on-surface-variant">{a["read_minutes"]} min de lectura</span></div>'
-                  f'<h2 class="text-lg md:text-xl font-black text-white leading-snug">{E(a["h1"])}</h2>'
-                  f'<p class="text-sm text-on-surface-variant leading-relaxed">{E(a["description"])}</p>'
-                  f'<div class="mt-auto flex items-center justify-between text-sm"><time datetime="{a["date"]}" class="text-on-surface-variant">{fdate(a["date"])}</time>'
-                  '<span class="font-semibold accent">Leer artículo →</span></div></a></li>')
-    cards += '</ul>'
-    cta = cta_final('¿Querés aplicarlo en tu empresa?', 'Contanos cómo trabajan hoy y vemos por dónde conviene empezar.',
-                    [btn('Agendar una charla', CAL, 'primary', 'calendar_today'), btn('Ver servicios', '/', 'secondary')],
-                    'Sin contrato inicial. Alcance y presupuesto a tu medida.')
-    return shell('blog', title, desc, path, ld, hero_x + section(cards, width='max-w-7xl', reveal=False) + cta)
+    tpl = (HUB / 'blog_hub.html').read_text(encoding='utf-8')
+    body = (tpl.replace('{{PILAR}}', _pilar(pilar)).replace('{{TOOLS}}', ''.join(_tool_mini(a) for a in tools))
+            .replace('{{GRID}}', ''.join(_card(a) for a in resto)).replace('{{N}}', str(len(arts))))
+    css = '\n' + (HUB / 'blog_hub.css').read_text(encoding='utf-8')
+    js = '\n' + (HUB / 'blog_hub.js').read_text(encoding='utf-8')
+    out = shell('blog', title, desc, path, ld, '<div style="padding-top:65px">' + body + '</div>', extra_css=css, extra_js=js)
+    return out.replace(OG_IMAGE, SITE + '/blog/blog-index.webp')
 
 
 def update_sitemap(arts):

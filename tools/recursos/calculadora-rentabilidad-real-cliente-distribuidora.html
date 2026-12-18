@@ -1,0 +1,1859 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de rentabilidad real por cliente | Lezac</title>
+  <meta name="description" content="Calculá la rentabilidad real por cliente en tu distribuidora descontando bonificaciones, flete, comisiones y plazo de cobro. Herramienta gratis." />
+  <meta name="author" content="Lic. Leandro Zacaria — Lezac Consultoría" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora" />
+
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-18T14:00:00-03:00" />
+  <meta property="article:author" content="https://www.linkedin.com/in/leandro-zacaria" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Lezac Consultoría" />
+  <meta property="og:title" content="Calculadora de rentabilidad real por cliente | Lezac" />
+  <meta property="og:description" content="Calculá la rentabilidad real por cliente en tu distribuidora descontando bonificaciones, flete, comisiones y plazo de cobro. Herramienta gratis." />
+  <meta property="og:url" content="https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora" />
+  <meta property="og:image" content="https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Calculadora de rentabilidad real por cliente | Lezac" />
+  <meta name="twitter:description" content="Calculá la rentabilidad real por cliente en tu distribuidora descontando bonificaciones, flete, comisiones y plazo de cobro. Herramienta gratis." />
+  <meta name="twitter:image" content="https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lezacconsultoria.com/#organization",
+      "name": "Lezac Consultoría",
+      "url": "https://lezacconsultoria.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+      },
+      "areaServed": [
+        "AR",
+        "PY",
+        "BO",
+        "UY"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/lezac-consultoria",
+        "https://www.instagram.com/lezacconsultoria"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lezacconsultoria.com/#leandro-zacaria",
+      "name": "Lic. Leandro Zacaria",
+      "jobTitle": "Fundador y Consultor Principal",
+      "image": "https://lezacconsultoria.com/perfil-leandro.jpg",
+      "worksFor": {
+        "@id": "https://lezacconsultoria.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/lezac-consultoria"
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora#article",
+      "headline": "Calculadora de rentabilidad real por cliente para distribuidoras",
+      "description": "Calculá la rentabilidad real por cliente en tu distribuidora descontando bonificaciones, flete, comisiones y plazo de cobro. Herramienta gratis.",
+      "image": "https://lezacconsultoria.com/opengrap.jpeg",
+      "datePublished": "2026-12-18T14:00:00-03:00",
+      "dateModified": "2026-12-18T14:00:00-03:00",
+      "inLanguage": "es-AR",
+      "timeRequired": "PT7M",
+      "keywords": [
+        "calculadora rentabilidad real por cliente distribuidora",
+        "margen neto por cliente mayorista",
+        "calcular rentabilidad por cliente b2b",
+        "clientes grandes no rentables distribuidora"
+      ],
+      "author": {
+        "@id": "https://lezacconsultoria.com/#leandro-zacaria"
+      },
+      "publisher": {
+        "@id": "https://lezacconsultoria.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora#calculator",
+      "name": "Calculadora de Rentabilidad Real por Cliente Mayorista",
+      "url": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "ARS"
+      },
+      "provider": {
+        "@id": "https://lezacconsultoria.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://lezacconsultoria.com/consultoria-inteligencia-comercial#service",
+      "name": "Consultoría de Inteligencia Comercial B2B",
+      "url": "https://lezacconsultoria.com/consultoria-inteligencia-comercial",
+      "provider": {
+        "@id": "https://lezacconsultoria.com/#organization"
+      },
+      "areaServed": [
+        "AR",
+        "PY",
+        "BO",
+        "UY"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://lezacconsultoria.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lezacconsultoria.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calculadora de rentabilidad real por cliente"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lezacconsultoria.com/blog/calculadora-rentabilidad-real-cliente-distribuidora#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Por qué un cliente que factura mucho puede dejar rentabilidad negativa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque la facturación bruta oculta el costo real de sostener esa cuenta. Cuando sumás descuentos fuera de lista, bonificaciones en mercadería, entregas fraccionadas con flete caro, comisiones sobre venta bruta y 45 o 60 días de financiación, el margen neto puede caer por debajo de cero aunque el volumen parezca atractivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué variables incluye el cálculo de rentabilidad real por cliente mayorista?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La fórmula parte del margen bruto de lista y descuenta cuatro costos atribuibles a la cuenta: bonificaciones y notas de crédito comerciales, costo de flete y reparto, comisión variable pagada al vendedor y costo financiero por los días reales que demora el cliente en cancelar cada factura."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se calcula el costo financiero del plazo de cobro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se divide el plazo real promedio de cobro en días por 30 y se multiplica por la tasa financiera mensual de referencia de tu empresa (costo de capital, descuento de cheques o tasa de reposición). Por ejemplo, cobrar a 45 días con una tasa mensual de 3% equivale a ceder 4,5 puntos porcentuales directos de margen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es un margen neto saludable por cliente en una distribuidora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Como referencia operativa para ordenar la base de clientes, un margen neto real igual o superior al 12% indica una cuenta sana; entre 5% y 11,9% exige revisar condiciones comerciales o logística; y por debajo de 5% o negativo alerta sobre una cuenta que descapitaliza la operación si no se renegocia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Conviene dejar de venderle a un cliente que da margen bajo o negativo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No siempre el primer paso es cortar la cuenta. Antes conviene ajustar las palancas que destruyen margen: fijar un pedido mínimo por entrega, reducir bonificaciones sin contrapartida, acortar el plazo de cobro o migrar la toma de pedidos a un esquema de menor costo comercial. Si aun así rechaza las reglas, recién ahí se reasigna el esfuerzo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar esta calculadora si opero en Uruguay, Paraguay, Bolivia u otro país de Latinoamérica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La herramienta trabaja en porcentajes y moneda local sin asumir impuestos ni monedas fijas de un solo país. Solo cargás la facturación mensual en tu moneda y la tasa financiera mensual de referencia de tu mercado para obtener el margen neto real al instante."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      --header-h: 56px;
+      --bg: #FFFFFF;
+      --surface-soft: #F9FAFB;
+      --surface-violet: #F6F3FF;
+      --dark-1: #0A0A0B;
+      --dark-2: #18181C;
+      --text-main: #111827;
+      --text-body: #374151;
+      --text-muted: #6B7280;
+      --border: #E5E7EB;
+      --violet: #8C52FF;
+      --violet-dark: #7B2FBE;
+      --green: #25F5A4;
+      --green-text: #065F46;
+      --green-border: #059669;
+      --amber: #FFC233;
+      --amber-text: #92400E;
+      --amber-border: #D97706;
+      --red: #EC0543;
+      --red-text: #9F1239;
+    }
+    @media (min-width: 768px) { :root { --header-h: 60px; } }
+    @media (min-width: 1100px) { :root { --header-h: 64px; } }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 20px); }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 1. Base del texto — especificidad cero */
+    .article :where(p) { margin: 0 0 1.15rem; font-size: 17px; line-height: 1.7; color: #374151; max-width: 820px; }
+    .article :where(ul, ol) { margin: 0 0 1.15rem; padding-left: 1.4rem; max-width: 820px; }
+    .article :where(li) { margin-bottom: 0.5rem; line-height: 1.7; }
+    .article :where(a) { color: #7B2FBE; text-decoration: underline; }
+    .article :where(ol) { list-style: decimal; }
+    .article :where(ul) { list-style: disc; }
+    .article :where(ul) ::marker { color: #7B2FBE; }
+
+    /* 2. Carrusel de marcas — evita superposición */
+    .marquee { overflow: hidden; background: #0A0A0B; border-radius: 16px; padding: 32px 0; }
+    .marquee-inner { display: flex; width: max-content; animation: scroll 85s linear infinite; }
+    .marquee-inner:hover { animation-play-state: paused; }
+    .marquee-inner ul { display: flex; flex: none; max-width: none; list-style: none; margin: 0; padding: 0; gap: 32px; }
+    .marquee-inner ul li { color: rgba(255,255,255,0.6); font-size: 15px; white-space: nowrap; }
+    .marquee-inner ul li::after { content: "•"; color: #8C52FF; margin-left: 32px; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { .marquee-inner { animation: none; } }
+
+    /* 5. Subrayado de una palabra del H1 */
+    .h1-underline {
+      background-image: linear-gradient(#25F5A4, #25F5A4);
+      background-repeat: no-repeat;
+      background-size: 0% 8px;
+      background-position: 0 90%;
+      transition: background-size 0.6s ease;
+      display: inline;
+    }
+    .loaded .h1-underline { background-size: 100% 8px; }
+
+    /* 6. Restitución de listas en componentes con clase propia */
+    .checklist { list-style: none; padding: 0; margin: 0; }
+    .checklist li { padding: 8px 0; display: flex; gap: 8px; align-items: center; }
+
+    /* Layout container */
+    .wrap { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+    @media (min-width: 768px) { .wrap { padding: 0 32px; } }
+
+    /* Header sticky oscuro */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      height: var(--header-h);
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      width: 100%;
+    }
+    .brand-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; font-weight: 700; font-size: 15px; }
+    .brand-logo img { height: 34px; width: 34px; border-radius: 8px; object-fit: cover; display: block; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-wa-hd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 10px;
+      background: rgba(37, 245, 164, 0.14);
+      border: 1px solid rgba(37, 245, 164, 0.45);
+      color: #25F5A4;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      transition: background 0.2s ease;
+    }
+    .btn-wa-hd:hover { background: rgba(37, 245, 164, 0.24); }
+    .wa-label { display: none; }
+    @media (min-width: 600px) {
+      .btn-wa-hd { padding: 0 16px; }
+      .wa-label { display: inline; }
+    }
+    .btn-cal-hd {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 10px;
+      background: #25F5A4;
+      color: #0A0A0B;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.15s ease, opacity 0.2s ease;
+    }
+    .btn-cal-hd:hover { opacity: 0.92; }
+    .t-sm, .t-md { display: none; }
+    @media (min-width: 600px) { .t-xs { display: none; } .t-sm { display: inline; } }
+    @media (min-width: 900px) { .t-sm { display: none; } .t-md { display: inline; } }
+
+    /* Hero Asimétrico Tool-First (Variante LAY-03 diferenciada sobre #FFFFFF) */
+    .hero-section {
+      padding: 36px 0 28px;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+    .breadcrumb a { color: var(--violet-dark); text-decoration: none; font-weight: 500; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    .hero-grid {
+      display: grid;
+      gap: 28px;
+      align-items: start;
+    }
+    @media (min-width: 980px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+        gap: 44px;
+        align-items: center;
+      }
+    }
+    .cat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-violet);
+      border: 1px solid rgba(123, 47, 190, 0.22);
+      color: var(--violet-dark);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .hero-title {
+      margin: 0 0 18px;
+      font-size: clamp(30px, 4.4vw, 46px);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      font-weight: 900;
+      color: var(--text-main);
+    }
+    .byline-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .author-inline {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .author-inline img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--surface-violet);
+    }
+    .author-inline-meta { font-size: 14px; line-height: 1.35; color: var(--text-body); }
+    .author-inline-meta strong { color: var(--text-main); display: block; }
+    .author-inline-meta a { color: var(--violet-dark); text-decoration: none; font-weight: 600; }
+    .author-inline-meta a:hover { text-decoration: underline; }
+
+    .jump-tool-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 10px;
+      background: #0A0A0B;
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .jump-tool-btn:hover { background: #18181C; }
+
+    /* Tarjeta lateral del Hero: Esquema visual de la fórmula */
+    .hero-formula-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(17, 24, 39, 0.05);
+    }
+    .hero-formula-head {
+      background: var(--surface-violet);
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(123, 47, 190, 0.14);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--violet-dark);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .hero-formula-list {
+      list-style: none;
+      margin: 0;
+      padding: 14px 18px;
+      display: grid;
+      gap: 10px;
+    }
+    .hero-formula-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      color: var(--text-body);
+      padding-bottom: 8px;
+      border-bottom: 1px dashed #E5E7EB;
+    }
+    .hero-formula-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+      padding-top: 4px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .op-tag {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .op-base { background: #F3F4F6; color: #111827; }
+    .op-minus { background: rgba(236, 5, 67, 0.1); color: #9F1239; }
+    .op-net { background: rgba(37, 245, 164, 0.22); color: #065F46; }
+
+    /* Bloque AEO + Frase ancla */
+    .aeo-strip {
+      padding: 28px 0 10px;
+    }
+    .aeo-grid {
+      display: grid;
+      gap: 20px;
+    }
+    @media (min-width: 900px) {
+      .aeo-grid { grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.55fr); align-items: stretch; }
+    }
+    .aeo-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--violet-dark);
+      border-radius: 12px;
+      padding: 20px 22px;
+    }
+    .aeo-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--violet-dark);
+      margin-bottom: 8px;
+    }
+    .aeo-box p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--text-main); max-width: none; }
+    .anchor-quote {
+      background: var(--surface-violet);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #1F2937;
+      font-weight: 600;
+    }
+    .anchor-quote span {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--violet-dark);
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+
+    .early-context {
+      padding: 20px 0 8px;
+    }
+
+    /* CALCULADORA PROTAGONISTA (LAY-03) — Estudio Oscuro de Alto Impacto */
+    .calc-section {
+      padding: 20px 0 40px;
+    }
+    .calc-shell {
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      border-radius: 20px;
+      padding: 24px 20px;
+      color: #F9FAFB;
+      border: 1px solid rgba(140, 82, 255, 0.25);
+      box-shadow: 0 20px 50px rgba(10, 10, 11, 0.16);
+    }
+    @media (min-width: 768px) { .calc-shell { padding: 32px; } }
+
+    .calc-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      margin-bottom: 24px;
+    }
+    .calc-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #25F5A4;
+      margin-bottom: 6px;
+    }
+    .calc-heading {
+      margin: 0;
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+    .preset-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .preset-btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.16);
+      color: #E5E7EB;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .preset-btn:hover { background: rgba(140, 82, 255, 0.2); border-color: #8C52FF; }
+    .preset-btn.active {
+      background: rgba(140, 82, 255, 0.26);
+      border-color: #8C52FF;
+      color: #FFFFFF;
+    }
+
+    .calc-grid {
+      display: grid;
+      gap: 28px;
+    }
+    @media (min-width: 980px) {
+      .calc-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 36px; align-items: start; }
+    }
+
+    .inputs-panel {
+      display: grid;
+      gap: 16px;
+    }
+    .input-row {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .input-row-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .input-row label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #F3F4F6;
+    }
+    .input-hint {
+      display: block;
+      font-size: 12px;
+      color: rgba(255,255,255,0.58);
+      margin-top: 2px;
+      font-weight: 400;
+    }
+    .num-input-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #0A0A0B;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      padding: 0 10px;
+      min-height: 44px;
+    }
+    .num-input-wrap span {
+      font-size: 13px;
+      color: rgba(255,255,255,0.6);
+      font-weight: 600;
+    }
+    .num-input {
+      width: 108px;
+      background: transparent;
+      border: none;
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+    }
+    .num-input-sm { width: 64px; }
+    .range-slider {
+      width: 100%;
+      accent-color: #8C52FF;
+      height: 6px;
+      cursor: pointer;
+    }
+    .two-col-inputs {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 560px) {
+      .two-col-inputs { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* Panel de Resultados */
+    .results-panel {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 16px;
+      padding: 22px 20px;
+      display: grid;
+      gap: 18px;
+    }
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .status-chip-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .chip-dark-green { background: rgba(37, 245, 164, 0.12); color: #25F5A4; border: 1px solid rgba(37, 245, 164, 0.35); }
+    .chip-dark-amber { background: rgba(255, 194, 51, 0.12); color: #FFC233; border: 1px solid rgba(255, 194, 51, 0.35); }
+    .chip-dark-red { background: rgba(236, 5, 67, 0.12); color: #FF5C85; border: 1px solid rgba(236, 5, 67, 0.4); }
+
+    .example-note { font-size: 12px; color: rgba(255,255,255,0.58); }
+
+    .kpi-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .kpi-box {
+      background: #0A0A0B;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .kpi-box-label { font-size: 12px; color: rgba(255,255,255,0.65); margin-bottom: 4px; }
+    .kpi-box-val {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+    }
+    .kpi-box-sub { font-size: 13px; color: rgba(255,255,255,0.72); margin-top: 4px; font-variant-numeric: tabular-nums; }
+
+    /* Gráfico SVG de Erosión del Margen */
+    .waterfall-box {
+      background: #0A0A0B;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .waterfall-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #E5E7EB;
+      margin: 0 0 12px;
+    }
+    .waterfall-svg {
+      width: 100%;
+      max-width: 460px;
+      height: auto;
+      display: block;
+    }
+    .breakdown-list {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    .breakdown-list li {
+      display: flex;
+      justify-content: space-between;
+      color: rgba(255,255,255,0.82);
+      padding: 4px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .breakdown-list li:last-child { border-bottom: none; font-weight: 700; color: #FFFFFF; padding-top: 8px; }
+
+    .diagnosis-copy {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #E5E7EB;
+      background: rgba(140, 82, 255, 0.1);
+      border-left: 3px solid #8C52FF;
+      padding: 12px 14px;
+      border-radius: 8px;
+    }
+
+    .result-cta-box {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 6px;
+    }
+    .btn-wa-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: #25F5A4;
+      color: #0A0A0B;
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+      text-align: center;
+    }
+    .btn-wa-primary:hover { opacity: 0.92; }
+    .link-service-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #C4B5FD;
+      text-decoration: underline;
+    }
+
+    /* Secciones editoriales sobre blanco #FFFFFF */
+    .content-band {
+      padding: 40px 0;
+    }
+    .content-band.soft {
+      background: var(--surface-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .content-band.violet-soft {
+      background: var(--surface-violet);
+      border-top: 1px solid rgba(123, 47, 190, 0.14);
+      border-bottom: 1px solid rgba(123, 47, 190, 0.14);
+    }
+    .sec-h2 {
+      margin: 0 0 14px;
+      font-size: clamp(24px, 3.2vw, 32px);
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      max-width: 820px;
+    }
+    .direct-ans {
+      font-size: 18px !important;
+      font-weight: 500;
+      color: #1F2937 !important;
+      margin-bottom: 24px !important;
+    }
+
+    /* 5 pasos de la fórmula en grilla bento clara */
+    .formula-steps-grid {
+      display: grid;
+      gap: 16px;
+      margin: 24px 0;
+    }
+    @media (min-width: 768px) {
+      .formula-steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1060px) {
+      .formula-steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--surface-violet);
+      color: var(--violet-dark);
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .step-card h3 { margin: 0 0 8px; font-size: 17px; font-weight: 800; color: var(--text-main); }
+    .step-card p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-body); }
+
+    /* Tabla semáforo sobre fondo claro */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 22px 0;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #FFFFFF;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      min-width: 600px;
+    }
+    .data-table th {
+      text-align: left;
+      padding: 14px 16px;
+      background: #F9FAFB;
+      border-bottom: 1px solid var(--border);
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .data-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-body);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .data-table tr:last-child td { border-bottom: none; }
+    .chip-light {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .chip-light-green { background: rgba(37, 245, 164, 0.18); color: #065F46; border: 1px solid #059669; }
+    .chip-light-amber { background: rgba(255, 194, 51, 0.25); color: #92400E; border: 1px solid #D97706; }
+    .chip-light-red { background: rgba(236, 5, 67, 0.1); color: #9F1239; border: 1px solid #EC0543; }
+
+    /* 4 fugas de margen (2x2 bento editorial) */
+    .leaks-grid {
+      display: grid;
+      gap: 18px;
+      margin: 24px 0;
+    }
+    @media (min-width: 768px) { .leaks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .leak-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--violet-dark);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .leak-card h3 { margin: 0 0 8px; font-size: 18px; font-weight: 800; color: var(--text-main); }
+    .leak-card p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--text-body); }
+
+    /* Plan de acción 3 etapas */
+    .plan-grid {
+      display: grid;
+      gap: 18px;
+      margin: 24px 0 8px;
+    }
+    @media (min-width: 860px) { .plan-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .plan-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(123, 47, 190, 0.18);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .plan-tag {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--violet-dark);
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+    .plan-card h3 { margin: 0 0 10px; font-size: 18px; font-weight: 800; color: var(--text-main); }
+    .plan-card p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-body); }
+
+    /* FAQs */
+    .faq-list {
+      display: grid;
+      gap: 16px;
+      max-width: 860px;
+      margin-top: 20px;
+    }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+    }
+    .faq-item p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--text-body); }
+
+    /* Caja del autor */
+    .author-box {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      max-width: 860px;
+    }
+    @media (min-width: 640px) { .author-box { flex-direction: row; align-items: center; } }
+    .author-box img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex: none;
+    }
+    .author-box h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; color: var(--text-main); }
+    .author-role { font-size: 13px; font-weight: 600; color: var(--violet-dark); margin-bottom: 8px; }
+    .author-box p { margin: 0 0 8px; font-size: 15px; line-height: 1.6; color: var(--text-body); }
+    .author-box a { font-size: 14px; font-weight: 700; color: var(--violet-dark); }
+
+    /* Grilla de 3 servicios */
+    .services-grid {
+      display: grid;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    @media (min-width: 860px) { .services-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .srv-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .srv-card.featured {
+      border: 2px solid var(--violet-dark);
+      box-shadow: 0 10px 24px rgba(123, 47, 190, 0.1);
+    }
+    .srv-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-violet);
+      color: var(--violet-dark);
+      margin-bottom: 8px;
+    }
+    .srv-card h3 { margin: 0 0 8px; font-size: 18px; font-weight: 800; color: var(--text-main); }
+    .srv-card p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--text-body); }
+    .srv-link { font-size: 14px; font-weight: 700; color: var(--violet-dark); text-decoration: none; }
+    .srv-link:hover { text-decoration: underline; }
+
+    /* Bloque de cierre oscuro */
+    .cta-dark-band {
+      padding: 44px 0;
+      background: #FFFFFF;
+    }
+    .cta-dark-card {
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      border-radius: 20px;
+      padding: 36px 24px;
+      color: #FFFFFF;
+      text-align: center;
+      border: 1px solid rgba(140, 82, 255, 0.25);
+    }
+    @media (min-width: 768px) { .cta-dark-card { padding: 48px 40px; } }
+    .cta-dark-card h2 {
+      margin: 0 auto 14px;
+      max-width: 720px;
+      font-size: clamp(24px, 3.6vw, 34px);
+      line-height: 1.2;
+      font-weight: 900;
+      color: #FFFFFF;
+    }
+    .cta-dark-card p {
+      margin: 0 auto 24px;
+      max-width: 640px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.8);
+    }
+    .cta-dark-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn-cal-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.24);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    .btn-cal-secondary:hover { background: rgba(255,255,255,0.14); }
+    .trust-line {
+      margin-top: 20px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.62);
+    }
+
+    /* Footer oscuro 3 columnas */
+    .site-footer {
+      background: linear-gradient(160deg, #0A0A0B, #18181C);
+      color: rgba(255,255,255,0.75);
+      padding: 44px 0 32px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-grid {
+      display: grid;
+      gap: 28px;
+    }
+    @media (min-width: 768px) { .footer-grid { grid-template-columns: 1.2fr 1fr 1fr; } }
+    .footer-col h4 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .footer-col a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 14px; }
+    .footer-col a:hover { color: #25F5A4; }
+    .footer-bottom {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 13px;
+      color: rgba(255,255,255,0.55);
+    }
+  </style>
+    <link rel="icon" type="image/png" href="/logo-lezac-mini.png">
+    <script src="/analytics.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-logo" href="https://lezacconsultoria.com/">
+        <img src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png" alt="Lezac Consultoría" width="34" height="34" />
+        <span>Lezac Consultoría</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn-wa-hd" href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20estoy%20probando%20la%20calculadora%20de%20rentabilidad%20real%20por%20cliente%20y%20quiero%20consultar%20por%20la%20asesor%C3%ADa%20comercial%20gratuita." target="_blank" rel="noopener noreferrer"
+           data-track="whatsapp_click" data-cta-location="header_sticky" data-cta-destination="whatsapp"
+           aria-label="Escribir por WhatsApp a Lezac Consultoría">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.98L0 24l6.23-1.63a11.93 11.93 0 0 0 5.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.25-6.2-3.51-8.43ZM12.07 21.85h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.7.97.99-3.6-.23-.37a9.86 9.86 0 0 1-1.52-5.3c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.93 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+          <span class="wa-label">Escribinos</span>
+        </a>
+        <a class="btn-cal-hd" href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=calculadora-rentabilidad-real-cliente-distribuidora" target="_blank" rel="noopener noreferrer"
+           data-track="booking_click" data-cta-location="header_sticky" data-cta-destination="calendly">
+          <span class="t-xs">Agendar</span>
+          <span class="t-sm">Agendar asesoría</span>
+          <span class="t-md">Agendar asesoría gratuita</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article"
+        data-content-id="SEO-006"
+        data-content-type="calculator"
+        data-content-category="inteligencia-comercial"
+        data-content-title="Calculadora de rentabilidad real por cliente para distribuidoras y mayoristas">
+
+    <!-- Portada Asimétrica Tool-First (Variante visual diferenciada) -->
+    <section class="hero-section">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="https://lezacconsultoria.com/">Inicio</a>
+          <span aria-hidden="true">→</span>
+          <a href="https://lezacconsultoria.com/blog">Blog</a>
+          <span aria-hidden="true">→</span>
+          <span>Calculadora de rentabilidad real por cliente</span>
+        </nav>
+
+        <div class="hero-grid">
+          <div>
+            <div class="cat-pill">Herramienta interactiva · Inteligencia comercial</div>
+            <h1 class="hero-title">Calculadora de <span class="h1-underline">rentabilidad</span> real por cliente para distribuidoras</h1>
+            <div class="byline-row">
+              <div class="author-inline">
+                <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Lic. Leandro Zacaria" width="40" height="40" />
+                <div class="author-inline-meta">
+                  <strong>Lic. Leandro Zacaria</strong>
+                  <span>Fundador de Lezac Consultoría · <a href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+                </div>
+              </div>
+              <a class="jump-tool-btn" href="#calculadora-rentabilidad">Usar la calculadora ahora ↓</a>
+            </div>
+          </div>
+
+          <aside class="hero-formula-card" aria-label="Resumen de la fórmula de margen neto real">
+            <div class="hero-formula-head">Del margen de lista al dinero real</div>
+            <ul class="hero-formula-list">
+              <li><span>Margen bruto de lista</span><span class="op-tag op-base">Base %</span></li>
+              <li><span>Descuentos y bonificaciones</span><span class="op-tag op-minus">− Descuento</span></li>
+              <li><span>Flete y reparto por entrega</span><span class="op-tag op-minus">− Logística</span></li>
+              <li><span>Comisión sobre facturación</span><span class="op-tag op-minus">− Comercial</span></li>
+              <li><span>Costo financiero por plazo</span><span class="op-tag op-minus">− Días cobro</span></li>
+              <li><span>Margen neto real del cliente</span><span class="op-tag op-net">= Rentabilidad</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloque AEO + Frase ancla -->
+    <section class="aeo-strip">
+      <div class="wrap">
+        <div class="aeo-grid">
+          <div class="aeo-box">
+            <div class="aeo-label">Respuesta directa</div>
+            <p>Para calcular la rentabilidad real de un cliente en una distribuidora o mayorista, partís del margen bruto de lista y restás cuatro costos directos de la cuenta: descuentos y bonificaciones, flete o reparto, comisión comercial y el costo financiero del plazo de cobro. Así detectás qué clientes grandes en realidad erosionan tu caja.</p>
+          </div>
+          <div class="anchor-quote">
+            <span>Criterio comercial</span>
+            Facturar mucho a un solo cliente no garantiza ganar plata: el margen real aparece recién cuando descontás todo lo que cuesta sostenerlo.
+          </div>
+        </div>
+
+        <div class="early-context">
+          <p>En empresas parecidas a la tuya —distribuidoras, mayoristas y fábricas PyME de Argentina, Uruguay, Paraguay, Bolivia y Latinoamérica— es habitual descubrir que el 20% de los clientes más exigentes concentra volumen, pero deja menos ganancia neta que cuentas medianas bien ordenadas. En nuestra <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial" data-track="service_click" data-cta-location="article_early" data-cta-destination="service_page">consultoría de inteligencia comercial para distribuidoras</a> medimos este número cliente por cliente antes de fijar precios, comisiones o cupos de crédito.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULADORA PROTAGONISTA (LAY-03) -->
+    <section class="calc-section" id="calculadora-rentabilidad">
+      <div class="wrap">
+        <div class="calc-shell">
+          <div class="calc-top">
+            <div>
+              <div class="calc-kicker">Simulador interactivo en vivo · Moneda local</div>
+              <h2 class="calc-heading">Calculá el margen neto real de cualquier cliente</h2>
+            </div>
+            <div class="preset-group" role="group" aria-label="Escenarios de ejemplo precargados">
+              <button type="button" class="preset-btn active" data-preset="exigente">Ejemplo A: Gran comprador</button>
+              <button type="button" class="preset-btn" data-preset="sano">Ejemplo B: Cuenta sana</button>
+              <button type="button" class="preset-btn" data-preset="perdida">Ejemplo C: Descapitaliza</button>
+            </div>
+          </div>
+
+          <div class="calc-grid">
+            <!-- Controles -->
+            <div class="inputs-panel">
+              <div class="input-row">
+                <div class="input-row-head">
+                  <label for="in-sales">Facturación mensual del cliente<span class="input-hint">Monto neto sin IVA en tu moneda local</span></label>
+                  <div class="num-input-wrap">
+                    <span>$</span>
+                    <input class="num-input" type="number" id="in-sales" value="10000000" min="100000" step="100000" />
+                  </div>
+                </div>
+                <input class="range-slider" type="range" id="sl-sales" min="500000" max="30000000" step="500000" value="10000000" aria-label="Facturación mensual del cliente" />
+              </div>
+
+              <div class="two-col-inputs">
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-gross">Margen bruto de lista<span class="input-hint">Antes de descuentos</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-gross" value="24" min="1" max="70" step="0.5" />
+                      <span>%</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-gross" min="5" max="55" step="0.5" value="24" aria-label="Margen bruto de lista" />
+                </div>
+
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-disc">Descuentos y bonificaciones<span class="input-hint">Incluye mercadería sin cargo</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-disc" value="8" min="0" max="40" step="0.5" />
+                      <span>%</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-disc" min="0" max="25" step="0.5" value="8" aria-label="Descuentos y bonificaciones" />
+                </div>
+              </div>
+
+              <div class="two-col-inputs">
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-freight">Flete y reparto<span class="input-hint">Incidencia logística real</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-freight" value="3" min="0" max="20" step="0.5" />
+                      <span>%</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-freight" min="0" max="12" step="0.5" value="3" aria-label="Flete y reparto" />
+                </div>
+
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-comm">Comisión comercial<span class="input-hint">Sobre venta del cliente</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-comm" value="3" min="0" max="15" step="0.5" />
+                      <span>%</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-comm" min="0" max="10" step="0.5" value="3" aria-label="Comisión comercial" />
+                </div>
+              </div>
+
+              <div class="two-col-inputs">
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-dso">Plazo real de cobro<span class="input-hint">Días hasta acreditar pago</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-dso" value="45" min="0" max="180" step="5" />
+                      <span>días</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-dso" min="0" max="120" step="5" value="45" aria-label="Plazo real de cobro en días" />
+                </div>
+
+                <div class="input-row">
+                  <div class="input-row-head">
+                    <label for="in-rate">Tasa financiera mensual<span class="input-hint">Costo de financiar caja</span></label>
+                    <div class="num-input-wrap">
+                      <input class="num-input num-input-sm" type="number" id="in-rate" value="3" min="0" max="15" step="0.5" />
+                      <span>%</span>
+                    </div>
+                  </div>
+                  <input class="range-slider" type="range" id="sl-rate" min="0" max="10" step="0.5" value="3" aria-label="Tasa financiera mensual" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Resultados precargados en DOM estático (legibles sin JS) -->
+            <div class="results-panel" aria-live="polite">
+              <div class="status-row">
+                <span class="status-chip-dark chip-dark-amber" id="out-badge">Amarillo · Margen ajustado</span>
+                <span class="example-note" id="out-mode">Ejemplo A precargado</span>
+              </div>
+
+              <div class="kpi-hero-grid">
+                <div class="kpi-box">
+                  <div class="kpi-box-label">Margen neto real</div>
+                  <div class="kpi-box-val" id="out-net-pct" style="color:#FFC233;">5,5%</div>
+                  <div class="kpi-box-sub" id="out-net-amt">$ 550.000 / mes</div>
+                </div>
+                <div class="kpi-box">
+                  <div class="kpi-box-label">Erosión total de margen</div>
+                  <div class="kpi-box-val" id="out-erosion-pct" style="color:#E5E7EB;">−18,5 pts</div>
+                  <div class="kpi-box-sub" id="out-gross-ref">De 24,0% bruto inicial</div>
+                </div>
+              </div>
+
+              <div class="waterfall-box">
+                <div class="waterfall-title">Cómo se consume tu margen bruto de lista (Ejemplo)</div>
+                <svg class="waterfall-svg" viewBox="0 0 420 56" role="img" aria-label="Barra de descomposición del margen bruto por cliente">
+                  <rect x="0" y="10" width="420" height="22" rx="6" fill="rgba(255,255,255,0.08)" />
+                  <rect id="bar-disc" x="0" y="10" width="140" height="22" rx="4" fill="#EC0543" />
+                  <rect id="bar-freight" x="140" y="10" width="52.5" height="22" fill="#8C52FF" />
+                  <rect id="bar-comm" x="192.5" y="10" width="52.5" height="22" fill="#6366F1" />
+                  <rect id="bar-fin" x="245" y="10" width="78.75" height="22" fill="#FFC233" />
+                  <rect id="bar-net" x="323.75" y="10" width="96.25" height="22" rx="4" fill="#25F5A4" />
+                  <text x="0" y="48" fill="#FCA5A5" font-size="11" font-family="Inter, sans-serif">Descuentos</text>
+                  <text x="92" y="48" fill="#C4B5FD" font-size="11" font-family="Inter, sans-serif">Flete</text>
+                  <text x="150" y="48" fill="#A5B4FC" font-size="11" font-family="Inter, sans-serif">Comisión</text>
+                  <text x="232" y="48" fill="#FDE68A" font-size="11" font-family="Inter, sans-serif">Financiero</text>
+                  <text x="330" y="48" fill="#25F5A4" font-size="11" font-weight="700" font-family="Inter, sans-serif">Margen neto</text>
+                </svg>
+
+                <ul class="breakdown-list">
+                  <li><span>Margen bruto inicial</span><span id="row-gross">24,0% ($ 2.400.000)</span></li>
+                  <li><span>− Descuentos y bonificaciones</span><span id="row-disc">−8,0% (−$ 800.000)</span></li>
+                  <li><span>− Flete y reparto</span><span id="row-freight">−3,0% (−$ 300.000)</span></li>
+                  <li><span>− Comisión comercial</span><span id="row-comm">−3,0% (−$ 300.000)</span></li>
+                  <li><span>− Costo financiero por plazo</span><span id="row-fin">−4,5% (−$ 450.000)</span></li>
+                  <li><span>= Margen neto real del cliente</span><span id="row-net">5,5% ($ 550.000)</span></li>
+                </ul>
+              </div>
+
+              <p class="diagnosis-copy" id="out-diagnosis">Esta cuenta factura fuerte, pero entre bonificaciones (8,0%) y plazo de cobro (45 días) resignás 12,5 puntos de margen. Antes de sostener este descuento, conviene revisar condiciones de pago y pedido mínimo.</p>
+
+              <div class="result-cta-box">
+                <a class="btn-wa-primary" id="out-wa-cta" href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20us%C3%A9%20la%20calculadora%20de%20rentabilidad%20por%20cliente%20(margen%20neto%20de%20ejemplo%205%2C5%25)%20y%20quiero%20revisar%20la%20rentabilidad%20de%20mi%20base%20de%20clientes%20en%20la%20asesor%C3%ADa%20comercial%20gratuita." target="_blank" rel="noopener noreferrer"
+                   data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">
+                  Revisar la rentabilidad de mi base por WhatsApp
+                </a>
+                <a class="link-service-dark" href="https://lezacconsultoria.com/consultoria-inteligencia-comercial"
+                   data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">
+                  Ver cómo auditamos la rentabilidad cliente por cliente →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 1: Desglose de la fórmula -->
+    <section class="content-band">
+      <div class="wrap">
+        <h2 class="sec-h2">¿Cómo se calcula paso a paso la rentabilidad real por cliente?</h2>
+        <p class="direct-ans">El cálculo real toma cinco capas consecutivas sobre la facturación neta de cada cuenta. Si te quedás solo con el precio de lista menos el costo de compra, dejás afuera los cuatro gastos que definen si ese cliente te capitaliza o te consume liquidez.</p>
+
+        <div class="formula-steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Margen bruto de lista</h3>
+            <p>Es la diferencia entre el precio de lista y el costo de reposición de la mercadería. Funciona como punto de partida, nunca como ganancia disponible.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Bonificaciones y notas de crédito</h3>
+            <p>Incluye descuentos en factura, escalas por volumen y mercadería bonificada sin cargo. Si un vendedor otorga 8% extra, ese porcentaje sale entero de tu utilidad.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Costo logístico real</h3>
+            <p>Reparto propio o flete tercerizado dividido por la venta entregada a ese cliente. Entregas chicas y frecuentes disparan esta incidencia sin que nadie lo note.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3>Comisión sobre venta</h3>
+            <p>Cuando se comisiona por facturación bruta y no por margen cobrado, la empresa paga incentivos incluso sobre operaciones que dejan utilidad negativa.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">5</div>
+            <h3>Costo financiero del plazo</h3>
+            <p>Se obtiene como (Días reales de cobro ÷ 30) × Tasa financiera mensual. Un cliente que paga a 60 días te exige financiar dos meses completos de stock.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 2: Tabla de semáforo de interpretación -->
+    <section class="content-band soft">
+      <div class="wrap">
+        <h2 class="sec-h2">¿Cómo interpretar el resultado de la calculadora?</h2>
+        <p class="direct-ans">Una vez que cargás tus 10 o 15 clientes principales en la calculadora, clasificá cada cuenta en tres franjas operativas para definir qué hacer el lunes mismo.</p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nivel</th>
+                <th>Margen neto real</th>
+                <th>Qué significa para tu caja</th>
+                <th>Decisión comercial recomendada</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="chip-light chip-light-green">Verde · Rentable</span></td>
+                <td><strong>12,0% o más</strong></td>
+                <td>Genera caja genuina y financia el crecimiento de tu operación comercial.</td>
+                <td>Proteger servicio, ampliar mix de productos y replicar este perfil en la búsqueda de nuevas cuentas.</td>
+              </tr>
+              <tr>
+                <td><span class="chip-light chip-light-amber">Amarillo · Ajustado</span></td>
+                <td><strong>5,0% a 11,9%</strong></td>
+                <td>Aporta volumen pero deja poco margen ante cualquier desvío en flete o demora de pago.</td>
+                <td>Subir pedido mínimo, condicionar descuentos a pago puntual y revisar el mix de artículos que compra.</td>
+              </tr>
+              <tr>
+                <td><span class="chip-light chip-light-red">Rojo · Riesgo / Pérdida</span></td>
+                <td><strong>Menor a 5,0% o negativo</strong></td>
+                <td>Cada despacho inmoviliza capital de trabajo y desplaza capacidad de atención rentable.</td>
+                <td>Renegociar condiciones comerciales con plazo concreto o migrar la cuenta a un esquema sin bonificaciones.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrusel de marcas -->
+    <section class="content-band">
+      <div class="wrap">
+        <div class="marquee" aria-label="Empresas y marcas que trabajaron con Lezac Consultoría">
+          <div class="marquee-inner">
+            <ul><li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li></ul><ul><li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li></ul><ul><li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li></ul><ul><li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 3: 4 fugas invisibles -->
+    <section class="content-band">
+      <div class="wrap">
+        <h2 class="sec-h2">¿Dónde se escapa la rentabilidad de los clientes más grandes?</h2>
+        <p class="direct-ans">Por lo general hay vendedores que defienden una cuenta grande por el volumen mensual, pero cuando cruzás facturación, notas de crédito y cobranza aparecen cuatro fugas recurrentes.</p>
+
+        <div class="leaks-grid">
+          <div class="leak-card">
+            <h3>Descuentos otorgados sin contrapartida</h3>
+            <p>Ceder puntos de precio sin exigir volumen consolidado, mix rentable ni pronto pago destruye el resultado neto. Si querés ordenar esta regla en tu equipo, revisá nuestra guía sobre <a href="https://lezacconsultoria.com/blog/descuentos-comerciales-sin-criterio">cómo frenar descuentos comerciales sin criterio</a>.</p>
+          </div>
+          <div class="leak-card">
+            <h3>Financiación silenciosa en cuenta corriente</h3>
+            <p>Aceptar pagos a 45 o 60 días con precio de contado convierte a tu distribuidora en banco gratuito del cliente. Podés medir cuántos días reales tardás en cobrar toda tu operación con la <a href="https://lezacconsultoria.com/blog/calculadora-dso-distribuidoras">calculadora de días de cobro (DSO) para distribuidoras</a>.</p>
+          </div>
+          <div class="leak-card">
+            <h3>Entregas fraccionadas que encarecen el reparto</h3>
+            <p>Un cliente grande que hace cuatro pedidos chicos por semana en lugar de uno consolidado multiplica el costo logístico y el tiempo administrativo por cada remito emitido.</p>
+          </div>
+          <div class="leak-card">
+            <h3>Compra concentrada en productos gancho</h3>
+            <p>Si el cliente compra solo los cinco artículos de mayor rotación y menor margen bruto, tu margen real promedio cae muy por debajo del promedio general de la lista.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 4: Plan de acción en 3 etapas -->
+    <section class="content-band violet-soft">
+      <div class="wrap">
+        <h2 class="sec-h2">Plan en 3 etapas para mejorar tu rentabilidad sin frenar las ventas</h2>
+        <p class="direct-ans">No hace falta cambiar todo tu sistema de gestión para recuperar margen: con los datos de los últimos 90 días podés ordenar las cuentas críticas en menos de un mes.</p>
+
+        <div class="plan-grid">
+          <div class="plan-card">
+            <div class="plan-tag">Etapa 1 · Semana 1</div>
+            <h3>Auditá tu Top 20 de facturación</h3>
+            <p>Descargá ventas, notas de crédito y fecha real de cobro de tus 20 clientes más grandes. Pasá cada uno por la calculadora y ordenalos de mayor a menor margen neto real.</p>
+          </div>
+          <div class="plan-card">
+            <div class="plan-tag">Etapa 2 · Semana 2 y 3</div>
+            <h3>Fijá reglas claras de descuento y plazo</h3>
+            <p>Definí un tope de bonificación atado a pago en término y pedido mínimo por entrega. Alineá las comisiones del equipo para premiar margen cobrado y no solo facturación.</p>
+          </div>
+          <div class="plan-card">
+            <div class="plan-tag">Etapa 3 · Semana 4</div>
+            <h3>Renegociá cuentas en rojo o reasigná esfuerzo</h3>
+            <p>Presentá nuevas condiciones a los clientes en franja roja con fecha de entrada en vigencia. Cada hora y camión que dejás de perder ahí se libera para cuentas en franja verde.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="content-band">
+      <div class="wrap">
+        <h2 class="sec-h2">Preguntas frecuentes sobre rentabilidad por cliente</h2>
+        <div class="faq-list">
+      <div class="faq-item">
+        <h3>¿Por qué un cliente que factura mucho puede dejar rentabilidad negativa?</h3>
+        <p>Porque la facturación bruta oculta el costo real de sostener esa cuenta. Cuando sumás descuentos fuera de lista, bonificaciones en mercadería, entregas fraccionadas con flete caro, comisiones sobre venta bruta y 45 o 60 días de financiación, el margen neto puede caer por debajo de cero aunque el volumen parezca atractivo.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Qué variables incluye el cálculo de rentabilidad real por cliente mayorista?</h3>
+        <p>La fórmula parte del margen bruto de lista y descuenta cuatro costos atribuibles a la cuenta: bonificaciones y notas de crédito comerciales, costo de flete y reparto, comisión variable pagada al vendedor y costo financiero por los días reales que demora el cliente en cancelar cada factura.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cómo se calcula el costo financiero del plazo de cobro?</h3>
+        <p>Se divide el plazo real promedio de cobro en días por 30 y se multiplica por la tasa financiera mensual de referencia de tu empresa (costo de capital, descuento de cheques o tasa de reposición). Por ejemplo, cobrar a 45 días con una tasa mensual de 3% equivale a ceder 4,5 puntos porcentuales directos de margen.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Cuál es un margen neto saludable por cliente en una distribuidora?</h3>
+        <p>Como referencia operativa para ordenar la base de clientes, un margen neto real igual o superior al 12% indica una cuenta sana; entre 5% y 11,9% exige revisar condiciones comerciales o logística; y por debajo de 5% o negativo alerta sobre una cuenta que descapitaliza la operación si no se renegocia.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Conviene dejar de venderle a un cliente que da margen bajo o negativo?</h3>
+        <p>No siempre el primer paso es cortar la cuenta. Antes conviene ajustar las palancas que destruyen margen: fijar un pedido mínimo por entrega, reducir bonificaciones sin contrapartida, acortar el plazo de cobro o migrar la toma de pedidos a un esquema de menor costo comercial. Si aun así rechaza las reglas, recién ahí se reasigna el esfuerzo.</p>
+      </div>
+      <div class="faq-item">
+        <h3>¿Puedo usar esta calculadora si opero en Uruguay, Paraguay, Bolivia u otro país de Latinoamérica?</h3>
+        <p>Sí. La herramienta trabaja en porcentajes y moneda local sin asumir impuestos ni monedas fijas de un solo país. Solo cargás la facturación mensual en tu moneda y la tasa financiera mensual de referencia de tu mercado para obtener el margen neto real al instante.</p>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Caja del autor -->
+    <section class="content-band soft">
+      <div class="wrap">
+        <div class="author-box">
+          <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Lic. Leandro Zacaria" width="72" height="72" />
+          <div>
+            <h3>Lic. Leandro Zacaria</h3>
+            <div class="author-role">Fundador y consultor principal de Lezac Consultoría</div>
+            <p>Con más de 10 años de experiencia y más de 100 empresas asesoradas en Argentina, Paraguay, Bolivia y Uruguay —trabajando 100% online para toda Latinoamérica—, acompaña a dueños y gerentes comerciales de distribuidoras y mayoristas a decidir con datos reales.</p>
+            <a href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener noreferrer">Conectar en LinkedIn →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grilla de 3 servicios -->
+    <section class="content-band violet-soft">
+      <div class="wrap">
+        <h2 class="sec-h2">Cómo te ayudamos a convertir tus datos en rentabilidad real</h2>
+        <div class="services-grid">
+          <div class="srv-card featured">
+            <div>
+              <span class="srv-badge">Servicio vinculado a esta calculadora</span>
+              <h3>Consultoría de Inteligencia Comercial</h3>
+              <p>Acompañamiento mensual 1:1 online para auditar rentabilidad por cliente, ordenar precios, descuentos, comisiones y construir un tablero claro de decisión.</p>
+            </div>
+            <a class="srv-link" href="https://lezacconsultoria.com/consultoria-inteligencia-comercial"
+               data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver servicio completo →</a>
+          </div>
+          <div class="srv-card">
+            <div>
+              <span class="srv-badge">Automatización y software</span>
+              <h3>IA a Medida</h3>
+              <p>Desarrollamos tableros comerciales, paneles de control y herramientas internas a medida para dejar de depender de planillas manuales dispersas.</p>
+            </div>
+            <a class="srv-link" href="https://lezacconsultoria.com/ia-a-medida"
+               data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver IA a Medida →</a>
+          </div>
+          <div class="srv-card">
+            <div>
+              <span class="srv-badge">Expansión territorial</span>
+              <h3>+Clientes Activos</h3>
+              <p>Geolocalización de tu base de clientes, censo digital de puntos de venta y rediseño de rutas en 60 días para crecer en cuentas rentables.</p>
+            </div>
+            <a class="srv-link" href="https://lezacconsultoria.com/mas-clientes-activos"
+               data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver expansión territorial →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre oscuro con oferta única de 45 minutos -->
+    <section class="cta-dark-band">
+      <div class="wrap">
+        <div class="cta-dark-card">
+          <h2>¿Querés saber qué clientes te dejan margen y cuáles te descapitalizan?</h2>
+          <p>En una <strong>asesoría comercial gratuita de 45 minutos</strong> revisamos tu estructura de descuentos, plazos de cobro y rentabilidad por cliente para mostrarte dónde recuperar caja desde el primer mes.</p>
+          <div class="cta-dark-actions">
+            <a class="btn-wa-primary" href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita%20de%2045%20minutos%20para%20analizar%20la%20rentabilidad%20real%20de%20nuestros%20clientes." target="_blank" rel="noopener noreferrer"
+               data-track="whatsapp_click" data-cta-location="footer_dark" data-cta-destination="whatsapp">
+              Escribinos por WhatsApp ahora
+            </a>
+            <a class="btn-cal-secondary" href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=calculadora-rentabilidad-real-cliente-distribuidora" target="_blank" rel="noopener noreferrer"
+               data-track="booking_click" data-cta-location="footer_dark" data-cta-destination="calendly">
+              Agendar asesoría comercial gratuita de 45 minutos
+            </a>
+          </div>
+          <div class="trust-line">+10 años de trayectoria · +100 empresas asesoradas · 100% online en Argentina, Uruguay, Paraguay, Bolivia y Latinoamérica</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a class="brand-logo" href="https://lezacconsultoria.com/" style="margin-bottom:12px;">
+            <img src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png" alt="Lezac Consultoría" width="34" height="34" />
+            <span>Lezac Consultoría</span>
+          </a>
+          <p style="font-size:14px;line-height:1.6;margin:0;color:rgba(255,255,255,0.68);">Consultora de inteligencia comercial B2B para distribuidoras, mayoristas y fábricas PyME en Latinoamérica.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">Consultoría de Inteligencia Comercial</a></li>
+            <li><a href="https://lezacconsultoria.com/ia-a-medida">IA a Medida</a></li>
+            <li><a href="https://lezacconsultoria.com/mas-clientes-activos">Expansión Territorial (+Clientes Activos)</a></li>
+            <li><a href="https://lezacconsultoria.com/wa-ventas">Autogestión de Pedidos (WA Ventas)</a></li>
+            <li><a href="https://lezacconsultoria.com/partner">Programa de Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita%20de%2045%20minutos%20para%20analizar%20la%20rentabilidad%20real%20de%20nuestros%20clientes." target="_blank" rel="noopener noreferrer">WhatsApp: +54 9 11 5410-7921</a></li>
+            <li><a href="https://lezacconsultoria.com/blog">Blog de Inteligencia Comercial</a></li>
+            <li><a href="https://www.linkedin.com/company/lezac-consultoria" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/lezacconsultoria" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© Lezac Consultoría · Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      document.documentElement.classList.add("loaded");
+
+      // Tracking liviano GA4 / GTM sin PII
+      window.dataLayer = window.dataLayer || [];
+      var mainEl = document.querySelector("main[data-content-id]");
+      if (mainEl) {
+        window.dataLayer.push({
+          event: "lezac_content_view",
+          content_id: mainEl.getAttribute("data-content-id"),
+          content_type: mainEl.getAttribute("data-content-type"),
+          content_category: mainEl.getAttribute("data-content-category"),
+          content_title: mainEl.getAttribute("data-content-title")
+        });
+      }
+      document.addEventListener("click", function (ev) {
+        var target = ev.target.closest("[data-track]");
+        if (!target) return;
+        window.dataLayer.push({
+          event: target.getAttribute("data-track"),
+          content_id: mainEl ? mainEl.getAttribute("data-content-id") : "SEO-006",
+          cta_location: target.getAttribute("data-cta-location") || "",
+          cta_destination: target.getAttribute("data-cta-destination") || ""
+        });
+      });
+
+      // Calculadora interactiva
+      var presets = {
+        exigente: { label: "Ejemplo A precargado", sales: 10000000, gross: 24, disc: 8, freight: 3, comm: 3, dso: 45, rate: 3 },
+        sano:     { label: "Ejemplo B precargado", sales: 4500000,  gross: 26, disc: 2, freight: 2, comm: 3, dso: 15, rate: 3 },
+        perdida:  { label: "Ejemplo C precargado", sales: 15000000, gross: 21, disc: 11, freight: 4, comm: 3, dso: 60, rate: 3 }
+      };
+
+      var pairs = [
+        ["in-sales", "sl-sales"],
+        ["in-gross", "sl-gross"],
+        ["in-disc", "sl-disc"],
+        ["in-freight", "sl-freight"],
+        ["in-comm", "sl-comm"],
+        ["in-dso", "sl-dso"],
+        ["in-rate", "sl-rate"]
+      ];
+
+      function fmtPct(v) {
+        return v.toFixed(1).replace(".", ",") + "%";
+      }
+      function fmtMoney(v) {
+        var sign = v < 0 ? "−" : "";
+        var abs = Math.round(Math.abs(v));
+        return sign + "$ " + abs.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+      }
+
+      function recalc(modeLabel) {
+        var sales = Math.max(0, parseFloat(document.getElementById("in-sales").value) || 0);
+        var gross = Math.max(0.1, parseFloat(document.getElementById("in-gross").value) || 0);
+        var disc = Math.max(0, parseFloat(document.getElementById("in-disc").value) || 0);
+        var freight = Math.max(0, parseFloat(document.getElementById("in-freight").value) || 0);
+        var comm = Math.max(0, parseFloat(document.getElementById("in-comm").value) || 0);
+        var dso = Math.max(0, parseFloat(document.getElementById("in-dso").value) || 0);
+        var rate = Math.max(0, parseFloat(document.getElementById("in-rate").value) || 0);
+
+        var finPct = (dso / 30) * rate;
+        var erosion = disc + freight + comm + finPct;
+        var netPct = gross - erosion;
+
+        var grossAmt = sales * (gross / 100);
+        var discAmt = sales * (disc / 100);
+        var freightAmt = sales * (freight / 100);
+        var commAmt = sales * (comm / 100);
+        var finAmt = sales * (finPct / 100);
+        var netAmt = sales * (netPct / 100);
+
+        document.getElementById("out-net-pct").textContent = fmtPct(netPct);
+        document.getElementById("out-net-amt").textContent = fmtMoney(netAmt) + " / mes";
+        document.getElementById("out-erosion-pct").textContent = "−" + erosion.toFixed(1).replace(".", ",") + " pts";
+        document.getElementById("out-gross-ref").textContent = "De " + fmtPct(gross) + " bruto inicial";
+
+        document.getElementById("row-gross").textContent = fmtPct(gross) + " (" + fmtMoney(grossAmt) + ")";
+        document.getElementById("row-disc").textContent = "−" + fmtPct(disc) + " (" + fmtMoney(-discAmt) + ")";
+        document.getElementById("row-freight").textContent = "−" + fmtPct(freight) + " (" + fmtMoney(-freightAmt) + ")";
+        document.getElementById("row-comm").textContent = "−" + fmtPct(comm) + " (" + fmtMoney(-commAmt) + ")";
+        document.getElementById("row-fin").textContent = "−" + fmtPct(finPct) + " (" + fmtMoney(-finAmt) + ")";
+        document.getElementById("row-net").textContent = fmtPct(netPct) + " (" + fmtMoney(netAmt) + ")";
+
+        if (modeLabel) {
+          document.getElementById("out-mode").textContent = modeLabel;
+        }
+
+        // Semáforo
+        var badge = document.getElementById("out-badge");
+        var netValEl = document.getElementById("out-net-pct");
+        var diagEl = document.getElementById("out-diagnosis");
+        badge.className = "status-chip-dark";
+        if (netPct >= 12) {
+          badge.classList.add("chip-dark-green");
+          badge.textContent = "Verde · Cuenta rentable";
+          netValEl.style.color = "#25F5A4";
+          diagEl.textContent = "Esta cuenta deja un margen neto saludable (" + fmtPct(netPct) + "). Conviene proteger el nivel de servicio, ampliar el mix de productos y usar este perfil como referencia para sumar clientes similares.";
+        } else if (netPct >= 5) {
+          badge.classList.add("chip-dark-amber");
+          badge.textContent = "Amarillo · Margen ajustado";
+          netValEl.style.color = "#FFC233";
+          diagEl.textContent = "Esta cuenta sostiene volumen pero cede " + erosion.toFixed(1).replace(".", ",") + " puntos entre bonificaciones, logística, comisión y plazo (" + dso + " días). Conviene ajustar descuentos o pedido mínimo antes de seguir financiándola.";
+        } else {
+          badge.classList.add("chip-dark-red");
+          badge.textContent = "Rojo · Descapitaliza caja";
+          netValEl.style.color = "#FF5C85";
+          diagEl.textContent = "Alerta comercial: con un margen neto real de " + fmtPct(netPct) + " (" + fmtMoney(netAmt) + " al mes), sostener estas condiciones consume capital de trabajo. Renegociá bonificaciones y plazo de cobro cuanto antes.";
+        }
+
+        // Actualizar barra SVG proporcional
+        var totalScale = Math.max(gross, erosion);
+        var W = 420;
+        var wDisc = (disc / totalScale) * W;
+        var wFreight = (freight / totalScale) * W;
+        var wComm = (comm / totalScale) * W;
+        var wFin = (finPct / totalScale) * W;
+        var wNet = netPct > 0 ? (netPct / totalScale) * W : 0;
+
+        var x = 0;
+        var bDisc = document.getElementById("bar-disc");
+        bDisc.setAttribute("x", x.toFixed(2)); bDisc.setAttribute("width", wDisc.toFixed(2)); x += wDisc;
+        var bFreight = document.getElementById("bar-freight");
+        bFreight.setAttribute("x", x.toFixed(2)); bFreight.setAttribute("width", wFreight.toFixed(2)); x += wFreight;
+        var bComm = document.getElementById("bar-comm");
+        bComm.setAttribute("x", x.toFixed(2)); bComm.setAttribute("width", wComm.toFixed(2)); x += wComm;
+        var bFin = document.getElementById("bar-fin");
+        bFin.setAttribute("x", x.toFixed(2)); bFin.setAttribute("width", wFin.toFixed(2)); x += wFin;
+        var bNet = document.getElementById("bar-net");
+        bNet.setAttribute("x", x.toFixed(2)); bNet.setAttribute("width", wNet.toFixed(2));
+
+        // Actualizar mensaje contextual de WhatsApp
+        var waMsg = "Hola Leandro, usé la calculadora de rentabilidad por cliente (me dio " + fmtPct(netPct) + " de margen neto real con " + dso + " días de cobro) y quiero revisar la rentabilidad de mi base de clientes en la asesoría comercial gratuita.";
+        document.getElementById("out-wa-cta").href = "https://wa.me/5491154107921?text=" + encodeURIComponent(waMsg);
+      }
+
+      pairs.forEach(function (pair) {
+        var inp = document.getElementById(pair[0]);
+        var sl = document.getElementById(pair[1]);
+        inp.addEventListener("input", function () {
+          sl.value = inp.value;
+          document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("active"); });
+          recalc("Cálculo personalizado");
+        });
+        sl.addEventListener("input", function () {
+          inp.value = sl.value;
+          document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("active"); });
+          recalc("Cálculo personalizado");
+        });
+      });
+
+      document.querySelectorAll(".preset-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var p = presets[btn.getAttribute("data-preset")];
+          if (!p) return;
+          document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          document.getElementById("in-sales").value = p.sales;
+          document.getElementById("sl-sales").value = p.sales;
+          document.getElementById("in-gross").value = p.gross;
+          document.getElementById("sl-gross").value = p.gross;
+          document.getElementById("in-disc").value = p.disc;
+          document.getElementById("sl-disc").value = p.disc;
+          document.getElementById("in-freight").value = p.freight;
+          document.getElementById("sl-freight").value = p.freight;
+          document.getElementById("in-comm").value = p.comm;
+          document.getElementById("sl-comm").value = p.comm;
+          document.getElementById("in-dso").value = p.dso;
+          document.getElementById("sl-dso").value = p.dso;
+          document.getElementById("in-rate").value = p.rate;
+          document.getElementById("sl-rate").value = p.rate;
+          recalc(p.label);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

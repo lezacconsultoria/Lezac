@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autogestión de pedidos por WhatsApp mayorista | Lezac</title>
+  <meta name="description" content="Ordená la autogestión de pedidos mayoristas por WhatsApp con API oficial en tu distribuidora sin cambiar de ERP. Incluye flujo visual y checklist." />
+  <meta name="author" content="Lic. Leandro Zacaria — Lezac Consultoría" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras" />
+
+  <meta property="og:type" content="article" />
+  <meta property="article:published_time" content="2026-12-18T14:00:00-03:00" />
+  <meta property="article:author" content="https://www.linkedin.com/in/leandro-zacaria" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="Lezac Consultoría" />
+  <meta property="og:title" content="Autogestión de pedidos por WhatsApp mayorista | Lezac" />
+  <meta property="og:description" content="Ordená la autogestión de pedidos mayoristas por WhatsApp con API oficial en tu distribuidora sin cambiar de ERP. Incluye flujo visual y checklist." />
+  <meta property="og:url" content="https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras" />
+  <meta property="og:image" content="https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://lezacconsultoria.com/#organization",
+        "name": "Lezac Consultoría",
+        "url": "https://lezacconsultoria.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png"
+        },
+        "areaServed": ["AR", "UY", "PY", "BO", "LATAM"],
+        "sameAs": [
+          "https://www.linkedin.com/company/lezac-consultoria",
+          "https://www.instagram.com/lezacconsultoria/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lezacconsultoria.com/#leandro-zacaria",
+        "name": "Lic. Leandro Zacaria",
+        "jobTitle": "Fundador y Consultor Principal",
+        "image": "https://lezacconsultoria.com/perfil-leandro.jpg",
+        "worksFor": { "@id": "https://lezacconsultoria.com/#organization" },
+        "sameAs": ["https://www.linkedin.com/in/leandro-zacaria"]
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras#article",
+        "headline": "Autogestión de pedidos mayoristas por WhatsApp en distribuidoras",
+        "description": "Ordená la autogestión de pedidos mayoristas por WhatsApp con API oficial en tu distribuidora sin cambiar de ERP. Incluye flujo visual y checklist.",
+        "image": "https://lezacconsultoria.com/opengrap.jpeg",
+        "datePublished": "2026-12-18T14:00:00-03:00",
+        "dateModified": "2026-12-18T14:00:00-03:00",
+        "inLanguage": "es-AR",
+        "timeRequired": "PT9M",
+        "keywords": "autogestion pedidos mayoristas whatsapp distribuidoras, canal unico pedidos whatsapp b2b, api oficial whatsapp mayoristas",
+        "author": { "@id": "https://lezacconsultoria.com/#leandro-zacaria" },
+        "publisher": { "@id": "https://lezacconsultoria.com/#organization" },
+        "mainEntityOfPage": "https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://lezacconsultoria.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://lezacconsultoria.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Autogestión de pedidos por WhatsApp" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras#herramienta",
+        "name": "Checklist de autogestión de pedidos por WhatsApp para distribuidoras",
+        "url": "https://lezacconsultoria.com/blog/autogestion-pedidos-whatsapp-distribuidoras",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ARS" },
+        "provider": { "@id": "https://lezacconsultoria.com/#organization" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://lezacconsultoria.com/wa-ventas#service",
+        "name": "Autogestión de pedidos mayoristas por WhatsApp",
+        "url": "https://lezacconsultoria.com/wa-ventas",
+        "provider": { "@id": "https://lezacconsultoria.com/#organization" },
+        "areaServed": ["AR", "UY", "PY", "BO", "LATAM"]
+      },
+      {
+        "@type": "ItemList",
+        "name": "5 etapas del circuito de autogestión de pedidos por WhatsApp",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ingreso único por canal oficial con API" },
+          { "@type": "ListItem", "position": 2, "name": "Identificación del cliente y catálogo con su lista" },
+          { "@type": "ListItem", "position": 3, "name": "Validación automática de crédito, mínimo y stock" },
+          { "@type": "ListItem", "position": 4, "name": "Confirmación estructurada sin carga manual" },
+          { "@type": "ListItem", "position": 5, "name": "Seguimiento trazable para dueño, depósito y vendedor" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Necesito cambiar mi sistema de facturación o ERP para autogestionar pedidos por WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No hace falta cambiar el ERP ni frenar la operación. Un circuito modular con API oficial se conecta a las listas de precios, condiciones comerciales y stock que ya administrás, y entrega el pedido ordenado para facturar y preparar en depósito sin tipearlo dos veces."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿El cliente mayorista tiene que descargar una aplicación nueva para pedir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Toda la compra ocurre dentro del mismo WhatsApp que el comerciante usa todos los días. El cliente escribe o selecciona productos desde el catálogo integrado en el chat, recibe su confirmación al instante y no necesita usuario, clave ni descargas adicionales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa con el rol de mis vendedores cuando los clientes autogestionan la reposición?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El vendedor deja de perder horas pasando pedidos repetitivos de los mismos clientes y libera tiempo para abrir cuentas nuevas, defender margen y empujar líneas con mayor rentabilidad. Cada pedido autogestionado sigue quedando asignado al vendedor responsable de la zona."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuál es la diferencia real entre WhatsApp Business común y la API oficial de WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WhatsApp Business común funciona atado a un celular y no valida crédito, stock ni listas diferenciadas por cliente. La API oficial permite operar un único número institucional con múltiples usuarios simultáneos, reglas comerciales automáticas, historial centralizado y trazabilidad completa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se evita que un cliente moroso cargue un pedido sin control?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El flujo consulta el estado de cuenta y los topes definidos antes de confirmar el despacho. Si el cliente tiene facturas vencidas o supera su límite de crédito, el sistema frena el envío automático a depósito y deriva el caso al responsable comercial con el detalle exacto."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sirve para distribuidoras que venden en varias provincias o países de Latinoamérica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Como la implementación y el acompañamiento se realizan 100% online por videollamada, el esquema funciona igual para distribuidoras, mayoristas y fábricas de Argentina, Uruguay, Paraguay, Bolivia y cualquier país de Latinoamérica que gestione pedidos recurrentes por WhatsApp."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --header-h: 56px;
+      --bg: #FFFFFF;
+      --bg-soft: #F9FAFB;
+      --bg-tint: #F6F3FF;
+      --ink: #0A0A0B;
+      --body: #374151;
+      --muted: #6B7280;
+      --violet: #8C52FF;
+      --violet-dark: #7B2FBE;
+      --green: #25F5A4;
+      --red: #EC0543;
+      --amber: #FFC233;
+      --border: #E5E7EB;
+      --dark-grad: linear-gradient(160deg, #0A0A0B, #18181C);
+    }
+    @media (min-width: 600px) { :root { --header-h: 60px; } }
+    @media (min-width: 960px) { :root { --header-h: 64px; } }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 20px); }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Dark Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      height: var(--header-h);
+      background: var(--dark-grad);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .header-inner {
+      max-width: 1120px;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.01em;
+    }
+    .brand-link img { width: 34px; height: 34px; object-fit: contain; display: block; }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .btn-wa-head, .btn-cal-head {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 0 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-wa-head { background: var(--green); color: #0A0A0B; }
+    .btn-cal-head { background: rgba(255, 255, 255, 0.1); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.18); }
+    .btn-wa-head:hover, .btn-cal-head:hover { opacity: 0.92; transform: translateY(-1px); }
+    .wa-label { display: none; }
+    .t-sm, .t-md { display: none; }
+    @media (min-width: 600px) {
+      .wa-label { display: inline; }
+      .t-xs { display: none; }
+      .t-sm { display: inline; }
+    }
+    @media (min-width: 900px) {
+      .t-sm { display: none; }
+      .t-md { display: inline; }
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 82% 12%, rgba(140, 82, 255, 0.11), transparent 46%), #FFFFFF;
+      border-bottom: 1px solid var(--border);
+      padding: 28px 16px 40px;
+    }
+    .hero-inner { max-width: 1020px; margin: 0 auto; }
+    .breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .breadcrumb a { color: var(--violet-dark); text-decoration: none; font-weight: 500; }
+    .breadcrumb a:hover { text-decoration: underline; }
+    .cat-pill {
+      display: inline-block;
+      background: var(--bg-tint);
+      color: var(--violet-dark);
+      border: 1px solid rgba(123, 47, 190, 0.22);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      margin: 0 0 18px;
+      font-size: clamp(28px, 4.4vw, 44px);
+      line-height: 1.14;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      max-width: 860px;
+    }
+    .h1-underline {
+      background-image: linear-gradient(#25F5A4, #25F5A4);
+      background-repeat: no-repeat;
+      background-size: 0% 8px;
+      background-position: 0 90%;
+      transition: background-size 0.6s ease;
+      display: inline;
+    }
+    .loaded .h1-underline { background-size: 100% 8px; }
+
+    .byline {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .byline img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--violet);
+    }
+    .byline-text { font-size: 14px; line-height: 1.35; color: var(--ink); }
+    .byline-text strong { display: block; font-weight: 700; }
+    .byline-text a { color: var(--violet-dark); text-decoration: none; font-weight: 500; }
+    .byline-text a:hover { text-decoration: underline; }
+
+    .aeo-grid {
+      display: grid;
+      gap: 16px;
+    }
+    @media (min-width: 860px) {
+      .aeo-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: stretch; }
+    }
+    .aeo-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--violet-dark);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .aeo-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--violet-dark);
+      margin: 0 0 6px;
+    }
+    .aeo-box p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink); }
+    .anchor-quote {
+      background: var(--dark-grad);
+      color: #F9FAFB;
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border: 1px solid rgba(140, 82, 255, 0.35);
+    }
+    .anchor-quote span { font-size: 12px; font-weight: 700; color: var(--green); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 6px; }
+    .anchor-quote p { margin: 0; font-size: 15px; line-height: 1.55; color: rgba(255, 255, 255, 0.9); }
+
+    /* Article Body Base — Zero Specificity */
+    .article-wrap { max-width: 1020px; margin: 0 auto; padding: 36px 16px 56px; }
+    .article :where(p) { margin: 0 0 1.15rem; font-size: 17px; line-height: 1.7; color: #374151; max-width: 820px; }
+    .article :where(ul, ol) { margin: 0 0 1.15rem; padding-left: 1.4rem; max-width: 820px; }
+    .article :where(li) { margin-bottom: 0.5rem; line-height: 1.7; }
+    .article :where(a) { color: #7B2FBE; text-decoration: underline; }
+    .article :where(ol) { list-style: decimal; }
+    .article :where(ul) { list-style: disc; }
+    .article :where(ul) ::marker { color: #7B2FBE; }
+
+    .article h2 {
+      margin: 40px 0 14px;
+      font-size: clamp(22px, 3vw, 28px);
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      max-width: 820px;
+    }
+    .article h3 {
+      margin: 26px 0 10px;
+      font-size: 19px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: var(--ink);
+      max-width: 820px;
+    }
+
+    /* Example Callout */
+    .example-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 22px 0;
+      max-width: 820px;
+    }
+    .example-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #065F46;
+      background: rgba(37, 245, 164, 0.18);
+      border: 1px solid #059669;
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 10px;
+    }
+
+    /* LAY-08 Visual Process Flow */
+    .flow-section {
+      margin: 32px 0 36px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 18px;
+    }
+    @media (min-width: 768px) { .flow-section { padding: 28px 26px; } }
+    .flow-header { margin-bottom: 18px; }
+    .flow-header h2 { margin: 0 0 6px; max-width: none; }
+    .flow-header p { margin: 0; font-size: 15px; color: var(--muted); max-width: 760px; }
+
+    .flow-diagram {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 880px) {
+      .flow-diagram { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    }
+    .flow-node {
+      appearance: none;
+      text-align: left;
+      cursor: pointer;
+      min-height: 76px;
+      padding: 14px 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: inherit;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4px;
+    }
+    .flow-node:hover { border-color: var(--violet); transform: translateY(-1px); }
+    .flow-node[aria-selected="true"] {
+      background: var(--dark-grad);
+      color: #FFFFFF;
+      border-color: var(--violet);
+      box-shadow: 0 8px 20px rgba(10, 10, 11, 0.14);
+    }
+    .node-step { font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: var(--violet-dark); text-transform: uppercase; }
+    .flow-node[aria-selected="true"] .node-step { color: var(--green); }
+    .node-title { font-size: 14px; font-weight: 700; line-height: 1.3; }
+
+    .flow-detail-card {
+      background: var(--dark-grad);
+      color: #F9FAFB;
+      border-radius: 16px;
+      padding: 20px;
+      border: 1px solid rgba(140, 82, 255, 0.3);
+    }
+    @media (min-width: 768px) { .flow-detail-card { padding: 24px 26px; } }
+    .flow-stage-panel { display: none; }
+    .flow-stage-panel.is-active { display: block; }
+    .stage-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--green);
+      background: rgba(37, 245, 164, 0.12);
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin-bottom: 10px;
+    }
+    .flow-detail-card h3 { margin: 0 0 14px; color: #FFFFFF; font-size: 20px; max-width: none; }
+    .stage-grid {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    @media (min-width: 720px) { .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .stage-cell {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .stage-cell-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: rgba(255, 255, 255, 0.62);
+      margin-bottom: 4px;
+    }
+    .stage-cell p { margin: 0; font-size: 14.5px; line-height: 1.55; color: #F9FAFB; max-width: none; }
+    .stage-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Buttons */
+    .btn-primary-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: 10px;
+      background: var(--green);
+      color: #0A0A0B;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-primary-wa:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-secondary-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+    .btn-secondary-dark:hover { background: rgba(255, 255, 255, 0.14); }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 22px 0 30px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .comp-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 14.5px;
+    }
+    .comp-table th {
+      background: #0A0A0B;
+      color: #FFFFFF;
+      text-align: left;
+      padding: 13px 14px;
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    .comp-table td {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.5;
+      color: var(--body);
+    }
+    .comp-table tr:nth-child(even) td { background: var(--bg-soft); }
+    .chip-green, .chip-amber, .chip-red {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .chip-green { color: #065F46; background: rgba(37, 245, 164, 0.18); border: 1px solid #059669; }
+    .chip-amber { color: #92400E; background: rgba(255, 194, 51, 0.25); border: 1px solid #D97706; }
+    .chip-red { color: #9F1239; background: rgba(236, 5, 67, 0.1); border: 1px solid #EC0543; }
+
+    /* Brand Marquee (Reference CSS) */
+    .marquee-block { margin: 40px 0; }
+    .marquee-caption {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .marquee { overflow: hidden; background: #0A0A0B; border-radius: 16px; padding: 32px 0; }
+    .marquee-inner { display: flex; width: max-content; animation: scroll 85s linear infinite; }
+    .marquee-inner:hover { animation-play-state: paused; }
+    .marquee-inner ul { display: flex; flex: none; max-width: none; list-style: none; margin: 0; padding: 0; gap: 32px; }
+    .marquee-inner ul li { color: rgba(255, 255, 255, 0.6); font-size: 15px; white-space: nowrap; font-weight: 600; }
+    .marquee-inner ul li::after { content: "•"; color: #8C52FF; margin-left: 32px; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    @media (prefers-reduced-motion: reduce) { .marquee-inner { animation: none; } }
+
+    /* Interactive Checklist Panel */
+    .check-card {
+      background: var(--dark-grad);
+      color: #F9FAFB;
+      border-radius: 18px;
+      padding: 24px 20px;
+      margin: 32px 0;
+      border: 1px solid rgba(140, 82, 255, 0.35);
+    }
+    @media (min-width: 768px) { .check-card { padding: 30px; } }
+    .check-card h2 { color: #FFFFFF; margin: 0 0 8px; max-width: none; }
+    .check-sub { margin: 0 0 18px; color: rgba(255, 255, 255, 0.78); font-size: 15px; line-height: 1.55; }
+    .checklist { list-style: none; padding: 0; margin: 0 0 20px; max-width: none; }
+    .checklist li {
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      min-height: 48px;
+    }
+    .checklist input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      accent-color: #25F5A4;
+      flex: none;
+      cursor: pointer;
+    }
+    .checklist label {
+      font-size: 15px;
+      line-height: 1.45;
+      color: #F9FAFB;
+      cursor: pointer;
+      flex: 1;
+    }
+    .check-result {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .res-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .res-score { font-size: 20px; font-weight: 800; color: #FFFFFF; font-variant-numeric: tabular-nums; }
+    .dark-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .dark-chip.red { color: #EC0543; background: rgba(236, 5, 67, 0.12); }
+    .dark-chip.amber { color: #FFC233; background: rgba(255, 194, 51, 0.12); }
+    .dark-chip.green { color: #25F5A4; background: rgba(37, 245, 164, 0.12); }
+    .res-msg { margin: 0 0 16px; font-size: 15px; line-height: 1.6; color: rgba(255, 255, 255, 0.9); }
+
+    /* FAQ */
+    .faq-list { max-width: 820px; margin-top: 16px; }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .faq-item h3 { margin: 0 0 8px; font-size: 18px; color: var(--ink); }
+    .faq-item p { margin: 0; font-size: 16px; line-height: 1.65; color: var(--body); }
+
+    /* Author Box */
+    .author-box {
+      margin: 44px 0 36px;
+      padding: 22px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 820px;
+    }
+    @media (min-width: 640px) { .author-box { flex-direction: row; align-items: center; } }
+    .author-box img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--violet);
+      flex: none;
+    }
+    .author-box h3 { margin: 0 0 4px; font-size: 18px; color: var(--ink); }
+    .author-box p { margin: 0 0 8px; font-size: 15px; line-height: 1.55; color: var(--body); }
+    .author-box a { color: var(--violet-dark); font-weight: 600; font-size: 14px; text-decoration: none; }
+    .author-box a:hover { text-decoration: underline; }
+
+    /* Services Grid */
+    .services-band {
+      background: var(--bg-tint);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 44px 16px;
+    }
+    .services-inner { max-width: 1020px; margin: 0 auto; }
+    .services-inner h2 { margin: 0 0 8px; font-size: 26px; font-weight: 800; color: var(--ink); }
+    .services-sub { margin: 0 0 24px; color: var(--body); font-size: 16px; }
+    .srv-grid { display: grid; gap: 16px; }
+    @media (min-width: 780px) { .srv-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .srv-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .srv-card.featured { border: 2px solid var(--violet); box-shadow: 0 8px 24px rgba(140, 82, 255, 0.12); }
+    .srv-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--violet-dark); }
+    .srv-card h3 { margin: 4px 0 6px; font-size: 18px; color: var(--ink); }
+    .srv-card p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--body); }
+    .srv-link { color: var(--violet-dark); font-weight: 700; font-size: 14px; text-decoration: none; }
+    .srv-link:hover { text-decoration: underline; }
+
+    /* Dark Closing CTA */
+    .closing-band {
+      background: var(--dark-grad);
+      color: #FFFFFF;
+      padding: 52px 16px;
+    }
+    .closing-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .closing-inner h2 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 3.6vw, 34px);
+      font-weight: 900;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+    .closing-inner p {
+      margin: 0 auto 24px;
+      max-width: 660px;
+      font-size: 16.5px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.84);
+    }
+    .closing-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .closing-note { font-size: 13px; color: rgba(255, 255, 255, 0.6); }
+
+    /* Dark 3-Column Footer */
+    .site-footer {
+      background: #0A0A0B;
+      color: rgba(255, 255, 255, 0.72);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 40px 16px 28px;
+      font-size: 14px;
+    }
+    .footer-grid {
+      max-width: 1020px;
+      margin: 0 auto 28px;
+      display: grid;
+      gap: 24px;
+    }
+    @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+    .footer-grid h4 { margin: 0 0 10px; color: #FFFFFF; font-size: 14px; font-weight: 700; }
+    .footer-grid ul { list-style: none; padding: 0; margin: 0; }
+    .footer-grid li { margin-bottom: 8px; }
+    .footer-grid a { color: rgba(255, 255, 255, 0.76); text-decoration: none; }
+    .footer-grid a:hover { color: var(--green); }
+    .footer-bottom {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+  </style>
+    <link rel="icon" type="image/png" href="/logo-lezac-mini.png">
+    <script src="/analytics.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="https://lezacconsultoria.com/" class="brand-link">
+        <img src="https://lezacconsultoria.com/Logo%20Lezac%20%28500%20x%20500%20px%29%20%283%29.png" alt="Lezac Consultoría" width="34" height="34" />
+        <span>Lezac Consultoría</span>
+      </a>
+      <div class="header-actions">
+        <a
+          href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20le%C3%AD%20la%20gu%C3%ADa%20de%20autogesti%C3%B3n%20de%20pedidos%20por%20WhatsApp%20y%20quiero%20consultar%20por%20la%20asesor%C3%ADa%20comercial%20gratuita%20de%2045%20minutos."
+          class="btn-wa-head"
+          target="_blank"
+          rel="noopener"
+          data-track="whatsapp_click"
+          data-cta-location="header_sticky"
+          data-cta-destination="whatsapp"
+        >
+          <span>💬</span><span class="wa-label">Escribinos</span>
+        </a>
+        <a
+          href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=autogestion-pedidos-whatsapp-distribuidoras"
+          class="btn-cal-head"
+          target="_blank"
+          rel="noopener"
+          data-track="booking_click"
+          data-cta-location="header_sticky"
+          data-cta-destination="calendly"
+        >
+          <span class="t-xs">Agendar</span>
+          <span class="t-sm">Agendar asesoría</span>
+          <span class="t-md">Agendar asesoría gratuita</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main
+    data-content-id="SEO-004"
+    data-content-type="article"
+    data-content-category="wa-ventas"
+    data-content-title="Autogestión de pedidos mayoristas por WhatsApp en distribuidoras"
+  >
+    <section class="hero">
+      <div class="hero-inner">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <a href="https://lezacconsultoria.com/">Inicio</a>
+          <span>›</span>
+          <a href="https://lezacconsultoria.com/blog">Blog</a>
+          <span>›</span>
+          <span>Autogestión de pedidos por WhatsApp</span>
+        </nav>
+
+        <span class="cat-pill">Pedidos por WhatsApp B2B</span>
+
+        <h1>Autogestión de pedidos mayoristas por <span class="h1-underline">WhatsApp</span> en distribuidoras</h1>
+
+        <div class="byline">
+          <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Lic. Leandro Zacaria" width="40" height="40" />
+          <div class="byline-text">
+            <strong>Lic. Leandro Zacaria</strong>
+            <span>Fundador de Lezac Consultoría · <a href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener">Ver LinkedIn</a></span>
+          </div>
+        </div>
+
+        <div class="aeo-grid">
+          <div class="aeo-box">
+            <p class="aeo-label">Respuesta directa</p>
+            <p>La autogestión de pedidos mayoristas por WhatsApp consiste en centralizar la toma de pedidos en un único número oficial con API, donde cada cliente accede a su lista de precios, carga su reposición sin bajar aplicaciones y el sistema valida crédito y stock antes de enviar el pedido ordenado a depósito.</p>
+          </div>
+          <div class="anchor-quote">
+            <span>Criterio comercial</span>
+            <p>Cuando los pedidos entran por audios a celulares personales, la distribuidora pierde el historial, depende de la memoria del vendedor y paga errores en reparto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="article-wrap">
+      <article class="article">
+        <h2>¿Por qué el WhatsApp informal frena el crecimiento de una distribuidora?</h2>
+        <p>En la mayoría de las distribuidoras, mayoristas y fábricas PyME de Argentina, Uruguay, Paraguay, Bolivia y Latinoamérica, WhatsApp ya es el canal real donde compran los clientes. El problema no es el canal: el problema es operarlo desde los celulares personales de cada vendedor.</p>
+        <p>Cuando un comercio manda un audio a las 20:30, una foto de un cuaderno o un mensaje que dice "mandame lo mismo de la semana pasada", alguien tiene que escucharlo, chequear precios a mano y pasarlo al sistema de facturación. En empresas parecidas con 4 o 5 vendedores, ese retrabajo diario consume horas productivas, multiplica entregas equivocadas y deja ventas sin responder fuera de horario.</p>
+        <p>Si hoy buscás ordenar ese circuito sin obligar a tus clientes a instalar una app ni cambiar tu ERP actual, conocé cómo implementamos la <a href="https://lezacconsultoria.com/wa-ventas" data-track="service_click" data-cta-location="article_early" data-cta-destination="service_page">plataforma de pedidos mayoristas por WhatsApp</a> con API oficial para distribuidoras.</p>
+
+        <div class="example-box">
+          <span class="example-tag">Ejemplo operativo</span>
+          <p><strong>Ejemplo:</strong> una distribuidora con 5 vendedores que recibe 85 pedidos diarios por WhatsApp personal tarda en promedio 3,5 minutos por pedido entre escuchar audios, confirmar stock y transcribir al sistema. Eso equivale a casi 5 horas por día de carga manual pura, sin contar notas de crédito por códigos mal pasados ni clientes que compran en otro lado porque nadie les contestó a tiempo.</p>
+        </div>
+
+        <h2>¿Cómo funciona un circuito ordenado de autogestión por WhatsApp?</h2>
+        <p>Pasar de chats dispersos a un canal institucional no requiere un proyecto informático eterno. El circuito funciona en cinco etapas claras que conectan lo que pide el cliente con tus reglas comerciales y tu depósito. Seleccioná cada etapa para ver qué entra, qué ocurre, el error habitual y el indicador de control.</p>
+
+        <section class="flow-section" aria-label="Flujo visual de 5 etapas">
+          <div class="flow-header">
+            <h2>Anatomía del proceso en 5 etapas</h2>
+            <p>Tocá cada nodo del flujo para inspeccionar cómo viaja un pedido mayorista desde el chat hasta el reparto.</p>
+          </div>
+
+          <div class="flow-diagram" role="tablist" aria-label="Etapas del circuito de pedidos por WhatsApp">
+            <button type="button" class="flow-node" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1" data-stage="1">
+              <span class="node-step">Etapa 01</span>
+              <span class="node-title">Ingreso único oficial</span>
+            </button>
+            <button type="button" class="flow-node" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" data-stage="2">
+              <span class="node-step">Etapa 02</span>
+              <span class="node-title">Catálogo y lista real</span>
+            </button>
+            <button type="button" class="flow-node" role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" data-stage="3">
+              <span class="node-step">Etapa 03</span>
+              <span class="node-title">Crédito y stock</span>
+            </button>
+            <button type="button" class="flow-node" role="tab" id="tab-4" aria-selected="false" aria-controls="panel-4" data-stage="4">
+              <span class="node-step">Etapa 04</span>
+              <span class="node-title">Pedido estructurado</span>
+            </button>
+            <button type="button" class="flow-node" role="tab" id="tab-5" aria-selected="false" aria-controls="panel-5" data-stage="5">
+              <span class="node-step">Etapa 05</span>
+              <span class="node-title">Control y trazabilidad</span>
+            </button>
+          </div>
+
+          <div class="flow-detail-card">
+            <div class="flow-stage-panel is-active" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+              <span class="stage-badge">Etapa 01 · Captura centralizada</span>
+              <h3>Ingreso único por canal oficial con API</h3>
+              <div class="stage-grid">
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué entra</span>
+                  <p>Mensajes, consultas de reposición y pedidos recurrentes de tu base de clientes las 24 horas en un solo número de la empresa.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué ocurre</span>
+                  <p>La API oficial identifica al cliente por su número, mantiene asignado a su vendedor de zona y guarda toda la conversación en la empresa.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Error habitual</span>
+                  <p>Dejar que cada preventista use su línea personal: cuando se enferma o se va, la distribuidora pierde historial, acuerdos y continuidad.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Indicador de control</span>
+                  <p>Porcentaje de pedidos mensuales que ingresan por el canal institucional frente a chats informales.</p>
+                </div>
+              </div>
+              <div class="stage-cta-row">
+                <a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20centralizar%20los%20pedidos%20de%20WhatsApp%20de%20mi%20distribuidora%20en%20un%20canal%20%C3%BAnico%20con%20API%20oficial." class="btn-primary-wa" target="_blank" rel="noopener" data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">Consultar por WhatsApp</a>
+                <a href="https://lezacconsultoria.com/wa-ventas" class="btn-secondary-dark" data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">Ver cómo funciona el servicio</a>
+              </div>
+            </div>
+
+            <div class="flow-stage-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2">
+              <span class="stage-badge">Etapa 02 · Catálogo sin fricción</span>
+              <h3>Identificación del cliente y catálogo con su lista</h3>
+              <div class="stage-grid">
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué entra</span>
+                  <p>El cliente abre el chat y pide reponer productos habituales o consulta artículos nuevos sin salir de WhatsApp.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué ocurre</span>
+                  <p>El canal muestra la lista de precios asignada a ese segmento, bultos cerrados, mínimos de compra y productos sugeridos según historial.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Error habitual</span>
+                  <p>Mandar listas en PDF desactualizadas cada lunes que generan pedidos sobre precios viejos o artículos sin stock.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Indicador de control</span>
+                  <p>Cantidad de líneas por pedido y tasa de recompra fuera del horario de visita presencial.</p>
+                </div>
+              </div>
+              <div class="stage-cta-row">
+                <a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20ver%20c%C3%B3mo%20armar%20un%20cat%C3%A1logo%20mayorista%20por%20WhatsApp%20con%20listas%20por%20cliente." class="btn-primary-wa" target="_blank" rel="noopener" data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">Consultar por WhatsApp</a>
+                <a href="https://lezacconsultoria.com/wa-ventas" class="btn-secondary-dark" data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">Ver servicio completo</a>
+              </div>
+            </div>
+
+            <div class="flow-stage-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3">
+              <span class="stage-badge">Etapa 03 · Reglas comerciales</span>
+              <h3>Validación automática de crédito, mínimo y stock</h3>
+              <div class="stage-grid">
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué entra</span>
+                  <p>El carrito preliminar armado por el cliente antes de pasar a preparación y facturación.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué ocurre</span>
+                  <p>El flujo chequea monto mínimo de reparto, disponibilidad de mercadería y saldo en cuenta corriente. Si hay mora, avisa al comercial antes de despachar.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Error habitual</span>
+                  <p>Tomar el pedido primero y descubrir recién al facturar que el cliente excedió su tope o que faltan dos bultos clave.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Indicador de control</span>
+                  <p>Tasa de pedidos aprobados sin rebotes administrativos ni bloqueos de último momento.</p>
+                </div>
+              </div>
+              <div class="stage-cta-row">
+                <a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20necesito%20ordenar%20validaci%C3%B3n%20de%20cr%C3%A9dito%20y%20stock%20en%20nuestros%20pedidos%20por%20WhatsApp." class="btn-primary-wa" target="_blank" rel="noopener" data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">Consultar por WhatsApp</a>
+                <a href="https://lezacconsultoria.com/wa-ventas" class="btn-secondary-dark" data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">Ver servicio completo</a>
+              </div>
+            </div>
+
+            <div class="flow-stage-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4">
+              <span class="stage-badge">Etapa 04 · Cero doble carga</span>
+              <h3>Confirmación estructurada sin carga manual</h3>
+              <div class="stage-grid">
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué entra</span>
+                  <p>El pedido validado con códigos exactos, cantidades por bulto, condiciones y ventana de entrega.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué ocurre</span>
+                  <p>El cliente recibe su resumen automático por WhatsApp y administración recibe el pedido listo para importar o facturar sin transcribir mensajes.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Error habitual</span>
+                  <p>Copiar renglón por renglón desde un chat a una planilla o al ERP al final del día, acumulando errores de código y demoras en el camión.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Indicador de control</span>
+                  <p>Porcentaje de pedidos preparados sin devoluciones por error de carga y minutos ahorrados por jornada.</p>
+                </div>
+              </div>
+              <div class="stage-cta-row">
+                <a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20eliminar%20la%20carga%20manual%20de%20pedidos%20por%20WhatsApp%20en%20mi%20empresa." class="btn-primary-wa" target="_blank" rel="noopener" data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">Consultar por WhatsApp</a>
+                <a href="https://lezacconsultoria.com/wa-ventas" class="btn-secondary-dark" data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">Ver servicio completo</a>
+              </div>
+            </div>
+
+            <div class="flow-stage-panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5">
+              <span class="stage-badge">Etapa 05 · Gestión con datos</span>
+              <h3>Seguimiento trazable para dueño, depósito y vendedor</h3>
+              <div class="stage-grid">
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué entra</span>
+                  <p>Cada pedido confirmado, su estado de armado, el vendedor asignado y la frecuencia real de compra de cada cuenta.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Qué ocurre</span>
+                  <p>La dirección comercial ve qué clientes repiten solos, cuáles dejaron de pedir y en qué franjas horarias entra la demanda, sin perseguir capturas de pantalla.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Error habitual</span>
+                  <p>Instalar una herramienta y no mirar sus datos en la reunión comercial semanal para detectar caídas de frecuencia o cuentas inactivas.</p>
+                </div>
+                <div class="stage-cell">
+                  <span class="stage-cell-label">Indicador de control</span>
+                  <p>Porcentaje de clientes activos que recompran dentro de su ciclo esperado y tiempo medio de respuesta comercial.</p>
+                </div>
+              </div>
+              <div class="stage-cta-row">
+                <a href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20tener%20trazabilidad%20y%20control%20real%20de%20los%20pedidos%20que%20entran%20por%20WhatsApp." class="btn-primary-wa" target="_blank" rel="noopener" data-track="whatsapp_click" data-cta-location="interactive_result" data-cta-destination="whatsapp">Consultar por WhatsApp</a>
+                <a href="https://lezacconsultoria.com/wa-ventas" class="btn-secondary-dark" data-track="service_click" data-cta-location="interactive_result" data-cta-destination="service_page">Ver servicio completo</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <h2>WhatsApp personal vs. Business común vs. Plataforma con API Oficial</h2>
+        <p>Muchas distribuidoras intentan resolver el caos pasando de WhatsApp común a WhatsApp Business en un solo teléfono de oficina. Eso ordena el saludo inicial, pero sigue colapsando apenas superás los 30 o 40 pedidos diarios. Esta tabla resume qué cambia en la práctica:</p>
+
+        <div class="table-wrap">
+          <table class="comp-table">
+            <thead>
+              <tr>
+                <th>Criterio operativo</th>
+                <th>WhatsApp personal del vendedor</th>
+                <th>WhatsApp Business común</th>
+                <th>Plataforma con API Oficial</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Propiedad del historial</strong></td>
+                <td><span class="chip-red">En riesgo</span> Queda en el celular del vendedor</td>
+                <td><span class="chip-amber">Parcial</span> Atado a un equipo físico</td>
+                <td><span class="chip-green">100% empresa</span> Base centralizada y auditable</td>
+              </tr>
+              <tr>
+                <td><strong>Atención 24/7 y picos</strong></td>
+                <td><span class="chip-red">Manual</span> Depende de disponibilidad personal</td>
+                <td><span class="chip-amber">Respuestas fijas</span> No toma pedidos reales</td>
+                <td><span class="chip-green">Autogestión</span> Toma pedidos fuera de horario</td>
+              </tr>
+              <tr>
+                <td><strong>Listas y crédito por cliente</strong></td>
+                <td><span class="chip-red">Sin control</span> Se chequea a mano</td>
+                <td><span class="chip-red">Sin reglas</span> Catálogo igual para todos</td>
+                <td><span class="chip-green">Personalizado</span> Lista, tope y mínimo por cuenta</td>
+              </tr>
+              <tr>
+                <td><strong>Carga al ERP / facturación</strong></td>
+                <td><span class="chip-red">Doble tipeo</span> Audios y mensajes sueltos</td>
+                <td><span class="chip-amber">Manual</span> Hay que copiar cada ítem</td>
+                <td><span class="chip-green">Estructurado</span> Sale ordenado sin cambiar ERP</td>
+              </tr>
+              <tr>
+                <td><strong>Trazabilidad comercial</strong></td>
+                <td><span class="chip-red">Ciega</span> El dueño no ve qué se pierde</td>
+                <td><span class="chip-amber">Básica</span> Sin cruce por vendedor ni margen</td>
+                <td><span class="chip-green">Completa</span> Pedidos, frecuencia y desvíos en vivo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Si además hoy tu operación depende de planillas manuales para cruzar pedidos y cuentas corrientes, conviene revisar <a href="https://lezacconsultoria.com/blog/reemplazar-excel-sistema-control-pyme">cómo reemplazar planillas de Excel por un sistema de control modular</a> y evaluar <a href="https://lezacconsultoria.com/blog/crm-a-medida-o-enlatado-distribuidoras">cuándo conviene una herramienta a medida frente a un software enlatado</a>.</p>
+
+        <div class="marquee-block">
+          <p class="marquee-caption">Empresas que confiaron en Lezac Consultoría (+10 años · +100 empresas · 4 países)</p>
+          <div class="marquee" aria-label="Empresas asesoradas">
+            <div class="marquee-inner">
+              <ul>
+                <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
+              </ul>
+              <ul aria-hidden="true">
+                <li>Bacardi</li><li>Vitalcan</li><li>Weilen</li><li>Proquim</li><li>Madersa</li><li>Vaca Fría</li><li>Distribuidora Gloria</li><li>Alco</li><li>Indega</li><li>Pluscar</li><li>McCain</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <section class="check-card" aria-label="Checklist interactivo de señales de fuga por WhatsApp">
+          <h2>Checklist: 6 señales de que tu WhatsApp de pedidos te está haciendo perder ventas</h2>
+          <p class="check-sub">Marcá las situaciones que hoy pasan en tu distribuidora o mayorista. El resultado se actualiza al instante con una lectura concreta.</p>
+
+          <ul class="checklist" id="wa-checklist">
+            <li>
+              <input type="checkbox" id="sig-1" checked />
+              <label for="sig-1">Los clientes mandan pedidos por audio o foto al celular personal de cada vendedor.</label>
+            </li>
+            <li>
+              <input type="checkbox" id="sig-2" checked />
+              <label for="sig-2">Alguien en administración vuelve a tipear los pedidos desde WhatsApp al sistema de facturación.</label>
+            </li>
+            <li>
+              <input type="checkbox" id="sig-3" checked />
+              <label for="sig-3">Si un cliente escribe después de las 18:00 o un sábado, el pedido queda colgado hasta el siguiente día hábil.</label>
+            </li>
+            <li>
+              <input type="checkbox" id="sig-4" checked />
+              <label for="sig-4">Cada semana salen entregas con códigos o cantidades mal pasadas por confusiones en el chat.</label>
+            </li>
+            <li>
+              <input type="checkbox" id="sig-5" />
+              <label for="sig-5">Si mañana renuncia un vendedor, perdés el historial de conversaciones y pedidos de su zona.</label>
+            </li>
+            <li>
+              <input type="checkbox" id="sig-6" />
+              <label for="sig-6">No podés ver en un solo lugar cuántos pedidos entraron hoy por WhatsApp ni qué clientes dejaron de reponer.</label>
+            </li>
+          </ul>
+
+          <div class="check-result" id="check-result" aria-live="polite">
+            <div class="res-top">
+              <span class="res-score" id="res-score">4 de 6 señales activas</span>
+              <span class="dark-chip red" id="res-badge">Fuga comercial alta</span>
+            </div>
+            <p class="res-msg" id="res-msg">Tu canal de WhatsApp está frenando ventas y cargando horas improductivas sobre vendedores y administración. Ordenarlo en un número oficial con API y reglas de crédito/stock suele mostrar mejoras operativas en las primeras semanas sin cambiar tu ERP.</p>
+            <div class="stage-cta-row">
+              <a
+                id="res-wa-link"
+                href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20hice%20el%20checklist%20de%20pedidos%20por%20WhatsApp%20(me%20dio%204%20de%206%20se%C3%B1ales)%20y%20quiero%20coordinar%20la%20asesor%C3%ADa%20comercial%20gratuita%20de%2045%20minutos."
+                class="btn-primary-wa"
+                target="_blank"
+                rel="noopener"
+                data-track="whatsapp_click"
+                data-cta-location="interactive_result"
+                data-cta-destination="whatsapp"
+              >Analizar mi caso por WhatsApp</a>
+              <a
+                href="https://lezacconsultoria.com/wa-ventas"
+                class="btn-secondary-dark"
+                data-track="service_click"
+                data-cta-location="interactive_result"
+                data-cta-destination="service_page"
+              >Conocer la solución de WhatsApp mayorista</a>
+            </div>
+          </div>
+        </section>
+
+        <h2>¿Cómo implementarlo en tu distribuidora sin frenar la venta diaria?</h2>
+        <p>El error más común es querer migrar a toda la base de clientes el primer día. En empresas parecidas que lograron adopción rápida, el despliegue funciona en tres pasos ordenados:</p>
+        <ol>
+          <li><strong>Definir reglas antes de activar la tecnología:</strong> listas de precios vigentes, bultos mínimos, días de corte de reparto y criterio de bloqueo por deuda vencida.</li>
+          <li><strong>Arrancar con un piloto de 20 a 30 clientes frecuentes:</strong> elegís cuentas que ya compran todas las semanas por chat, validás el flujo real con depósito y ajustás detalles de catálogo en menos de dos semanas.</li>
+          <li><strong>Alinear al equipo comercial:</strong> dejás por escrito que cada pedido autogestionado comisiona para el vendedor de la zona y le asignás un objetivo claro para el tiempo liberado (recuperar clientes inactivos y ampliar mix de productos).</li>
+        </ol>
+
+        <h2>Preguntas frecuentes sobre autogestión de pedidos por WhatsApp</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>¿Necesito cambiar mi sistema de facturación o ERP para autogestionar pedidos por WhatsApp?</h3>
+            <p>No hace falta cambiar el ERP ni frenar la operación. Un circuito modular con API oficial se conecta a las listas de precios, condiciones comerciales y stock que ya administrás, y entrega el pedido ordenado para facturar y preparar en depósito sin tipearlo dos veces.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿El cliente mayorista tiene que descargar una aplicación nueva para pedir?</h3>
+            <p>No. Toda la compra ocurre dentro del mismo WhatsApp que el comerciante usa todos los días. El cliente escribe o selecciona productos desde el catálogo integrado en el chat, recibe su confirmación al instante y no necesita usuario, clave ni descargas adicionales.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Qué pasa con el rol de mis vendedores cuando los clientes autogestionan la reposición?</h3>
+            <p>El vendedor deja de perder horas pasando pedidos repetitivos de los mismos clientes y libera tiempo para abrir cuentas nuevas, defender margen y empujar líneas con mayor rentabilidad. Cada pedido autogestionado sigue quedando asignado al vendedor responsable de la zona.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Cuál es la diferencia real entre WhatsApp Business común y la API oficial de WhatsApp?</h3>
+            <p>WhatsApp Business común funciona atado a un celular y no valida crédito, stock ni listas diferenciadas por cliente. La API oficial permite operar un único número institucional con múltiples usuarios simultáneos, reglas comerciales automáticas, historial centralizado y trazabilidad completa.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Cómo se evita que un cliente moroso cargue un pedido sin control?</h3>
+            <p>El flujo consulta el estado de cuenta y los topes definidos antes de confirmar el despacho. Si el cliente tiene facturas vencidas o supera su límite de crédito, el sistema frena el envío automático a depósito y deriva el caso al responsable comercial con el detalle exacto.</p>
+          </div>
+          <div class="faq-item">
+            <h3>¿Sirve para distribuidoras que venden en varias provincias o países de Latinoamérica?</h3>
+            <p>Sí. Como la implementación y el acompañamiento se realizan 100% online por videollamada, el esquema funciona igual para distribuidoras, mayoristas y fábricas de Argentina, Uruguay, Paraguay, Bolivia y cualquier país de Latinoamérica que gestione pedidos recurrentes por WhatsApp.</p>
+          </div>
+        </div>
+
+        <aside class="author-box" aria-label="Sobre el autor">
+          <img src="https://lezacconsultoria.com/perfil-leandro.jpg" alt="Lic. Leandro Zacaria" width="72" height="72" />
+          <div>
+            <h3>Lic. Leandro Zacaria</h3>
+            <p>Fundador y consultor principal de Lezac Consultoría. Más de 10 años acompañando a +100 distribuidoras, mayoristas y fábricas PyME de Argentina, Paraguay, Bolivia y Uruguay a ordenar sus ventas, procesos comerciales y decisiones con datos propios.</p>
+            <a href="https://www.linkedin.com/in/leandro-zacaria" target="_blank" rel="noopener">Conectar en LinkedIn →</a>
+          </div>
+        </aside>
+      </article>
+    </div>
+
+    <section class="services-band" aria-label="Servicios de Lezac Consultoría">
+      <div class="services-inner">
+        <h2>Cómo te acompañamos en Lezac Consultoría</h2>
+        <p class="services-sub">No vendemos software enlatado: diseñamos método, criterio comercial y herramientas adaptadas a tu operación actual.</p>
+        <div class="srv-grid">
+          <div class="srv-card featured">
+            <div>
+              <span class="srv-tag">Recomendado para esta guía</span>
+              <h3>Autogestión de pedidos por WhatsApp</h3>
+              <p>Canal único con API oficial, catálogo por lista de cliente y validación de crédito y stock sin cambiar tu ERP ni pedirle apps al comprador.</p>
+            </div>
+            <a href="https://lezacconsultoria.com/wa-ventas" class="srv-link" data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver detalle del servicio →</a>
+          </div>
+          <div class="srv-card">
+            <div>
+              <span class="srv-tag">Acompañamiento mensual 1:1</span>
+              <h3>Consultoría de Inteligencia Comercial</h3>
+              <p>Ordená indicadores semanales, márgenes reales, objetivos de vendedores y seguimiento de tu base de clientes con plataforma propia de datos.</p>
+            </div>
+            <a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial" class="srv-link" data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver consultoría comercial →</a>
+          </div>
+          <div class="srv-card">
+            <div>
+              <span class="srv-tag">Automatización e IA aplicada</span>
+              <h3>IA a Medida para PyMEs</h3>
+              <p>Reemplazá planillas críticas y carga manual de pedidos, cobranzas o entregas con herramientas a medida sin armar un equipo técnico interno.</p>
+            </div>
+            <a href="https://lezacconsultoria.com/ia-a-medida" class="srv-link" data-track="service_click" data-cta-location="footer_dark" data-cta-destination="service_page">Ver desarrollo a medida →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-band" aria-label="Asesoría comercial gratuita">
+      <div class="closing-inner">
+        <h2>¿Querés ordenar tus pedidos por WhatsApp sin frenar la venta?</h2>
+        <p>Conversemos en una <strong>asesoría comercial gratuita de 45 minutos</strong> por videollamada. Revisamos cómo entran hoy los pedidos en tu distribuidora y definimos por dónde conviene empezar.</p>
+        <div class="closing-actions">
+          <a
+            href="https://wa.me/5491154107921?text=Hola%20Leandro%2C%20quiero%20agendar%20la%20asesor%C3%ADa%20comercial%20gratuita%20de%2045%20minutos%20para%20ordenar%20los%20pedidos%20por%20WhatsApp%20de%20mi%20distribuidora."
+            class="btn-primary-wa"
+            target="_blank"
+            rel="noopener"
+            data-track="whatsapp_click"
+            data-cta-location="footer_dark"
+            data-cta-destination="whatsapp"
+          >Escribir por WhatsApp ahora</a>
+          <a
+            href="https://calendly.com/lezacconsultoria/consultoria-comercial?utm_source=blog&utm_medium=articulo&utm_campaign=autogestion-pedidos-whatsapp-distribuidoras"
+            class="btn-secondary-dark"
+            target="_blank"
+            rel="noopener"
+            data-track="booking_click"
+            data-cta-location="footer_dark"
+            data-cta-destination="calendly"
+          >Agendar asesoría gratuita de 45 minutos</a>
+        </div>
+        <span class="closing-note">100% online por videollamada · Argentina, Uruguay, Paraguay, Bolivia y Latinoamérica</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Lezac Consultoría</h4>
+        <p>Consultoría de inteligencia comercial y desarrollo a medida para distribuidoras, mayoristas y fábricas PyME en Argentina, Paraguay, Bolivia, Uruguay y Latinoamérica.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="https://lezacconsultoria.com/consultoria-inteligencia-comercial">Consultoría de Inteligencia Comercial</a></li>
+          <li><a href="https://lezacconsultoria.com/ia-a-medida">IA a Medida</a></li>
+          <li><a href="https://lezacconsultoria.com/mas-clientes-activos">+Clientes Activos</a></li>
+          <li><a href="https://lezacconsultoria.com/wa-ventas">WA Ventas</a></li>
+          <li><a href="https://lezacconsultoria.com/blog">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/5491154107921" target="_blank" rel="noopener">WhatsApp: +54 9 11 5410-7921</a></li>
+          <li><a href="https://www.linkedin.com/company/lezac-consultoria" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/lezacconsultoria/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Lezac Consultoría. Todos los derechos reservados.</div>
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.body.classList.add("loaded");
+
+      // GA4 / GTM Instrumentation (Manual Maestro v2.2 — sin PII)
+      var mainEl = document.querySelector("main[data-content-id]");
+      if (mainEl) {
+        window.dataLayer.push({
+          event: "content_metadata",
+          content_id: mainEl.dataset.contentId || "",
+          content_type: mainEl.dataset.contentType || "",
+          content_category: mainEl.dataset.contentCategory || "",
+          content_title: mainEl.dataset.contentTitle || document.title
+        });
+      }
+
+      document.querySelectorAll("[data-track]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          window.dataLayer.push({
+            event: el.dataset.track,
+            content_id: mainEl ? mainEl.dataset.contentId : "",
+            content_category: mainEl ? mainEl.dataset.contentCategory : "",
+            cta_location: el.dataset.ctaLocation || "",
+            cta_destination: el.dataset.ctaDestination || ""
+          });
+        });
+      });
+
+      // LAY-08 Interactive Process Tabs
+      var tabs = document.querySelectorAll(".flow-node");
+      var panels = document.querySelectorAll(".flow-stage-panel");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          var target = tab.dataset.stage;
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+          panels.forEach(function (p) {
+            p.classList.toggle("is-active", p.id === "panel-" + target);
+          });
+        });
+      });
+
+      // Interactive 6-Signal Checklist
+      var boxes = document.querySelectorAll("#wa-checklist input[type='checkbox']");
+      var scoreEl = document.getElementById("res-score");
+      var badgeEl = document.getElementById("res-badge");
+      var msgEl = document.getElementById("res-msg");
+      var waLink = document.getElementById("res-wa-link");
+
+      function updateChecklist() {
+        var count = 0;
+        boxes.forEach(function (b) { if (b.checked) count += 1; });
+        scoreEl.textContent = count + " de 6 señales activas";
+
+        badgeEl.className = "dark-chip";
+        if (count >= 4) {
+          badgeEl.classList.add("red");
+          badgeEl.textContent = "Fuga comercial alta";
+          msgEl.textContent = "Tu canal de WhatsApp está frenando ventas y cargando horas improductivas sobre vendedores y administración. Ordenarlo en un número oficial con API y reglas de crédito/stock suele mostrar mejoras operativas en las primeras semanas sin cambiar tu ERP.";
+        } else if (count >= 2) {
+          badgeEl.classList.add("amber");
+          badgeEl.textContent = "Riesgo operativo medio";
+          msgEl.textContent = "Ya tenés fricciones concretas que hoy se absorben a pulmón. Centralizar el canal y validar precios y stock antes de facturar evita que el caos crezca apenas sumes volumen o cambies un vendedor.";
+        } else {
+          badgeEl.classList.add("green");
+          badgeEl.textContent = "Base ordenada";
+          msgEl.textContent = "Tu toma de pedidos por WhatsApp está relativamente controlada. El siguiente paso de alto impacto es medir frecuencia de recompra por cuenta y activar alertas automáticas cuando un cliente habitual deja de pedir.";
+        }
+
+        var msg = "Hola Leandro, hice el checklist de pedidos por WhatsApp (me dio " + count + " de 6 señales) y quiero coordinar la asesoría comercial gratuita de 45 minutos.";
+        waLink.href = "https://wa.me/5491154107921?text=" + encodeURIComponent(msg);
+      }
+
+      boxes.forEach(function (b) { b.addEventListener("change", updateChecklist); });
+    });
+  </script>
+</body>
+</html>

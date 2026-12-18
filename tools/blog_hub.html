@@ -1,0 +1,212 @@
+<div class="breadcrumb-bar">
+    <nav class="bh-container" aria-label="Ruta de navegación">
+      <ol class="breadcrumb-list">
+        <li><a href="https://lezacconsultoria.com/" class="breadcrumb-link">Inicio</a></li>
+        <li class="breadcrumb-sep" aria-hidden="true">›</li>
+        <li><span class="breadcrumb-current" aria-current="page">Blog</span></li>
+      </ol>
+    </nav>
+  </div>
+
+  
+    <!-- ====================================================================
+         3. HERO + BUSCADOR
+         ==================================================================== -->
+    <section class="blog-hero" aria-labelledby="blog-h1">
+      <div class="bh-container">
+        <div class="hero-inner">
+          <p class="hero-eyebrow">
+            <span class="hero-eyebrow-dot" aria-hidden="true"></span>
+            Blog · Lezac Consultoría
+          </p>
+          <h1 id="blog-h1" class="hero-title">Blog de <em>inteligencia comercial</em></h1>
+          <p class="hero-subtitle">Ideas prácticas para gestionar mejor tu equipo, tus clientes y tus datos de venta.</p>
+
+          <div class="search-wrapper" role="search">
+            <label for="blog-search" class="sr-only">Buscar artículos por tema o palabra clave</label>
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="search"
+                   id="blog-search"
+                   class="search-input"
+                   placeholder="Buscá por tema, ej: rentabilidad, WhatsApp, vendedores..."
+                   autocomplete="off"
+                   aria-describedby="search-results-status">
+            <button type="button"
+                    id="search-clear-btn"
+                    class="search-clear is-hidden"
+                    aria-label="Limpiar búsqueda">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="6" y1="6" x2="18" y2="18"/>
+                <line x1="18" y1="6" x2="6" y2="18"/>
+              </svg>
+            </button>
+          </div>
+
+          <p id="search-results-status" class="search-status" aria-live="polite" aria-atomic="true">
+            Explorá <strong>{{N}} publicaciones</strong> entre guías ejecutivas y herramientas interactivas.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. BARRA DE FILTROS STICKY
+         ==================================================================== -->
+    <div class="filter-bar" aria-label="Filtros de artículos">
+      <div class="bh-container filter-bar-inner">
+        <div class="filter-pills-group" role="group" aria-label="Filtrar por categoría">
+          <button type="button" class="filter-pill" data-filter="Todos" aria-pressed="true">
+            Todos
+          </button>
+          <button type="button" class="filter-pill" data-filter="Consultoría Comercial" aria-pressed="false">
+            Consultoría Comercial
+          </button>
+          <button type="button" class="filter-pill" data-filter="+Clientes Activos" aria-pressed="false">
+            +Clientes Activos
+          </button>
+          <button type="button" class="filter-pill" data-filter="IA a Medida" aria-pressed="false">
+            IA a Medida
+          </button>
+          <button type="button" class="filter-pill" data-filter="WA Ventas" aria-pressed="false">
+            WA Ventas
+          </button>
+          <button type="button" class="filter-pill" data-filter="Crecimiento y Redes" aria-pressed="false">
+            Crecimiento y Redes
+          </button>
+        </div>
+
+        <span class="filter-divider" aria-hidden="true"></span>
+
+        <div class="filter-tool-wrap">
+          <button type="button"
+                  id="tool-filter-toggle"
+                  class="tool-toggle"
+                  role="switch"
+                  aria-checked="false">
+            <svg class="tool-toggle-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <line x1="8" y1="6" x2="16" y2="6"/>
+              <line x1="8" y1="11" x2="8.01" y2="11"/>
+              <line x1="12" y1="11" x2="12.01" y2="11"/>
+              <line x1="16" y1="11" x2="16.01" y2="11"/>
+              <line x1="8" y1="15" x2="8.01" y2="15"/>
+              <line x1="12" y1="15" x2="12.01" y2="15"/>
+              <line x1="16" y1="15" x2="16.01" y2="15"/>
+              <line x1="8" y1="19" x2="12" y2="19"/>
+              <line x1="16" y1="19" x2="16.01" y2="19"/>
+            </svg>
+            <span>Solo herramientas interactivas</span>
+            <span class="switch-track" aria-hidden="true">
+              <span class="switch-thumb"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         5. FRANJA DE DESTACADOS (2/3 Pilar + 1/3 Herramientas)
+         ==================================================================== -->
+    <section id="destacados-section" class="section-block" aria-labelledby="destacados-heading">
+      <div class="bh-container">
+        <div class="section-header">
+          <h2 id="destacados-heading" class="section-title">Destacados</h2>
+          <span class="section-meta">Selección editorial y diagnósticos prácticos</span>
+        </div>
+
+        <div id="featured-layout" class="featured-layout">
+          <!-- Artículo pilar destacado -->
+          {{PILAR}}
+
+          <!-- Mini-columna de herramientas interactivas -->
+          <aside id="tools-aside" class="tools-aside" aria-labelledby="tools-aside-heading">
+            <div class="tools-aside-header">
+              <span class="tools-aside-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2"/>
+                  <line x1="8" y1="6" x2="16" y2="6"/>
+                  <line x1="8" y1="11" x2="8.01" y2="11"/>
+                  <line x1="12" y1="11" x2="12.01" y2="11"/>
+                  <line x1="16" y1="11" x2="16.01" y2="11"/>
+                  <line x1="8" y1="15" x2="8.01" y2="15"/>
+                  <line x1="12" y1="15" x2="12.01" y2="15"/>
+                  <line x1="16" y1="15" x2="16.01" y2="15"/>
+                  <line x1="8" y1="19" x2="12" y2="19"/>
+                  <line x1="16" y1="19" x2="16.01" y2="19"/>
+                </svg>
+              </span>
+              <h3 id="tools-aside-heading" class="tools-aside-title">Herramientas que podés usar ahora</h3>
+            </div>
+
+            <div class="tools-aside-list">{{TOOLS}}</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. GRILLA REGULAR DE ARTÍCULOS (12 en HTML, 9 iniciales + Ver más)
+         ==================================================================== -->
+    <section class="grid-section" aria-labelledby="grid-heading">
+      <div class="bh-container">
+        <div class="section-header">
+          <h2 id="grid-heading" class="section-title">Todos los artículos</h2>
+          <span id="grid-count-label" class="section-meta">Ordenados del más reciente al anterior</span>
+        </div>
+
+        <div id="articles-grid" class="articles-grid">{{GRID}}</div>
+
+        <!-- Estado vacío cuando ningún artículo coincide -->
+        <div id="empty-state" class="empty-state is-hidden" role="status">
+          <span class="empty-state-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"/>
+              <line x1="20" y1="20" x2="16.65" y2="16.65"/>
+              <line x1="8.5" y1="11" x2="13.5" y2="11"/>
+            </svg>
+          </span>
+          <p class="empty-state-text">
+            No encontramos artículos con ese filtro. Probá con otra palabra o mirá todos los artículos.
+          </p>
+          <button type="button" id="reset-filters-btn" class="btn btn-primary">
+            Ver todos los artículos
+          </button>
+        </div>
+
+        <!-- Botón Ver más artículos (revela de a 9 client-side) -->
+        <div id="load-more-wrap" class="load-more-wrap">
+          <button type="button" id="load-more-btn" class="btn btn-secondary">
+            Ver más artículos
+          </button>
+          <p id="load-more-count" class="load-more-count"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. CTA DE CIERRE
+         ==================================================================== -->
+    <section class="closing-cta-section" aria-labelledby="closing-cta-heading">
+      <div class="bh-container">
+        <div class="closing-cta-box">
+          <h2 id="closing-cta-heading" class="closing-cta-title">¿Querés aplicarlo en tu empresa?</h2>
+          <p class="closing-cta-text">Contanos cómo trabajan hoy y vemos por dónde conviene empezar.</p>
+          <div class="closing-cta-buttons">
+            <a href="https://calendly.com/lezacconsultoria/consultoria-comercial"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary">
+              Agendar una charla
+            </a>
+            <a href="https://lezacconsultoria.com/" class="btn btn-secondary">
+              Ver servicios
+            </a>
+          </div>
+          <p class="closing-cta-note">Sin contrato inicial. Alcance y presupuesto a tu medida.</p>
+        </div>
+      </div>
+    </section>
+  
