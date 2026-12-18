@@ -800,3 +800,8 @@ row-gap: 30px;
 .hero-inner>.search-status{grid-row:4;margin:12px 0 0}
 .hero-inner>.hero-eyebrow,.hero-inner>.hero-title,.hero-inner>.hero-subtitle{grid-row:auto}
 }
+.hero-title{font-size:1.75rem}
+.hero-title em{white-space:nowrap}
+@media (min-width: 768px){.hero-title{font-size:2.25rem}}
+@media (min-width: 1024px){.hero-title{font-size:2.5rem}}
+@media (min-width: 768px){.filter-pills-group{flex-wrap:wrap;overflow:visible;min-width:0}}
